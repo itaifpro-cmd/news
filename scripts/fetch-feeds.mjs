@@ -236,7 +236,7 @@ async function main() {
     const { hl = 'de', gl = 'DE', ceid = 'DE:de' } = sources.googleNews;
     for (const t of profile.topics || []) {
       // Ohne eigene Suchen: nach dem Namen des Themas suchen (z. B. neu in der App angelegt)
-      const queries = t.queries?.length ? t.queries : t.weight > 0 && t.label ? [t.label] : [];
+      const queries = t.queries?.length ? t.queries : t.weight > 0 && t.label && !t.keywords?.length ? [t.label] : [];
       for (const q of queries) {
         feeds.push({
           id: `gn-${t.id}-${hash(q).slice(0, 6)}`,
