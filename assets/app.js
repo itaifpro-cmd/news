@@ -220,16 +220,16 @@
     $('#topics [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   }
 
-  function renderTicker() {
-    const hits = (S.edition?.quickHits || []).filter((q) => weightOf(q.topic) > 0 && safeUrl(q.url));
-    const tk = $('#ticker');
-    if (!hits.length) { tk.hidden = true; return; }
-    const items = hits.map((q) => {
-      const t = topicOf(q.topic);
-      return `<a href="${esc(q.url)}" target="_blank" rel="noopener" style="${tVars(t)}"><i></i><span>${esc(q.text)}</span>${q.source ? `<small>${esc(q.source)}</small>` : ''}</a>`;
-    }).join('');
-    tk.innerHTML = `<div class="ticker-l">Kurz notiert</div><div class="ticker-v"><div class="ticker-t" style="--dur:${Math.max(40, hits.length * 9)}s">${items}<span aria-hidden="true" style="display:contents">${items.replaceAll('<a ', '<a tabindex="-1" ')}</span></div></div>`;
-    tk.hidden = false;
+  function quickList() {
+    const hits = (S.edition?.quickHits || []).filter((q) => weightOf(q.topic) > 0 && safeUrl(q.url) && !isMuted({ headline: q.text }));
+    if (!hits.length) return '';
+    return `<section class="sec band" id="kurz"><div>
+      <div class="sec-h"><h2>Kurz notiert</h2><p>${hits.length} Meldungen, die keinen eigenen Artikel brauchen</p></div>
+      <ul class="quick">${hits.map((q) => {
+        const t = topicOf(q.topic);
+        return `<li style="${tVars(t)}"><a href="${esc(q.url)}" target="_blank" rel="noopener"><i></i><span>${esc(q.text)}</span><small>${esc(q.source || t.label)}</small></a></li>`;
+      }).join('')}</ul>
+    </div></section>`;
   }
 
   function renderBanner() {
@@ -292,6 +292,7 @@
         <div class="grid">${layout(items).join('')}</div>
       </div></section>`;
     }
+    html += quickList();
     S.order = order.map((a) => a.id);
     $('#main').innerHTML = html;
   }
@@ -354,7 +355,6 @@
     document.body.classList.toggle('compact', store.density === 'compact');
     renderHead();
     renderTopics();
-    renderTicker();
     renderBanner();
     renderMain();
   }

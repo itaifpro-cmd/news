@@ -61,21 +61,15 @@ code { font-size: .9em; overflow-wrap: anywhere }
 .chip[aria-current=page] { background: var(--ink); color: var(--bg); border-color: var(--ink) }
 .chip[aria-current=page] small { color: inherit; opacity: .7 }
 
-/* ---------- Laufband ---------- */
-.ticker { display: flex; align-items: stretch; border-bottom: 1px solid var(--line); background: var(--panel); overflow: hidden; font-size: 14px }
-.ticker-l { flex: none; display: flex; align-items: center; padding: 0 14px 0 max(5vw, 16px); font-weight: 700; background: var(--acc); color: var(--acc-ink) }
-.ticker-v { overflow: hidden; flex: 1; mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent) }
-.ticker-t { display: flex; width: max-content; animation: tick var(--dur, 60s) linear infinite }
-.ticker:hover .ticker-t, .ticker:focus-within .ticker-t { animation-play-state: paused }
-.ticker a { display: inline-flex; align-items: center; gap: 8px; padding: 11px 22px; text-decoration: none; white-space: nowrap }
-.ticker a:hover span { text-decoration: underline }
-.ticker a i { width: 7px; height: 7px; border-radius: 50%; background: var(--tk); flex: none }
-.ticker a small { color: var(--mute) }
-@keyframes tick { to { transform: translateX(-50%) } }
-@media (prefers-reduced-motion: reduce) {
-  .ticker-t { animation: none }
-  .ticker-v { overflow-x: auto }
-}
+/* ---------- Kurz notiert ---------- */
+.quick { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(18px, 2vw, 28px) }
+.quick li { border-bottom: 1px solid var(--line) }
+.quick a { display: grid; grid-template-columns: 10px minmax(0, 1fr); gap: 4px 12px; padding: 14px 0; text-decoration: none; align-items: baseline }
+.quick i { width: 8px; height: 8px; border-radius: 50%; background: var(--tk); align-self: center }
+.quick span { font: 600 17px/1.35 var(--serif) }
+.quick small { grid-column: 2; font-size: 13px; color: var(--mute) }
+.quick a:hover span { text-decoration: underline; text-underline-offset: 3px }
+@media (max-width: 760px) { .quick { grid-template-columns: minmax(0, 1fr) } }
 
 .banner { background: var(--acc); color: var(--acc-ink); padding-block: 10px; font-size: 15px }
 .banner > div { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between }
