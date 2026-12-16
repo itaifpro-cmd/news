@@ -208,6 +208,34 @@
         "mtg"
       ],
       "lang": "en"
+    },
+    {
+      "id": "handelsblatt",
+      "name": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/contentexport/feed/finanzen",
+      "topics": [
+        "neues-thema-y5x"
+      ],
+      "lang": "de"
+    },
+    {
+      "id": "handelsblatt-top",
+      "name": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
+      "topics": [
+        "neues-thema-y5x",
+        "welt"
+      ],
+      "lang": "de"
+    },
+    {
+      "id": "finanzen-net",
+      "name": "finanzen.net",
+      "url": "https://www.finanzen.net/rss/news",
+      "topics": [
+        "neues-thema-y5x"
+      ],
+      "lang": "de"
     }
   ],
   "googleNews": {

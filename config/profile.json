@@ -143,8 +143,25 @@
       "label": "Finanzen",
       "color": "#b45309",
       "weight": 3,
-      "keywords": [],
-      "queries": [],
+      "keywords": [
+        "DAX",
+        "Börse",
+        "Aktie",
+        "Aktien",
+        "ETF",
+        "Dow Jones",
+        "Nasdaq",
+        "Zinsen",
+        "EZB",
+        "Fed",
+        "Inflation",
+        "Anleihen",
+        "Dividende",
+        "Bitcoin"
+      ],
+      "queries": [
+        "DAX Börse"
+      ],
       "notes": ""
     }
   ],
@@ -161,5 +178,5 @@
     "Golem"
   ],
   "style": "Sachlich, auf den Punkt, ohne Clickbait. Erkläre kurz Hintergründe, wenn sie zum Verständnis nötig sind.",
-  "updatedAt": "2026-12-16T09:06:29.603Z"
+  "updatedAt": "2026-12-16T14:14:41.847Z"
 }
