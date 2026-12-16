@@ -1,8 +1,9 @@
 name: Seite veröffentlichen
 
-# Veröffentlicht die Seite über GitHub Pages, sobald in config/site.json
-# "deployPages": true steht (und Pages unter Settings → Pages auf
-# "GitHub Actions" eingestellt ist).
+# Nur für eine ÖFFENTLICHE Variante: veröffentlicht die Seite über GitHub
+# Pages, sobald in config/site.json "deployPages": true steht. GitHub Pages
+# ist immer für alle sichtbar. Standard ist deshalb Cloudflare Pages mit
+# Passwort (siehe README), und dieser Workflow tut nichts.
 on:
   push:
     branches: [main]
@@ -37,12 +38,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Seite zusammenstellen
-        run: |
-          mkdir -p _site/data _site/config
-          cp -r index.html manifest.webmanifest assets _site/
-          cp -r data/edition.json data/archive _site/data/
-          cp config/profile.json config/site.json _site/config/
-          touch _site/.nojekyll
+        run: bash scripts/build-site.sh
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

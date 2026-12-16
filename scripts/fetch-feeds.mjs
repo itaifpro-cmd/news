@@ -10,6 +10,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { stripHidden, suspicious, badUrl } from './guard.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const UA = 'Mozilla/5.0 (compatible; PersonalNewsDesk/1.0; +https://github.com)';
@@ -19,7 +20,7 @@ const readJson = async (p) => JSON.parse(await readFile(join(ROOT, p), 'utf8'));
 
 // ---------- kleine XML/HTML-Helfer ----------
 
-const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', hellip: '…', ndash: '–', mdash: '—', laquo: '«', raquo: '»', bdquo: '„', ldquo: '“', rdquo: '”', lsquo: '‘', rsquo: '’', auml: 'ä', ouml: 'ö', uuml: 'ü', Auml: 'Ä', Ouml: 'Ö', Uuml: 'Ü', szlig: 'ß', eacute: 'é' };
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', hellip: '…', ndash: '–', mdash: '—', laquo: '«', raquo: '»', bdquo: '„', ldquo: '“', rdquo: '”', lsquo: '‘', rsquo: '’', auml: 'ä', ouml: 'ö', uuml: 'ü', Auml: 'Ä', Ouml: 'Ö', Uuml: 'Ü', szlig: 'ß', eacute: 'é', shy: '\u00ad', zwnj: '', zwj: '' };
 
 export function decode(s = '') {
   return s
@@ -30,7 +31,7 @@ export function decode(s = '') {
 }
 
 export function stripHtml(s = '') {
-  return decode(decode(s))
+  return stripHidden(decode(decode(s)))
     .replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ')
     .replace(/<[^>]+>/g, ' ')
     .replace(/\s+/g, ' ')
@@ -81,7 +82,7 @@ const cut = (s, n) => (s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') +
 const hash = (s) => createHash('sha1').update(s).digest('hex').slice(0, 12);
 
 function isUsableImage(u) {
-  if (!/^https:\/\//i.test(u)) return false;
+  if (!u || badUrl(u, { max: 600 })) return false;
   if (/\.(svg|gif)(\?|$)/i.test(u)) return false;
   if (/(pixel|tracking|spacer|1x1|feeds\.feedburner|gravatar|emoji|logo|cpx\.php|\/cpx\.|vgwort|met\.vgwort)/i.test(u)) return false;
   return true;
@@ -143,6 +144,10 @@ export function parseFeed(xml, feed) {
     }
 
     const published = date ? new Date(date) : null;
+    const summary = cut(cleanSummary(stripHtml(rawDesc || rawContent).replace(new RegExp(`^${esc(cleanTitle)}\\s*`), '')), 420);
+    // Verdächtige Texte (Anweisungen an eine KI, versteckte Zeichen) markieren;
+    // die Redaktion bekommt sie nicht als Kandidaten.
+    const flag = suspicious(title, stripHtml(rawDesc), stripHtml(rawContent), link);
     items.push({
       id: hash(link),
       title: cleanTitle,
@@ -152,9 +157,10 @@ export function parseFeed(xml, feed) {
       topics: feed.topics || [],
       lang: feed.lang || 'de',
       publishedAt: published && !isNaN(published) ? published.toISOString() : null,
-      summary: cut(cleanSummary(stripHtml(rawDesc || rawContent).replace(new RegExp(`^${esc(cleanTitle)}\\s*`), '')), 420),
+      summary,
       image: image || null,
       ...(feed.google ? { via: 'Google News' } : {}),
+      ...(flag ? { flagged: flag } : {}),
     });
   }
   return items;
@@ -287,13 +293,14 @@ async function main() {
 
   const out = {
     generatedAt: new Date().toISOString(),
-    stats: { feeds: status.length, ok: status.filter((s) => s.ok).length, items: items.length, withImage: items.filter((i) => i.image).length },
+    stats: { feeds: status.length, ok: status.filter((s) => s.ok).length, items: items.length, withImage: items.filter((i) => i.image).length, flagged: items.filter((i) => i.flagged).length },
     feeds: status,
     items,
   };
 
   console.log(`Feeds: ${out.stats.ok}/${out.stats.feeds} ok · ${out.stats.items} Meldungen · ${out.stats.withImage} mit Bild`);
   for (const s of status.filter((s) => !s.ok)) console.log(`  ✗ ${s.id}: ${s.error}`);
+  for (const it of items.filter((i) => i.flagged)) console.log(`  ⚑ verdächtig (${it.flagged}): ${it.source} · ${it.url}`);
   if (DRY) return;
   await mkdir(join(ROOT, 'data'), { recursive: true });
   await writeFile(join(ROOT, 'data/feeds.json'), JSON.stringify(out, null, 1) + '\n');
