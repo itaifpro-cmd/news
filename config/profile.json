@@ -139,15 +139,6 @@
       "notes": "Nur große Ereignisse."
     },
     {
-      "id": "neues-thema-dig",
-      "label": "Aktien",
-      "color": "#0f766e",
-      "weight": 3,
-      "keywords": [],
-      "queries": [],
-      "notes": ""
-    },
-    {
       "id": "neues-thema-y5x",
       "label": "Finanzen",
       "color": "#b45309",
@@ -170,5 +161,5 @@
     "Golem"
   ],
   "style": "Sachlich, auf den Punkt, ohne Clickbait. Erkläre kurz Hintergründe, wenn sie zum Verständnis nötig sind.",
-  "updatedAt": "2026-12-16T08:59:51.662Z"
+  "updatedAt": "2026-12-16T09:06:29.603Z"
 }
