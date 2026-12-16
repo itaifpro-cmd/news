@@ -227,15 +227,6 @@
         "welt"
       ],
       "lang": "de"
-    },
-    {
-      "id": "finanzen-net",
-      "name": "finanzen.net",
-      "url": "https://www.finanzen.net/rss/news",
-      "topics": [
-        "neues-thema-y5x"
-      ],
-      "lang": "de"
     }
   ],
   "googleNews": {

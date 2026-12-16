@@ -160,7 +160,8 @@
         "Bitcoin"
       ],
       "queries": [
-        "DAX Börse"
+        "DAX Börse",
+        "site:finanzen.net Aktien"
       ],
       "notes": ""
     }
@@ -169,7 +170,11 @@
     "Horoskop",
     "Gewinnspiel",
     "Promi",
-    "Dschungelcamp"
+    "Dschungelcamp",
+    "Open End Turbo",
+    "Optionsschein",
+    "Knock-Out",
+    "Faktor-Zertifikat"
   ],
   "preferredSources": [
     "heise online",
@@ -178,5 +183,5 @@
     "Golem"
   ],
   "style": "Sachlich, auf den Punkt, ohne Clickbait. Erkläre kurz Hintergründe, wenn sie zum Verständnis nötig sind.",
-  "updatedAt": "2026-12-16T14:14:41.847Z"
+  "updatedAt": "2026-12-16T14:16:47.145Z"
 }
