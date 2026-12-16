@@ -58,7 +58,7 @@
       "id": "darts",
       "label": "Darts",
       "color": "#0b8a4c",
-      "weight": 3,
+      "weight": 4,
       "keywords": [
         "Darts",
         "PDC",
@@ -81,7 +81,7 @@
       "id": "tech",
       "label": "Tech & Entwicklung",
       "color": "#0a5cff",
-      "weight": 4,
+      "weight": 3,
       "keywords": [
         "GitHub",
         "JavaScript",
@@ -139,8 +139,8 @@
       "notes": "Nur große Ereignisse."
     },
     {
-      "id": "neues-thema-dig",
-      "label": "Aktien",
+      "id": "neues-thema-y5x",
+      "label": "Finanzen",
       "color": "#0f766e",
       "weight": 3,
       "keywords": [],
