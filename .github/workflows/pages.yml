@@ -1,0 +1,53 @@
+name: Seite veröffentlichen
+
+# Veröffentlicht die Seite über GitHub Pages, sobald in config/site.json
+# "deployPages": true steht (und Pages unter Settings → Pages auf
+# "GitHub Actions" eingestellt ist).
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - data/feeds.json
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      enabled: ${{ steps.flag.outputs.enabled }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: flag
+        run: echo "enabled=$(node -p "require('./config/site.json').deployPages === true")" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: check
+    if: needs.check.outputs.enabled == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Seite zusammenstellen
+        run: |
+          mkdir -p _site/data _site/config
+          cp -r index.html manifest.webmanifest assets _site/
+          cp -r data/edition.json data/archive _site/data/
+          cp config/profile.json config/site.json _site/config/
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,40 @@
+{
+  "maxItemsPerFeed": 30,
+  "maxAgeHours": 96,
+  "feeds": [
+    { "id": "tagesschau", "name": "tagesschau", "url": "https://www.tagesschau.de/xml/rss2/", "topics": ["welt"], "lang": "de" },
+    { "id": "spiegel", "name": "DER SPIEGEL", "url": "https://www.spiegel.de/schlagzeilen/index.rss", "topics": ["welt"], "lang": "de" },
+    { "id": "zeit", "name": "ZEIT ONLINE", "url": "https://newsfeed.zeit.de/index", "topics": ["welt"], "lang": "de" },
+    { "id": "bbc", "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "topics": ["welt"], "lang": "en" },
+
+    { "id": "heise", "name": "heise online", "url": "https://www.heise.de/rss/heise-atom.xml", "topics": ["tech", "ki"], "lang": "de" },
+    { "id": "golem", "name": "Golem", "url": "https://rss.golem.de/rss.php?feed=ATOM1.0", "topics": ["tech", "ki"], "lang": "de" },
+    { "id": "t3n", "name": "t3n", "url": "https://t3n.de/rss.xml", "topics": ["tech", "ki"], "lang": "de" },
+    { "id": "verge", "name": "The Verge", "url": "https://www.theverge.com/rss/index.xml", "topics": ["tech", "ki", "games"], "lang": "en" },
+    { "id": "techcrunch-ai", "name": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "topics": ["ki"], "lang": "en" },
+    { "id": "ars", "name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index", "topics": ["tech", "ki"], "lang": "en" },
+    { "id": "willison", "name": "Simon Willison", "url": "https://simonwillison.net/atom/everything/", "topics": ["ki"], "lang": "en" },
+    { "id": "hn", "name": "Hacker News", "url": "https://hnrss.org/frontpage?points=250", "topics": ["tech"], "lang": "en" },
+    { "id": "github", "name": "GitHub Blog", "url": "https://github.blog/feed/", "topics": ["tech"], "lang": "en" },
+
+    { "id": "hipsters", "name": "Hipsters of the Coast", "url": "https://www.hipstersofthecoast.com/feed/", "topics": ["mtg"], "lang": "en" },
+    { "id": "edhrec", "name": "EDHREC", "url": "https://edhrec.com/articles/feed", "topics": ["mtg"], "lang": "en" },
+    { "id": "draftsim", "name": "Draftsim", "url": "https://draftsim.com/feed/", "topics": ["mtg"], "lang": "en" },
+    { "id": "reddit-mtg", "name": "r/magicTCG", "url": "https://www.reddit.com/r/magicTCG/top/.rss?t=day", "topics": ["mtg"], "lang": "en" },
+
+    { "id": "dartn", "name": "dartn.de", "url": "https://www.dartn.de/feed/", "topics": ["darts"], "lang": "de" },
+    { "id": "reddit-darts", "name": "r/Darts", "url": "https://www.reddit.com/r/Darts/top/.rss?t=day", "topics": ["darts"], "lang": "en" },
+
+    { "id": "kicker", "name": "kicker", "url": "https://newsfeed.kicker.de/news/aktuell", "topics": ["sport"], "lang": "de" },
+    { "id": "sportschau", "name": "Sportschau", "url": "https://www.sportschau.de/index~rss2.xml", "topics": ["sport", "darts"], "lang": "de" },
+
+    { "id": "pcgamer", "name": "PC Gamer", "url": "https://www.pcgamer.com/rss/", "topics": ["games", "mtg"], "lang": "en" },
+    { "id": "polygon", "name": "Polygon", "url": "https://www.polygon.com/rss/index.xml", "topics": ["games", "mtg"], "lang": "en" }
+  ],
+  "googleNews": {
+    "enabled": true,
+    "hl": "de",
+    "gl": "DE",
+    "ceid": "DE:de"
+  }
+}

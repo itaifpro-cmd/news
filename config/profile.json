@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "name": "",
+  "language": "de",
+  "edition": {
+    "articles": 18,
+    "quickHits": 8,
+    "maxPerTopic": 5
+  },
+  "topics": [
+    {
+      "id": "ki",
+      "label": "KI & Claude",
+      "color": "#5b5bd6",
+      "weight": 5,
+      "keywords": ["Claude", "Anthropic", "KI", "künstliche Intelligenz", "AI", "LLM", "OpenAI", "ChatGPT", "Gemini", "Agent", "MCP", "Sprachmodell"],
+      "queries": ["Anthropic Claude", "KI Agenten"],
+      "notes": "Neue Modelle, Claude Code, Agenten, Tools für Entwickler. Keine reinen Hype- oder Börsenmeldungen."
+    },
+    {
+      "id": "mtg",
+      "label": "Magic: The Gathering",
+      "color": "#c2561b",
+      "weight": 5,
+      "keywords": ["Magic: The Gathering", "MTG", "Commander", "EDH", "Wizards of the Coast", "Secret Lair", "MTG Arena", "Spoiler", "Banned"],
+      "queries": ["Magic: The Gathering"],
+      "notes": "Neue Sets, Spoiler, Commander-Bannliste, Turniere, Deckbau."
+    },
+    {
+      "id": "darts",
+      "label": "Darts",
+      "color": "#0b8a4c",
+      "weight": 4,
+      "keywords": ["Darts", "PDC", "Darts-WM", "Ally Pally", "Littler", "Humphries", "van Gerwen", "Clemens", "Pietreczko", "Premier League Darts"],
+      "queries": ["Darts WM", "PDC Darts"],
+      "notes": "PDC-Turniere, Darts-WM, deutsche Spieler."
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Entwicklung",
+      "color": "#0a5cff",
+      "weight": 3,
+      "keywords": ["GitHub", "JavaScript", "TypeScript", "Open Source", "Linux", "Apple", "Microsoft", "Google", "Sicherheitslücke", "Browser", "Entwickler"],
+      "queries": [],
+      "notes": "Was Entwickler wissen sollten: Tools, Plattformen, Sicherheit."
+    },
+    {
+      "id": "games",
+      "label": "Gaming & Tabletop",
+      "color": "#d6336c",
+      "weight": 2,
+      "keywords": ["Brettspiel", "Tabletop", "Kartenspiel", "Videospiel", "Steam", "Nintendo", "PlayStation", "Xbox"],
+      "queries": [],
+      "notes": ""
+    },
+    {
+      "id": "welt",
+      "label": "Deutschland & Welt",
+      "color": "#1f1f1f",
+      "weight": 3,
+      "keywords": [],
+      "queries": [],
+      "notes": "Nur die 3–4 wirklich großen Nachrichten des Tages."
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "color": "#e8590c",
+      "weight": 1,
+      "keywords": ["Bundesliga", "Champions League", "Formel 1"],
+      "queries": [],
+      "notes": "Nur große Ereignisse."
+    }
+  ],
+  "muted": ["Horoskop", "Gewinnspiel", "Promi", "Dschungelcamp"],
+  "preferredSources": ["heise online", "tagesschau", "The Verge", "Golem"],
+  "style": "Sachlich, auf den Punkt, ohne Clickbait. Erkläre kurz Hintergründe, wenn sie zum Verständnis nötig sind."
+}
