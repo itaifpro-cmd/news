@@ -174,7 +174,10 @@
     "Open End Turbo",
     "Optionsschein",
     "Knock-Out",
-    "Faktor-Zertifikat"
+    "Faktor-Zertifikat",
+    "EQS-",
+    "DGAP-",
+    "Stimmrechtsmitteilung"
   ],
   "preferredSources": [
     "heise online",
@@ -183,5 +186,5 @@
     "Golem"
   ],
   "style": "Sachlich, auf den Punkt, ohne Clickbait. Erkläre kurz Hintergründe, wenn sie zum Verständnis nötig sind.",
-  "updatedAt": "2026-12-16T14:16:47.145Z"
+  "updatedAt": "2026-12-16T14:18:44.423Z"
 }
