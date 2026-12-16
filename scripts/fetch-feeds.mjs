@@ -71,8 +71,25 @@ const hash = (s) => createHash('sha1').update(s).digest('hex').slice(0, 12);
 function isUsableImage(u) {
   if (!/^https:\/\//i.test(u)) return false;
   if (/\.(svg|gif)(\?|$)/i.test(u)) return false;
-  if (/(pixel|tracking|spacer|1x1|feeds\.feedburner|gravatar|emoji|logo)/i.test(u)) return false;
+  if (/(pixel|tracking|spacer|1x1|feeds\.feedburner|gravatar|emoji|logo|cpx\.php|\/cpx\.|vgwort|met\.vgwort)/i.test(u)) return false;
   return true;
+}
+
+// Thumbnails auf größere Varianten umbiegen, wo das Muster eindeutig ist
+function bigger(u) {
+  if (!u) return u;
+  // WordPress: bild-150x150.png -> bild.png
+  return u.replace(/(\/wp-content\/uploads\/[^?#]+?)-\d{2,4}x\d{2,4}(\.(?:jpe?g|png|webp))/i, '$1$2');
+}
+
+function cleanSummary(s) {
+  return s
+    .replace(/The post .{0,200}? appeared first on .{0,80}?\.?$/i, '')
+    .replace(/\s*weiterlesen auf \S+\s*$/i, '')
+    .replace(/\s*\(\s*[^()]{0,80}(,[^()]{0,60})*\)\s*$/, (m) => (/^\s*\(\s*[A-ZÄÖÜ0-9]/.test(m) && m.includes(' , ') ? '' : m))
+    .replace(/\s*(Article URL|Comments URL):[\s\S]*$/i, '')
+    .replace(/\s*Weiterlesen\s*$/i, '')
+    .trim();
 }
 
 // ---------- Feed-Parser (RSS 2.0, Atom, RDF) ----------
@@ -99,7 +116,7 @@ export function parseFeed(xml, feed) {
       attr(b, 'enclosure', 'url', (a) => /type\s*=\s*["']image/i.test(a) || /\.(jpe?g|png|webp)/i.test(a)) ||
       firstImg(rawContent) ||
       firstImg(rawDesc);
-    image = absolutize(image, link);
+    image = bigger(absolutize(image, link));
     if (!isUsableImage(image)) image = '';
 
     let source = feed.name;
@@ -122,7 +139,7 @@ export function parseFeed(xml, feed) {
       topics: feed.topics || [],
       lang: feed.lang || 'de',
       publishedAt: published && !isNaN(published) ? published.toISOString() : null,
-      summary: cut(stripHtml(rawDesc || rawContent).replace(new RegExp(`^${esc(cleanTitle)}\\s*`), ''), 420),
+      summary: cut(cleanSummary(stripHtml(rawDesc || rawContent).replace(new RegExp(`^${esc(cleanTitle)}\\s*`), '')), 420),
       image: image || null,
       ...(feed.google ? { via: 'Google News' } : {}),
     });
@@ -181,7 +198,7 @@ async function ogImage(url) {
     for (const re of OG_RE) {
       const m = text.match(re);
       if (m) {
-        const img = absolutize(decode(m[1]), finalUrl);
+        const img = bigger(absolutize(decode(m[1]), finalUrl));
         if (isUsableImage(img)) return img;
       }
     }
