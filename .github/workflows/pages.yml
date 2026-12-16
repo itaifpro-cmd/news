@@ -8,6 +8,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Commits von „Bilder ergänzen“ lösen keinen Push-Workflow aus, daher hier nachziehen
+  workflow_run:
+    workflows: [Bilder ergänzen]
+    types: [completed]
 
 permissions:
   contents: read

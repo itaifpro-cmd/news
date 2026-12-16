@@ -81,7 +81,7 @@ export function cleanUrl(u) {
 const cut = (s, n) => (s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : s);
 const hash = (s) => createHash('sha1').update(s).digest('hex').slice(0, 12);
 
-function isUsableImage(u) {
+export function isUsableImage(u) {
   if (!u || badUrl(u, { max: 600 })) return false;
   if (/\.(svg|gif)(\?|$)/i.test(u)) return false;
   if (/(pixel|tracking|spacer|1x1|feeds\.feedburner|gravatar|emoji|logo|cpx\.php|\/cpx\.|vgwort|met\.vgwort)/i.test(u)) return false;
@@ -211,7 +211,7 @@ const OG_RE = [
   /<meta[^>]+content\s*=\s*["']([^"']+)["'][^>]*(?:property|name)\s*=\s*["'](?:og:image(?::secure_url)?|twitter:image(?::src)?)["']/i,
 ];
 
-async function ogImage(url) {
+export async function ogImage(url) {
   try {
     const { text, url: finalUrl } = await get(url, { timeout: 9000, max: 400_000 });
     for (const re of OG_RE) {
@@ -284,7 +284,7 @@ async function main() {
   const need = items
     .filter((it) => !it.image && !it.via)
     .sort((a, b) => Date.parse(b.publishedAt || 0) - Date.parse(a.publishedAt || 0))
-    .slice(0, 160);
+    .slice(0, 400);
   await pool(need, 10, async (it) => {
     const img = await ogImage(it.url);
     if (img) { it.image = img; it.imageFrom = 'og'; }

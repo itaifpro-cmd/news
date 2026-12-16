@@ -140,8 +140,7 @@
   // ---------- Bausteine ----------
   function cover(a, t) {
     const h = hashNum(a.id);
-    const label = a.kicker || t.label;
-    return `<div class="cover" style="${tVars(t)};--a:${(h % 180) + 100}deg;--x:${20 + (h % 60)}%;--y:${15 + ((h >> 3) % 50)}%" role="img" aria-label="${esc(t.label)}"><span>${esc(label)}</span></div>`;
+    return `<div class="cover" style="${tVars(t)};--a:${(h % 180) + 100}deg;--x:${20 + (h % 60)}%;--y:${15 + ((h >> 3) % 50)}%" role="img" aria-label="${esc(t.label)}"></div>`;
   }
 
   function media(a, t, { eager = false } = {}) {
@@ -152,65 +151,55 @@
 
   const bookmarkSvg = '<svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4Z"/></svg>';
 
-  function metaLine(a, withNew = true) {
+  function metaLine(a) {
     const src = a.sources?.[0]?.name;
-    const more = (a.sources?.length || 0) > 1 ? ` +${a.sources.length - 1}` : '';
-    return `<p class="meta">${src ? `<span>${esc(src)}${more}</span>` : ''}${a.publishedAt ? `<span>${esc(relTime(a.publishedAt))}</span>` : ''}<span>${readMin(a)} Min.</span>${withNew && S.newIds.has(a.id) ? '<span class="new">Neu</span>' : ''}</p>`;
+    return `<p class="meta">${S.newIds.has(a.id) ? '<span class="new">Neu</span>' : ''}${src ? `<span>${esc(src)}</span>` : ''}${a.publishedAt ? `<span>${esc(relTime(a.publishedAt))}</span>` : ''}</p>`;
   }
 
-  function card(a, cls = '') {
+  // Wichtige Geschichten groß mit Bild, der Rest kompakt mit kleinem Vorschaubild
+  function story(a, kind = 'slim') {
+    if (store.density === 'compact') kind = 'slim';
     const t = topicOf(a.topic);
     const read = store.read[a.id] ? ' read' : '';
     const saved = store.saved[a.id] ? ' on' : '';
-    return `<article class="card ${cls}${read}" style="${tVars(t)}" data-id="${esc(a.id)}">
+    const big = kind !== 'slim';
+    return `<article class="card ${kind}${read}" style="${tVars(t)}" data-id="${esc(a.id)}">
       <a class="hit" href="#a-${esc(a.id)}" aria-label="${esc(a.headline)}"></a>
-      <figure class="ph">${media(a, t)}</figure>
+      <figure class="ph">${media(a, t, { eager: kind === 'lead' })}</figure>
       <div class="tx">
-        <p class="kick">${esc(a.kicker || t.label)}</p>
+        <p class="kick"><i></i>${esc(a.kicker || t.label)}</p>
         <h3>${esc(a.headline)}</h3>
-        <p class="teaser">${esc(a.teaser)}</p>
+        ${big ? `<p class="teaser">${esc(a.teaser)}</p>` : ''}
         ${metaLine(a)}
       </div>
       <button class="save${saved}" type="button" data-save="${esc(a.id)}" aria-pressed="${saved ? 'true' : 'false'}" aria-label="Merken">${bookmarkSvg}</button>
     </article>`;
   }
 
-  function hero(a) {
-    const t = topicOf(a.topic);
-    const saved = store.saved[a.id] ? ' on' : '';
-    return `<article class="hero" style="${tVars(t)}" data-id="${esc(a.id)}">
-      <a class="hit" href="#a-${esc(a.id)}" aria-label="${esc(a.headline)}"></a>
-      <figure class="ph">${media(a, t, { eager: true })}</figure>
-      <div class="tx">
-        <p class="kick"><b>${esc(t.label)}</b>${a.kicker && a.kicker !== t.label ? `<span>${esc(a.kicker)}</span>` : ''}</p>
-        <h2>${esc(a.headline)}</h2>
-        <p class="teaser">${esc(a.teaser)}</p>
-        ${metaLine(a)}
-      </div>
-      <button class="save${saved}" type="button" data-save="${esc(a.id)}" aria-pressed="${saved ? 'true' : 'false'}" aria-label="Merken">${bookmarkSvg}</button>
-    </article>`;
+  const isBig = (a) => a.size === 'hero' || a.size === 'large' || (a.relevance ?? 0) >= 85;
+  const box = (title, body, { href = '', t = null, cls = '' } = {}) => `<section class="box ${cls}"${t ? ` style="${tVars(t)}"` : ''}>
+      ${title ? `<h2 class="bh">${href ? `<a href="${href}">${esc(title)}<svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></a>` : esc(title)}</h2>` : ''}
+      ${body}
+    </section>`;
+  const list = (items, cols = 1) => (items.length ? `<div class="list${cols > 1 ? ' two' : ''}">${items.map((a) => story(a)).join('')}</div>` : '');
+
+  // Ein Block: wichtigste Geschichte groß links, die nächsten kompakt rechts, Rest darunter
+  function cluster(items, leadKind = 'mag') {
+    const [first, ...more] = items;
+    if (!first) return '';
+    // Ab drei Geschichten (oder bei einer sehr wichtigen) wird die erste groß gezeigt
+    if (!isBig(first) && leadKind !== 'lead' && items.length < 3) return list(items, items.length > 1 ? 2 : 1);
+    const side = more.slice(0, 3), below = more.slice(3);
+    return `<div class="cl${side.length ? '' : ' solo'}">${story(first, leadKind)}${side.length ? list(side) : ''}</div>${below.length ? `<div class="more">${list(below, 2)}</div>` : ''}`;
   }
 
-  // ---------- Kopf, Themen, Laufband ----------
+  // ---------- Kopf, Themen ----------
   function renderHead() {
     const e = S.edition;
     const now = new Date();
-    const date = now.toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
-    $('#dateline').innerHTML = e
-      ? `<b>${esc(date)}</b> · ${esc(e.label)} von ${esc(new Date(e.generatedAt).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' }))} Uhr`
-      : `<b>${esc(date)}</b>`;
-    const title = S.site.title || 'Mein Briefing';
-    $('#logo').textContent = title;
-    $('.logo-s').textContent = title;
-    document.title = title;
-
-    const list = visibleArticles();
-    const mins = list.reduce((s, a) => s + readMin(a), 0);
-    const fresh = list.filter((a) => S.newIds.has(a.id)).length;
-    const srcN = new Set(list.flatMap((a) => (a.sources || []).map((s) => s.name))).size;
-    $('#greet').innerHTML = e
-      ? `${esc(greeting())}. <b>${list.length} Geschichten</b> aus ${srcN} Quellen${fresh && fresh < list.length ? `, <b>${fresh} neu</b> seit deinem letzten Besuch` : ''} · etwa ${mins} Minuten Lesezeit.`
-      : esc(greeting()) + '.';
+    $('#dateline').textContent = now.toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' });
+    $('#edinfo').textContent = e ? `${e.label} · ${new Date(e.generatedAt).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' })} Uhr` : '';
+    document.title = S.site.title || 'Mein Briefing';
 
     // Ausgaben-Auswahl
     const sel = $('#ed-sel');
@@ -224,15 +213,14 @@
   }
 
   function renderTopics() {
-    const list = visibleArticles();
-    const count = (id) => list.filter((a) => a.topic === id).length;
+    const all = visibleArticles();
+    const count = (id) => all.filter((a) => a.topic === id).length;
     const v = S.view;
     const topics = [...S.profile.topics].filter((t) => t.weight > 0 && count(t.id)).sort((a, b) => b.weight - a.weight);
-    const savedN = Object.keys(store.saved).length;
     $('#topics').innerHTML = [
-      `<a class="chip" href="#alle"${v.kind === 'home' ? ' aria-current="page"' : ''}>Alles <small>${list.length}</small></a>`,
-      ...topics.map((t) => `<a class="chip" href="#t-${esc(t.id)}" style="${tVars(t)}"${v.kind === 'topic' && v.topic === t.id ? ' aria-current="page"' : ''}><i></i>${esc(t.label)} <small>${count(t.id)}</small></a>`),
-      `<a class="chip" href="#gemerkt"${v.kind === 'saved' ? ' aria-current="page"' : ''}>Gemerkt <small>${savedN}</small></a>`,
+      `<a class="chip" href="#alle"${v.kind === 'home' ? ' aria-current="page"' : ''}>Für dich</a>`,
+      ...topics.map((t) => `<a class="chip" href="#t-${esc(t.id)}"${v.kind === 'topic' && v.topic === t.id ? ' aria-current="page"' : ''}>${esc(t.label)}</a>`),
+      `<a class="chip" href="#gemerkt"${v.kind === 'saved' ? ' aria-current="page"' : ''}>Gemerkt</a>`,
     ].join('');
     $('#topics [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   }
@@ -240,13 +228,23 @@
   function quickList() {
     const hits = (S.edition?.quickHits || []).filter((q) => weightOf(q.topic) > 0 && safeUrl(q.url) && !isMuted({ headline: q.text }));
     if (!hits.length) return '';
-    return `<section class="sec band" id="kurz"><div>
-      <div class="sec-h"><h2>Kurz notiert</h2><p>${hits.length} Meldungen, die keinen eigenen Artikel brauchen</p></div>
-      <ul class="quick">${hits.map((q) => {
-        const t = topicOf(q.topic);
-        return `<li style="${tVars(t)}"><a href="${esc(q.url)}" target="_blank" rel="noopener"><i></i><span>${esc(q.text)}</span><small>${esc(q.source || t.label)}</small></a></li>`;
-      }).join('')}</ul>
-    </div></section>`;
+    return box('Kurz notiert', `<ul class="quick">${hits.map((q) => {
+      const t = topicOf(q.topic);
+      return `<li style="${tVars(t)}"><a href="${esc(q.url)}" target="_blank" rel="noopener"><span>${esc(q.text)}</span><small><i></i>${esc(q.source || t.label)}</small></a></li>`;
+    }).join('')}</ul>`, { cls: 'side-box' });
+  }
+
+  function briefBox(all) {
+    const br = S.edition.briefing || {};
+    return box('Das Wichtigste in 60 Sekunden', `<div class="brief">
+      ${br.title ? `<h3>${esc(br.title)}</h3>` : ''}
+      ${br.text ? `<p>${esc(br.text)}</p>` : ''}
+      ${(br.points || []).length ? `<ol>${br.points.map((p) => {
+        const txt = typeof p === 'string' ? p : p.text;
+        const ref = typeof p === 'object' && p.article && all.some((a) => a.id === p.article) ? p.article : '';
+        return `<li>${ref ? `<a href="#a-${esc(ref)}">${esc(txt)}</a>` : `<span>${esc(txt)}</span>`}</li>`;
+      }).join('')}</ol>` : ''}
+    </div>`, { cls: 'side-box' });
   }
 
   function renderBanner() {
@@ -257,61 +255,38 @@
     } else b.hidden = true;
   }
 
-  // Karten so verteilen, dass jede Reihe im 4er-Raster voll wird
-  function layout(items) {
-    const n = items.length;
-    const r = n % 4;
-    return items.map((a, i) => {
-      let cls = '';
-      if (r === 1 && i === 0) cls = 'full';
-      else if (r === 2 && i < 2) cls = 'big';
-      else if (r === 3 && i === 0) cls = 'wide';
-      return card(a, cls);
-    });
-  }
-
   // ---------- Ansichten ----------
   function renderHome() {
-    const list = visibleArticles();
-    if (!list.length) return emptyState();
-    const ranked = [...list].sort((a, b) => score(b) - score(a));
-    const top = list.find((a) => a.size === 'hero') || ranked[0];
+    const all = visibleArticles();
+    if (!all.length) return emptyState();
+    const ranked = [...all].sort((a, b) => score(b) - score(a));
+    const top = all.find((a) => a.size === 'hero') || ranked[0];
     const rest = ranked.filter((a) => a !== top);
-    const featured = rest.filter((a) => a.size === 'large').slice(0, 3);
-    for (const a of rest) if (featured.length < 3 && !featured.includes(a)) featured.push(a);
+    const featured = rest.filter((a) => a.size === 'large').slice(0, 4);
+    for (const a of rest) if (featured.length < 4 && !featured.includes(a)) featured.push(a);
     const shown = new Set([top, ...featured]);
     const order = [top, ...featured];
 
-    const br = S.edition.briefing || {};
-    const brief = `<aside class="brief" aria-labelledby="brief-h">
-      <h2 id="brief-h">Das Wichtigste in 60 Sekunden</h2>
-      <h3>${esc(br.title || '')}</h3>
-      <p>${esc(br.text || '')}</p>
-      ${(br.points || []).length ? `<ol>${br.points.map((p) => {
-        const txt = typeof p === 'string' ? p : p.text;
-        const ref = typeof p === 'object' && p.article && list.some((a) => a.id === p.article) ? p.article : '';
-        return `<li>${ref ? `<a href="#a-${esc(ref)}">${esc(txt)}</a>` : `<span>${esc(txt)}</span>`}</li>`;
-      }).join('')}</ol>` : ''}
-    </aside>`;
-
-    let html = `<section class="lead band"><div class="lead-in">${hero(top)}${brief}</div></section>`;
-    html += `<section class="sec band"><div><div class="sec-h"><h2>Für dich ausgewählt</h2><p>nach deinen Interessen sortiert</p></div>
-      <div class="grid">${layout(featured).join('')}</div></div></section>`;
-
+    let main = box('Top-Meldungen', `<div class="cl">${story(top, 'lead')}${list(featured)}</div>`, { cls: 'top-box' });
     const topics = [...S.profile.topics].filter((t) => t.weight > 0).sort((a, b) => b.weight - a.weight);
+    let more = '';
     for (const t of topics) {
       const items = rest.filter((a) => a.topic === t.id && !shown.has(a));
       if (!items.length) continue;
       items.forEach((a) => shown.add(a));
       order.push(...items);
-      html += `<section class="sec band" id="sec-${esc(t.id)}" style="${tVars(t)}"><div>
-        <div class="sec-h"><h2><i></i>${esc(t.label)}</h2><a href="#t-${esc(t.id)}">Alle ${list.filter((a) => a.topic === t.id).length} ansehen</a></div>
-        <div class="grid">${layout(items).join('')}</div>
-      </div></section>`;
+      more += box(t.label, cluster(items), { href: `#t-${esc(t.id)}`, t });
     }
-    html += quickList();
     S.order = order.map((a) => a.id);
-    $('#main').innerHTML = html;
+    $('#main').innerHTML = `<div class="page">
+      <div class="p-top">${main}</div>
+      <aside class="p-side">${briefBox(all)}${quickList()}</aside>
+      <div class="p-rest">${more}</div>
+    </div>`;
+  }
+
+  function single(title, items, opts = {}) {
+    $('#main').innerHTML = `<div class="page one">${box(title, items, opts)}</div>`;
   }
 
   function renderTopic(id) {
@@ -319,20 +294,14 @@
     const items = visibleArticles().filter((a) => a.topic === id).sort((a, b) => score(b) - score(a));
     S.order = items.map((a) => a.id);
     if (!items.length) return emptyState(`Zu ${t.label} gibt es in dieser Ausgabe nichts.`);
-    $('#main').innerHTML = `<section class="sec band" style="${tVars(t)}"><div>
-      <div class="sec-h"><h2><i></i>${esc(t.label)}</h2><p>${items.length} Geschichten</p></div>
-      <div class="grid">${layout(items).join('')}</div>
-    </div></section>`;
+    single(t.label, cluster(items, 'lead'), { t });
   }
 
   function renderSaved() {
     const items = Object.values(store.saved).sort((a, b) => (b._savedAt || 0) - (a._savedAt || 0));
     S.order = items.map((a) => a.id);
-    if (!items.length) return emptyState('Noch nichts gemerkt. Tippe auf das Lesezeichen an einer Geschichte, um sie hier aufzuheben — auch über spätere Ausgaben hinweg.', 'Deine Merkliste');
-    $('#main').innerHTML = `<section class="sec band"><div>
-      <div class="sec-h"><h2>Gemerkt</h2><p>${items.length} Geschichten, bleiben über alle Ausgaben erhalten</p></div>
-      <div class="grid">${layout(items).join('')}</div>
-    </div></section>`;
+    if (!items.length) return emptyState('Noch nichts gemerkt. Tippe auf das Lesezeichen an einer Geschichte, um sie hier aufzuheben, auch über spätere Ausgaben hinweg.', 'Deine Merkliste');
+    single('Gemerkt', list(items, 2));
   }
 
   function renderSearch(q) {
@@ -343,16 +312,13 @@
       return terms.every((w) => text.includes(w));
     });
     S.order = items.map((a) => a.id);
-    $('#main').innerHTML = `<section class="sec band"><div>
-      <div class="sec-h"><h2>Suche: „${esc(q)}“</h2><p>${items.length} Treffer</p></div>
-      ${items.length ? `<div class="grid">${layout(items).join('')}</div>` : '<p class="hint">Nichts gefunden. Die Suche durchsucht diese Ausgabe und deine Merkliste.</p>'}
-    </div></section>`;
+    single(`Suche: „${q}“`, items.length ? list(items, 2) : '<p class="hint">Nichts gefunden. Die Suche durchsucht diese Ausgabe und deine Merkliste.</p>');
   }
 
   function emptyState(msg, title = 'Hier ist gerade nichts') {
     S.order = [];
     const noEdition = !S.edition;
-    $('#main').innerHTML = `<section class="band empty"><div>
+    $('#main').innerHTML = `<section class="empty"><div>
       <h2>${esc(noEdition ? 'Noch keine Ausgabe' : title)}</h2>
       <p>${esc(noEdition ? 'Sobald die Claude-Routine ihre erste Ausgabe geschrieben hat, erscheint sie hier.' : msg || 'Alle Themen sind ausgeblendet oder stummgeschaltet. Öffne die Einstellungen, um das zu ändern.')}</p>
     </div></section>`;

@@ -67,7 +67,7 @@ Für jeden Artikel in `articles`:
 | `relevance` | 0–100: wie wichtig für diese Person (Thema-Gewicht × Bedeutung × Neuheit) |
 | `size` | Genau **ein** Artikel `"hero"`, 2–3 `"large"`, der Rest `"normal"` |
 
-**Bilder:** Nimm ausschließlich Bild-URLs aus den Feeds (Zeile `img:` bei `candidates` oder das Feld `image` in `data/feeds.json`), passend zur jeweiligen Geschichte. Denk dir nie eine Bild-URL aus und baue keine URLs um. Ohne passendes Bild gilt `"image": null`, die Seite zeigt dann eine Themen-Grafik. Der `hero` sollte ein großes, querformatiges Bild haben. `credit` ist der Name der Quelle.
+**Bilder:** Jeder Artikel soll ein Bild haben. Bevorzuge deshalb Geschichten mit Bild, und wenn deine Hauptquelle keins hat, nimm das `img:` einer anderen Feed-Meldung *zur selben Geschichte*. Nimm ausschließlich Bild-URLs aus den Feeds (Zeile `img:` bei `candidates` oder das Feld `image` in `data/feeds.json`), passend zur jeweiligen Geschichte. Denk dir nie eine Bild-URL aus und baue keine URLs um. Ohne passendes Bild gilt `"image": null`. Nach dem Push ergänzt der Workflow „Bilder ergänzen“ dann automatisch das Vorschaubild der Quellseite; deshalb müssen Quellen echte Artikel-URLs sein (keine Google-News-Links). Der `hero` sollte ein großes, querformatiges Bild haben. `credit` ist der Name der Quelle.
 
 **Stil:** Folge `profile.style`. Sachlich, klar, aktive Sprache, kurze Sätze. Englische Quellen ins Deutsche übertragen, Eigennamen und Fachbegriffe (Commander, Game Changer, Average) dürfen bleiben.
 
