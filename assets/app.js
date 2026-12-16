@@ -88,8 +88,25 @@
   // ---------- Profil ----------
   function effectiveProfile() {
     if (store.profile && store.dirty) return store.profile;
+    // Gerade gespeichert, aber die Seite liefert noch das alte Profil aus
+    // (Veröffentlichen dauert ein paar Minuten): die eigene, neuere Fassung behalten.
+    const mine = store.profile?.updatedAt, theirs = S.repoProfile?.updatedAt;
+    if (mine && (!theirs || mine > theirs)) return structuredClone(store.profile);
     // Kopie, damit Bearbeitungen das geladene Repo-Profil nicht verändern
     return structuredClone(S.repoProfile || store.profile || { topics: [], muted: [] });
+  }
+
+  // Liest eine Datei frisch aus dem Repo (nur mit Token, sonst null)
+  async function repoFile(path) {
+    const repo = store.repo || S.site.repo, token = getToken();
+    if (!token || !/^[\w.-]+\/[\w.-]+$/.test(repo || '')) return null;
+    try {
+      const r = await fetch(`https://api.github.com/repos/${repo}/contents/${path}?ref=${encodeURIComponent(S.site.branch || 'main')}`, {
+        headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${token}`, 'X-GitHub-Api-Version': '2022-11-28' },
+        cache: 'no-store',
+      });
+      return r.ok ? JSON.parse(unb64((await r.json()).content)) : null;
+    } catch { return null; }
   }
 
   function touchProfile() {
@@ -607,9 +624,12 @@
     btn.disabled = true;
     setStatus('Speichere…', '');
     try {
+      S.profile.updatedAt = new Date().toISOString();
       await putFile('config/profile.json', S.profile, 'Profil über die News-Seite aktualisiert');
       await putFile('config/feedback.json', feedbackPayload(), 'Feedback von der News-Seite');
-      S.repoProfile = JSON.parse(JSON.stringify(S.profile));
+      S.repoProfile = structuredClone(S.profile);
+      // Gespeicherte Fassung lokal behalten, bis die Seite sie selbst ausliefert
+      store.profile = structuredClone(S.profile);
       store.dirty = false; store.feedbackDirty = false; persist();
       setStatus('Gespeichert. Die nächste Ausgabe nutzt dein neues Profil.', 'ok');
     } catch (e) {
@@ -805,7 +825,9 @@
       fetchJson('data/archive/index.json').catch(() => []),
     ]);
     if (site) S.site = { ...S.site, ...site };
-    S.repoProfile = profile;
+    // Mit Token das Profil frisch aus dem Repo holen (die Seite selbst kann ein paar Minuten hinterherhängen)
+    const fresh = await repoFile('config/profile.json');
+    S.repoProfile = fresh && (!profile?.updatedAt || (fresh.updatedAt || '') >= profile.updatedAt) ? fresh : profile;
     S.edition = edition;
     S.latest = edition;
     S.current = edition?.id || null;

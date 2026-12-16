@@ -110,7 +110,7 @@ async function candidates() {
     let best = null;
     for (const t of topics) {
       let s = 0;
-      for (const kw of t.keywords || []) {
+      for (const kw of t.keywords?.length ? t.keywords : [t.label]) {
         if (hits(title, kw)) s += 2;
         else if (hits(text, kw)) s += 1;
       }
