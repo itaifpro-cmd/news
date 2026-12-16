@@ -1,5 +1,12 @@
 [
  {
+  "id": "2026-12-16-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2026-12-16T18:55:00+01:00",
+  "count": 16,
+  "headline": "AI Hulud: Malware versteckt sich in Konfigurationsdateien für KI-Coding-Agenten"
+ },
+ {
   "id": "2026-12-16-morgen-2",
   "label": "Morgenausgabe",
   "generatedAt": "2026-12-16T10:05:00+01:00",

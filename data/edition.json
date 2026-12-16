@@ -1,680 +1,487 @@
 {
- "id": "2026-12-16-morgen-2",
- "label": "Morgenausgabe",
- "generatedAt": "2026-12-16T10:05:00+01:00",
- "briefing": {
-  "title": "Commander-Brackets neu sortiert, Claude baut Homescreen-Widgets",
-  "text": "Das überarbeitete Bracket-System macht aus der alten Bracket 3 die strengere Stufe „Clash“ ohne Zwei-Karten-Combos und schafft darüber eine eigene High-Power-Stufe. Anthropic lässt Claude jetzt Widgets für iPhone, iPad und Android bauen, OpenAI antwortet mit Skydive, das den Mac per Sprache steuert. An der Wall Street wachsen die Zweifel am KI-Boom, der DAX kämpft um die 25.000 Punkte. Und bei der Darts-WM endet ein Erstrundenkrimi mit einem 180er-Rekord.",
-  "points": [
-   {
-    "text": "Commander: Bracket 3 heißt jetzt „Clash“ und verbietet Zwei-Karten-Combos, High-Power wird zur eigenen Stufe.",
-    "article": "commander-brackets-clash-high-power"
-   },
-   {
-    "text": "Claude baut auf Zuruf eigene Homescreen-Widgets, als Beta für zahlende Nutzer.",
-    "article": "claude-widgets-homescreen"
-   },
-   {
-    "text": "OpenAI Skydive: ChatGPT steuert den Mac per Sprache – Pro-Nutzer in der EU bleiben vorerst außen vor.",
-    "article": "openai-skydive-mac-steuerung"
-   },
-   {
-    "text": "Wall Street: Der Dow verliert 1,62 Prozent, Zweifel an der Rendite von KI-Investitionen belasten.",
-    "article": "ki-zweifel-wall-street-dax"
-   },
-   {
-    "text": "Darts-WM: Searle schlägt Sykes im Sudden-Death-Leg, zusammen 21 Maximums.",
-    "article": "darts-wm-searle-sykes-rekord"
-   },
-   {
-    "text": "Angreifer nutzen Lücken in OnlyOffice, NetScaler und vCenter aus.",
-    "article": "angriffe-onlyoffice-netscaler-vcenter"
-   }
+  "id": "2026-12-16-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2026-12-16T18:55:00+01:00",
+  "briefing": {
+    "title": "Malware zielt auf KI-Coding-Agenten, EU und Indien besiegeln Freihandel",
+    "text": "Die Kampagne „AI Hulud“ schleust über gestohlene GitHub-Zugänge präparierte Konfigurationsdateien in Repositories ein, die beim Öffnen in Claude Code, Cursor oder Gemini CLI Zugangsdaten abgreifen können. In Brüssel haben EU und Indien ihr Freihandelsabkommen unterschrieben. Morgen dürfte die EZB die Zinsen zum dritten Mal in diesem Jahr anheben, der DAX rutscht unter 25.000 Punkte. Bei der Darts-WM fliegt Josh Rock gegen Adam Gawlas raus.",
+    "points": [
+      { "text": "AI Hulud: Präparierte Agent-Konfigurationen in GitHub-Repos können beim Öffnen in Claude Code und Co. Zugangsdaten stehlen.", "article": "ai-hulud-coding-agenten" },
+      { "text": "Google lässt im Gemini-Agenten für Unternehmen jetzt auch Claude-Modelle zu.", "article": "gemini-agent-claude-modelle" },
+      { "text": "EU und Indien unterzeichnen das Abkommen für eine Freihandelszone mit rund zwei Milliarden Menschen.", "article": "eu-indien-freihandel-unterzeichnet" },
+      { "text": "EZB: Märkte rechnen am Donnerstag fest mit der dritten Zinserhöhung des Jahres.", "article": "ezb-dritte-zinserhoehung" },
+      { "text": "Darts-WM: Gawlas schlägt Josh Rock 3:1, Doets und Owen ziehen souverän weiter.", "article": "darts-wm-gawlas-rock" },
+      { "text": "NemesIIS: Ein Wurm verbreitet sich selbstständig über ungepatchte IIS-Server.", "article": "nemesiis-wurm-iis" }
+    ]
+  },
+  "articles": [
+    {
+      "id": "ai-hulud-coding-agenten",
+      "topic": "ki",
+      "kicker": "Sicherheit",
+      "headline": "AI Hulud: Malware versteckt sich in Konfigurationsdateien für KI-Coding-Agenten",
+      "teaser": "Eine neue Variante des Shai-Hulud-Wurms schreibt präparierte Agent-Konfigurationen in GitHub-Repositories. Wer so ein Projekt in Claude Code, Cursor oder Gemini CLI öffnet, riskiert seine Zugangsdaten.",
+      "body": [
+        "Sicherheitsforscher haben eine Angriffskampagne entdeckt, die gezielt KI-Coding-Agenten ausnutzt. Die Angreifer verwenden gestohlene GitHub-Tokens, um in Repositories, die den Entwicklern selbst gehören, bösartige Konfigurationsdateien für Agenten abzulegen. Öffnet jemand das Projekt danach in einem passenden Werkzeug, kann darüber ein Lader starten, der Zugangsdaten abgreift. Genannt werden unter anderem Claude Code, Cursor und Gemini CLI.",
+        "AI Hulud ist eine Weiterentwicklung des Wurms Shai-Hulud, der schon frühere Lieferketten-Angriffe auf GitHub und npm prägte. Laut dem Bericht von AIR Research Lab waren rund 385 Repositories betroffen, 345 davon wurden am 7. Dezember innerhalb von 44 Minuten kompromittiert. Eine Analyse von Security Boulevard fand, dass viele der verwendeten GitHub-Konten schon bei einer früheren Kampagne aufgefallen waren.",
+        "Die Empfehlungen der Forscher: unbekannte oder verdächtige Repositories nicht direkt im KI-Werkzeug öffnen, sondern erst auf GitHub oder in einer Wegwerf-VM prüfen, und das automatische Ausführen von Befehlen durch Agenten einschränken. Wer eigene GitHub-Tokens im Einsatz hat, sollte ihre Rechte und Laufzeit überprüfen."
+      ],
+      "keyPoints": [
+        "Angreifer schreiben mit gestohlenen Tokens Agent-Konfigurationen in fremde Repos.",
+        "Betroffen sein können Claude Code, Cursor und Gemini CLI.",
+        "Rund 385 Repositories, 345 davon binnen 44 Minuten am 7. Dezember.",
+        "Schutz: Repos erst prüfen, automatische Befehlsausführung begrenzen."
+      ],
+      "whyItMatters": "Du arbeitest mit Claude Code – genau solche Projektdateien liest das Werkzeug beim Start. Ein kurzer Blick in neue Repos, bevor du sie mit einem Agenten öffnest, ist ab jetzt Pflicht.",
+      "image": {
+        "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/7/7/1/shutterstock_2290388447-9aec9323c8037ab6.jpeg",
+        "alt": "Symbolbild Schadsoftware",
+        "credit": "heise online"
+      },
+      "sources": [
+        { "name": "heise online", "title": "AI-Hulud: Dieser neuartige Virus zielt auf KI-Coding-Agenten", "url": "https://www.heise.de/news/AI-Hulud-Dieser-neuartige-Virus-zielt-auf-KI-Coding-Agenten-11563000.html" },
+        { "name": "Dark Reading", "title": "Shai-Hulud Returns, This Time Targeting AI Agents", "url": "https://darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents" },
+        { "name": "DevOps.com", "title": "AI Hulud campaign turns AI coding agent config files into a credential stealer", "url": "https://devops.com/ai-hulud-campaign-turns-ai-coding-agent-config-files-into-a-credential-stealer" }
+      ],
+      "publishedAt": "2026-12-16T11:04:00Z",
+      "relevance": 96,
+      "size": "hero"
+    },
+    {
+      "id": "gemini-agent-claude-modelle",
+      "topic": "ki",
+      "kicker": "Google",
+      "headline": "Googles Gemini-Agent für Firmen öffnet sich für Claude – OpenAI soll folgen",
+      "teaser": "Admins können im Gemini-Agenten für Unternehmen jetzt Claude Opus 5.5 und Sonnet 5.5 einschalten. OpenAI-Modelle sollen als Vorschau nachziehen.",
+      "body": [
+        "Google rollt seinen Gemini-Agenten für Unternehmen seit dem 9. Dezember weltweit aus und erlaubt darin erstmals Modelle der Konkurrenz. Administratoren können laut Berichten Claude Opus 5.5 und Claude Sonnet 5.5 von Anthropic freischalten; OpenAI-Modelle sollen etwa eine Woche später als Vorschau folgen. Verwaltet wird das über eine neue Admin-Konsole, in der auch Agenten und laufende Kosten zentral gesteuert werden.",
+        "Optimiert ist der Agent weiterhin für Googles eigenes Modell Gemini 4 Neon. Routineschritte kann das System auf günstigere Gemini-Modelle verteilen, um Kosten und Leistung auszubalancieren. Google positioniert sich damit als neutrale Plattform: Sobald OpenAI dazukommt, will der Konzern der einzige große Cloud-Anbieter sein, der die drei führenden geschlossenen Modellfamilien in einer Unternehmensplattform anbietet. Die Details stammen bislang vor allem aus Zusammenfassungen von Fachmedien."
+      ],
+      "keyPoints": [
+        "Claude Opus 5.5 und Sonnet 5.5 im Gemini-Agenten für Unternehmen.",
+        "OpenAI-Modelle sollen als Vorschau folgen.",
+        "Neue Admin-Konsole für Agenten, Modelle und Kosten."
+      ],
+      "whyItMatters": "Claude taucht damit auch in Googles Firmenumgebung auf – ein Zeichen, dass die großen Plattformen zunehmend auf Modellwahl statt Exklusivität setzen.",
+      "image": null,
+      "sources": [
+        { "name": "Computing.net", "title": "Google Opens Its Gemini Agent to Rival AI Models From Anthropic and OpenAI", "url": "https://computing.net/google-opens-its-gemini-agent-to-rival-ai-models-from-anthropic-and-openai/" },
+        { "name": "Trending Topics", "title": "Google Turns Gemini Into an AI Agent for Businesses, Lets in Rival Models", "url": "https://www.trendingtopics.eu/google-gemini-agent-business/" }
+      ],
+      "publishedAt": "2026-12-15T16:00:00Z",
+      "relevance": 86,
+      "size": "large"
+    },
+    {
+      "id": "claude-outlook-alle-plaene",
+      "topic": "ki",
+      "kicker": "Anthropic",
+      "headline": "Claude für Outlook kommt in alle bezahlten Pläne",
+      "teaser": "Die Outlook-Integration ist jetzt in Pro, Max, Team und Enterprise verfügbar. Laut Release-Notes kamen diese Woche weitere Neuerungen hinzu.",
+      "body": [
+        "Anthropic stellt Claude für Outlook laut einem Bericht vom 16. Dezember allen bezahlten Plänen zur Verfügung, also Pro, Max, Team und Enterprise. Damit lässt sich Claude direkt im Mailprogramm nutzen, statt Inhalte zwischen Fenstern zu kopieren.",
+        "Laut einer Übersicht von Release-Notes gab es in den vergangenen Tagen weitere Neuerungen: Design und Slides sollen in Claude Desktop allgemein verfügbar sein, Claude Code soll Sprachunterhaltungen und Remote-SSH-Sitzungen beherrschen, und Salesforce ist als Plugin in Claude allgemein verfügbar. Diese Angaben stammen aus einem Aggregator und sind nicht im Einzelnen von Anthropic bestätigt; wer sie nutzen will, prüft am besten die offiziellen Release-Notes."
+      ],
+      "keyPoints": [
+        "Claude für Outlook in Pro, Max, Team und Enterprise.",
+        "Laut Release-Notes: Sprache und Remote-SSH in Claude Code.",
+        "Salesforce-Plugin für Claude allgemein verfügbar."
+      ],
+      "whyItMatters": "Neue Funktionen in Claude und Claude Code betreffen dich direkt – vor allem Sprache und SSH-Sitzungen könnten deinen Arbeitsablauf ändern.",
+      "image": null,
+      "sources": [
+        { "name": "Crypto Briefing", "title": "Anthropic makes Claude for Outlook available on all paid plans", "url": "https://cryptobriefing.com/anthropic-claude-outlook-all-paid-plans/" },
+        { "name": "Releasebot", "title": "Anthropic Release Notes – Dezember 2026", "url": "https://releasebot.io/updates/anthropic" }
+      ],
+      "publishedAt": "2026-12-16T12:00:00Z",
+      "relevance": 82,
+      "size": "normal"
+    },
+    {
+      "id": "eu-indien-freihandel-unterzeichnet",
+      "topic": "welt",
+      "kicker": "Handel",
+      "headline": "EU und Indien unterschreiben Abkommen für die größte Freihandelszone der Welt",
+      "teaser": "Premierminister Modi kam eigens nach Brüssel. Bis das Abkommen gilt, müssen aber noch Parlament und Rat zustimmen und Indien ratifizieren.",
+      "body": [
+        "Nach jahrelangen Verhandlungen haben die EU und Indien am Mittwoch in Brüssel ihr Freihandelsabkommen unterzeichnet. Premierminister Narendra Modi besiegelte es mit Kommissionspräsidentin Ursula von der Leyen und Ratspräsident António Costa. Die Freihandelszone umfasst rund zwei Milliarden Menschen. Modi sprach von einem historischen Wendepunkt.",
+        "Das Abkommen soll den Handel für mehr als 96 Prozent der EU-Exporte nach Indien und mehr als 99 Prozent der indischen Exporte in die EU liberalisieren. Die EU-Kommission erwartet, dass sich die Warenausfuhren nach Indien bis 2032 verdoppeln. Deutsche Unternehmen hoffen laut Tagesschau auf deutlich mehr Aufträge, die Commerzbank verweist aber auf Hürden wie Bürokratie, Korruption und Wechselkursrisiken.",
+        "Mit der Unterschrift ist das Abkommen noch nicht in Kraft. Es folgen die Zustimmung des Europäischen Parlaments, ein weiterer Ratsbeschluss und die Ratifizierung durch Indien. Politisch abgeschlossen worden waren die Verhandlungen bereits Ende Januar."
+      ],
+      "keyPoints": [
+        "Unterzeichnung in Brüssel durch Modi, von der Leyen und Costa.",
+        "Liberalisierung für über 96 % der EU-Exporte nach Indien.",
+        "Noch nötig: EU-Parlament, Rat, Ratifizierung in Indien."
+      ],
+      "whyItMatters": "Eine der größten Wirtschaftsnachrichten des Jahres – mit Folgen für deutsche Exporteure und damit auch für den Aktienmarkt.",
+      "image": {
+        "url": "https://images.tagesschau.de/image/ad5155fa-c9db-4b4f-aa2c-bbb2aecea953/AAABon6ENbM/AAABnSSvrFg/16x9-big/flaggen-indien-eu-100.jpg?width=1920",
+        "alt": "Flaggen von Indien und der EU",
+        "credit": "tagesschau"
+      },
+      "sources": [
+        { "name": "tagesschau", "title": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?", "url": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html" },
+        { "name": "tagesschau", "title": "Wie deutsche Firmen vom Freihandel mit Indien profitieren", "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html" },
+        { "name": "t-online", "title": "EU unterzeichnet Freihandelsabkommen mit wichtigem Partner", "url": "https://t-online.de/nachrichten/ausland/eu/id_101581098/eu-unterzeichnet-freihandelsabkommen-mit-indien-zwei-milliarden-menschen.html" }
+      ],
+      "publishedAt": "2026-12-16T12:12:35Z",
+      "relevance": 80,
+      "size": "large"
+    },
+    {
+      "id": "darts-wm-gawlas-rock",
+      "topic": "darts",
+      "kicker": "Darts-WM",
+      "headline": "Gawlas wirft Josh Rock raus – Doets und Owen ohne Satzverlust weiter",
+      "teaser": "Der an 13 gesetzte Nordire scheitert schon in Runde eins am Tschechen Adam Gawlas. Auch Christian Perez sorgt für eine Überraschung.",
+      "body": [
+        "Für Josh Rock ist die Darts-WM bereits nach dem ersten Spiel vorbei. Der an Position 13 gesetzte Nordire verlor am Mittwochnachmittag im Alexandra Palace 1:3 gegen den ungesetzten Tschechen Adam Gawlas. Rock lag schnell mit 0:2 Sätzen zurück, holte den dritten Satz, doch Gawlas machte im vierten alles klar. Gawlas spielte einen Average von 89,90 und warf sechs 180er, Rock kam auf 86,97 und drei Maximums.",
+        "Gawlas hatte seine Tour Card erst im Januar über die Q-School zurückgewonnen. Für Rock endet damit eine enttäuschende Saison, die im Februar noch mit seinem Debüt in der Premier League begonnen hatte.",
+        "In der gleichen Session gewann Kevin Doets (Nr. 17) 3:0 gegen Dawid Herberg und trifft am Sonntag auf Connor Scutt. Rob Owen besiegte David Cameron mit einem 104er-Average ebenfalls 3:0. Und Christian Perez von den Philippinen schlug Sebastian Białecki 3:1 – für ihn ist es der erste Einzug in die zweite WM-Runde."
+      ],
+      "keyPoints": [
+        "Gawlas – Rock 3:1, Rock als Nr. 13 raus.",
+        "Doets – Herberg 3:0, Owen – Cameron 3:0 (104er-Average).",
+        "Perez erstmals in Runde zwei."
+      ],
+      "whyItMatters": "Der nächste gesetzte Spieler fällt früh – die obere Turnierhälfte wird damit offener.",
+      "image": null,
+      "sources": [
+        { "name": "RTÉ", "title": "Early exit for Antrim's Rock at World Championship", "url": "https://www.rte.ie/sport/darts/2026/1216/1603156-early-exit-for-antrims-rock-at-world-championship/" },
+        { "name": "Flashscore", "title": "Gawlas knocks Rock out of World Darts Championship as Doets stumbles through", "url": "https://www.flashscore.co.za/news/darts-pdc-world-championship-gawlas-knocks-rock-out-of-world-darts-championship-as-doets-stumbles-through/SUIDnD9M/" },
+        { "name": "SPORT1", "title": "Darts-WM: Geheimfavorit Doets eine Runde weiter", "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-geheimfavorit-doets-eine-runde-weiter" }
+      ],
+      "publishedAt": "2026-12-16T17:00:00Z",
+      "relevance": 82,
+      "size": "large"
+    },
+    {
+      "id": "ezb-dritte-zinserhoehung",
+      "topic": "neues-thema-y5x",
+      "kicker": "EZB",
+      "headline": "EZB vor dritter Zinserhöhung – der DAX fällt unter 25.000 Punkte",
+      "teaser": "Am Donnerstag dürfte die Notenbank den Einlagensatz auf 2,75 Prozent anheben. Offen ist, ob damit der Gipfel erreicht ist.",
+      "body": [
+        "Die Märkte rechnen fest damit, dass die Europäische Zentralbank am Donnerstag die Zinsen zum dritten Mal in diesem Jahr erhöht. In einer Reuters-Umfrage erwarten alle befragten Ökonomen eine Anhebung des Einlagensatzes auf 2,75 Prozent. Grund ist vor allem die hartnäckig hohe Inflation, die von gestiegenen Energiepreisen getrieben wird.",
+        "Ob danach Schluss ist, ist umstritten: 46 von 71 Ökonomen sehen bei 2,75 Prozent den Zinsgipfel, Bundesbankpräsident Joachim Nagel hält weitere Schritte für möglich. Die Tagesschau beschreibt viel Verunsicherung an den Märkten. Die Pressekonferenz ist für 14:15 Uhr angesetzt, am selben Tag entscheidet auch die Bank of England.",
+        "Die Zinssorgen belasten die Börsen: Der DAX fiel am Mittwoch deutlich unter die Marke von 25.000 Punkten und pendelte später um diesen Wert, gestützt von Hoffnungen auf eine Erholung in den USA."
+      ],
+      "keyPoints": [
+        "Erwartet: Einlagensatz steigt auf 2,75 Prozent.",
+        "Dritte Erhöhung 2026, getrieben von Energiepreisen.",
+        "DAX zeitweise deutlich unter 25.000 Punkten."
+      ],
+      "whyItMatters": "Für dein Finanzen-Thema die wichtigste Entscheidung der Woche: Höhere Zinsen bewegen Aktien, Anleihen und Tagesgeld gleichermaßen.",
+      "image": {
+        "url": "https://images.tagesschau.de/image/a6552e39-faba-4ed3-9dc2-ac5cf71506f1/AAABon5OCII/AAABnSSvrFg/16x9-big/ezb-524.jpg?width=1920",
+        "alt": "Gebäude der Europäischen Zentralbank in Frankfurt",
+        "credit": "tagesschau"
+      },
+      "sources": [
+        { "name": "tagesschau", "title": "Marktbericht: EZB vor weiterer Zinserhöhung", "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html" },
+        { "name": "cash-online", "title": "Warum die EZB trotz sinkender Inflation die Zinsen weiter anheben dürfte", "url": "https://www.cash-online.de/a/warum-die-ezb-trotz-sinkender-inflation-die-zinsen-weiter-anheben-duerfte-733277/" },
+        { "name": "cash-online", "title": "Dritte EZB-Zinserhöhung erwartet: Für 46 von 71 Ökonomen ist dann Schluss", "url": "https://www.cash-online.de/a/dritte-ezb-zinserhoehung-erwartet-fuer-46-von-71-oekonomen-ist-dann-schluss-733260/" }
+      ],
+      "publishedAt": "2026-12-16T13:04:58Z",
+      "relevance": 78,
+      "size": "normal"
+    },
+    {
+      "id": "nemesiis-wurm-iis",
+      "topic": "tech",
+      "kicker": "Sicherheit",
+      "headline": "NemesIIS: Wurm verbreitet sich selbstständig über ungepatchte IIS-Server",
+      "teaser": "Eset hat einen Wurm entdeckt, der die kritische NemesIIS-Lücke automatisiert ausnutzt. Angriffe laufen seit dem Patch am 8. Dezember.",
+      "body": [
+        "Die Lücke NemesIIS (CVE-2026-142748) erlaubt es, ohne Anmeldung Code auf Windows-Servern auszuführen, auf denen klassische ASP.NET-Anwendungen unter IIS laufen. Microsoft hat sie am 8. Dezember geschlossen, ausgenutzt wurde sie schon wenige Stunden später. Jetzt meldet Eset einen Wurm namens NemesIIS Autohunt, der verwundbare Server selbstständig sucht, angreift und meldet; Esets Erkennungsregeln fanden binnen 16 Stunden 91 Webshells auf 48 Servern.",
+        "Andere Sicherheitsfirmen sehen breite Aktivität: Sophos untersuchte zwischen dem 8. und 13. Dezember Vorfälle auf mehr als 1.600 IIS-Servern, mehrere Ransomware-Gruppen nutzen die Lücke als Einfallstor. Empfohlen wird, alle aus dem Internet erreichbaren IIS-Server mit ASP.NET sofort zu patchen und auf kompromittierten Systemen die ASP.NET-Machine-Keys neu zu erzeugen."
+      ],
+      "keyPoints": [
+        "CVE-2026-142748: Codeausführung ohne Anmeldung auf IIS/ASP.NET.",
+        "Eset: selbstverbreitender Wurm „NemesIIS Autohunt“.",
+        "Patchen und bei Befall Machine-Keys neu erzeugen."
+      ],
+      "whyItMatters": "Wenn du irgendwo noch ASP.NET-Anwendungen auf IIS betreust, ist das gerade eine der akutesten Lücken im Netz.",
+      "image": {
+        "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/2/3/shutterstock_2602293623-21846d4f46c972bc.jpeg",
+        "alt": "Symbolbild Cyberangriff",
+        "credit": "heise online"
+      },
+      "sources": [
+        { "name": "heise online", "title": "„NemesIIS“: Wurm verbreitet sich auf anfälligen IIS-Servern", "url": "https://www.heise.de/news/NemesIIS-Wurm-befaellt-anfaellige-IIS-Server-11562528.html" },
+        { "name": "ESET", "title": "NemesIIS vulnerability in Microsoft .NET Framework", "url": "https://eset.com/blog/en/business-topics/threat-landscape/nemesiis-vulnerability-microsoft-net-framework/" },
+        { "name": "Sophos", "title": "NemesIIS leads to multiple strains of ransomware", "url": "https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware" }
+      ],
+      "publishedAt": "2026-12-16T08:58:00Z",
+      "relevance": 74,
+      "size": "normal"
+    },
+    {
+      "id": "anthropic-nasdaq-100",
+      "topic": "neues-thema-y5x",
+      "kicker": "Anthropic-Aktie",
+      "headline": "Anthropic zieht am 21. Dezember in den Nasdaq-100 ein",
+      "teaser": "Dank einer Schnellaufnahme-Regel kommt der Claude-Entwickler kurz nach dem Börsengang in den Index. Indexfonds müssen kräftig zukaufen.",
+      "body": [
+        "Anthropic wird vor Handelsbeginn am Montag, 21. Dezember, in den Nasdaq-100 aufgenommen. Möglich macht das eine Regel, nach der große Neuzugänge schon nach 15 Handelstagen in den Index kommen können. Gleichzeitig steigen General Motors, Hilton, Kimberly-Clark und Medline auf; CoreWeave, Alnylam, DexCom, Microchip Technology und Old Dominion Freight Line fliegen heraus.",
+        "J.P. Morgan schätzt, dass Indexfonds Anthropic-Aktien für rund 12,7 Milliarden Dollar kaufen müssen; ein geringer Streubesitz könnte die Summe aber deutlich drücken. Die Käufe dürften laut Berichten schon zum Handelsschluss am 18. Dezember fällig werden. Zudem lief am 15. Dezember die erste große Haltefrist nach dem Börsengang aus, wodurch bis zu 303 Millionen Aktien frei handelbar werden können."
+      ],
+      "keyPoints": [
+        "Aufnahme in den Nasdaq-100 am 21. Dezember.",
+        "Indexfonds müssen laut J.P. Morgan rund 12,7 Mrd. Dollar investieren.",
+        "Erste Lockup-Frist lief am 15. Dezember aus."
+      ],
+      "whyItMatters": "Hier treffen deine Themen KI und Finanzen direkt aufeinander: Der Claude-Entwickler wird zum Schwergewicht in einem der wichtigsten Tech-Indizes.",
+      "image": null,
+      "sources": [
+        { "name": "CNBC", "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules", "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html" },
+        { "name": "Investing.com (Reuters)", "title": "Anthropic to join tech heavyweights in Nasdaq 100 on December 21", "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213" }
+      ],
+      "publishedAt": "2026-12-15T12:00:00Z",
+      "relevance": 72,
+      "size": "normal"
+    },
+    {
+      "id": "spd-schwesig-heil-doppelspitze",
+      "topic": "welt",
+      "kicker": "SPD",
+      "headline": "Schwesig will die SPD gemeinsam mit Hubertus Heil führen",
+      "teaser": "Die Frage nach dem Co-Vorsitz scheint beantwortet: Schwesig und Heil wollen im Januar gemeinsam kandidieren.",
+      "body": [
+        "Bei der SPD zeichnet sich die neue Doppelspitze ab. Manuela Schwesig will die Partei gemeinsam mit Hubertus Heil führen, wie das ARD-Hauptstadtstudio aus Parteikreisen erfuhr. Beide wollen im Januar für den Parteivorsitz kandidieren. Präsidium und Parteivorstand hatten Schwesig zuvor einstimmig als Teil einer Doppelspitze nominiert.",
+        "Heil, früherer Bundesarbeitsminister, hatte seine Kandidatur bereits erklärt; der Arbeitnehmerflügel der Partei hatte sich für das Duo ausgesprochen, aus Nordrhein-Westfalen gab es laut ZDF Widerstand. Gewählt wird auf dem Parteitag in Bremen am 16. und 17. Januar. Lars Klingbeil tritt nicht erneut an."
+      ],
+      "keyPoints": [
+        "Doppelspitze Schwesig/Heil zeichnet sich ab.",
+        "Wahl auf dem Parteitag am 16./17. Januar in Bremen.",
+        "Klingbeil kandidiert nicht erneut."
+      ],
+      "whyItMatters": "Die Antwort auf die Frage aus der Morgenausgabe: Wer mit Schwesig die SPD führen soll, ist nun weitgehend klar.",
+      "image": {
+        "url": "https://images.tagesschau.de/image/65b2e04b-e548-4d0e-b94d-9d957d9fa5e1/AAABon5cZMk/AAABnSSvrFg/16x9-big/schwesig-heil-102.jpg?width=1920",
+        "alt": "Manuela Schwesig und Hubertus Heil",
+        "credit": "tagesschau"
+      },
+      "sources": [
+        { "name": "tagesschau", "title": "Neue SPD-Führung: Schwesig für Doppelspitze mit Heil", "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-100.html" },
+        { "name": "ZDFheute", "title": "SPD-Vorsitz: Schwesig und Heil als Doppelspitze", "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-heil-doppelspitze-100.html" }
+      ],
+      "publishedAt": "2026-12-16T12:20:39Z",
+      "relevance": 66,
+      "size": "normal"
+    },
+    {
+      "id": "ukraine-russland-gefangenenaustausch",
+      "topic": "welt",
+      "kicker": "Ukraine-Krieg",
+      "headline": "Ukraine und Russland tauschen erneut Hunderte Kriegsgefangene aus",
+      "teaser": "Der bislang größte Gefangenenaustausch des Krieges geht weiter. Vor Weihnachten sollen weitere Übergaben folgen.",
+      "body": [
+        "Russland und die Ukraine haben erneut jeweils Hunderte Kriegsgefangene übergeben, berichtet die Tagesschau. Noch vor Weihnachten soll der bislang größte Austausch zwischen den Kriegsparteien fortgesetzt werden. Nach Angaben von US-Präsident Trump sollen insgesamt 3.404 Gefangene freikommen, jeweils 1.702 pro Seite; US-Gesandter Steve Witkoff hatte von dem größten Austausch des Krieges gesprochen.",
+        "Parallel zeichnet sich eine befristete Feuerpause über die Feiertage ab. Trump nannte Zeiträume um Weihnachten, den Jahreswechsel und das orthodoxe Weihnachtsfest Anfang Januar. Russland bestätigte die Daten, erklärte aber, die Initiative gehe von Präsident Putin aus. Ob die Feuerpause hält, ist offen."
+      ],
+      "keyPoints": [
+        "Erneut Hunderte Gefangene auf beiden Seiten übergeben.",
+        "Insgesamt sollen laut Trump 3.404 Menschen freikommen.",
+        "Befristete Feuerpause über die Feiertage angekündigt."
+      ],
+      "whyItMatters": "Eines der wenigen hoffnungsvollen Signale aus dem Ukraine-Krieg in diesem Jahr – und ein Test für die angekündigte Feiertagswaffenruhe.",
+      "image": {
+        "url": "https://images.tagesschau.de/image/bc86fc63-6c3d-4ae7-8ce3-cbeeedd06302/AAABon8kye4/AAABnSSvrFg/16x9-big/ukraine-russland-gefangenenaustausch-132.jpg?width=1920",
+        "alt": "Freigelassene Kriegsgefangene nach dem Austausch",
+        "credit": "tagesschau"
+      },
+      "sources": [
+        { "name": "tagesschau", "title": "Ukraine und Russland setzen Gefangenenaustausch fort", "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html" },
+        { "name": "Salzburg24 (APA)", "title": "Neuntägige Feuerpause und großer Gefangenenaustausch", "url": "https://www.salzburg24.at/news/welt/hoffnung-ueber-die-weihnachts-feiertage-neuntaegige-feuerpause-und-grosser-gefangenenaustausch-in-der-ukraine-art-347632" }
+      ],
+      "publishedAt": "2026-12-16T13:57:27Z",
+      "relevance": 62,
+      "size": "normal"
+    },
+    {
+      "id": "digitaler-fuehrerschein-start",
+      "topic": "tech",
+      "kicker": "Digitalisierung",
+      "headline": "Digitaler Führerschein gestartet: Bei Kontrollen reicht jetzt das Handy",
+      "teaser": "Die Fahrerlaubnis lässt sich in der i-Kfz-App des Kraftfahrt-Bundesamts hinterlegen. Im Ausland braucht man weiter die Karte.",
+      "body": [
+        "Seit Mittwoch können Autofahrer in Deutschland bei einer Verkehrskontrolle ihren Führerschein auf dem Smartphone vorzeigen. Er wird in der kostenlosen i-Kfz-App des Kraftfahrt-Bundesamts hinterlegt, die es für Android und iOS gibt, und beim Einrichten mit dem Personalausweis verknüpft. Laut Verkehrsministerium muss man bei der Kontrolle zusätzlich Personalausweis oder Pass dabeihaben.",
+        "Die digitale Variante gilt vorerst nur innerhalb Deutschlands, für Fahrten ins Ausland bleibt die Plastikkarte nötig. An einer EU-weiten Lösung wird nach Angaben der Tagesschau bereits gearbeitet. Den digitalen Fahrzeugschein gibt es in derselben App schon länger."
+      ],
+      "keyPoints": [
+        "Führerschein in der i-Kfz-App des KBA.",
+        "Ausweis oder Pass bei Kontrollen zusätzlich nötig.",
+        "Gilt nur in Deutschland, EU-Lösung in Arbeit."
+      ],
+      "whyItMatters": "Ein Stück Verwaltungsdigitalisierung, das du sofort im Alltag nutzen kannst – vorausgesetzt, der Akku hält.",
+      "image": {
+        "url": "https://img.zeit.de/mobilitaet/2026-12/digitaler-fuehrerschein-i-kfz-app-polizeikontrolle-foto-1/original__640x360",
+        "alt": "Führerschein und Smartphone mit i-Kfz-App",
+        "credit": "ZEIT ONLINE"
+      },
+      "sources": [
+        { "name": "tagesschau", "title": "Ab heute gilt der digitale Führerschein", "url": "https://www.tagesschau.de/inland/innenpolitik/digitaler-fuehrerschein-116.html" },
+        { "name": "ZEIT ONLINE", "title": "Digitaler Führerschein in der i-Kfz-App", "url": "https://www.zeit.de/mobilitaet/2026-12/digitaler-fuehrerschein-i-kfz-app-polizeikontrolle" },
+        { "name": "Bundesministerium für Verkehr", "title": "Digitaler Führerschein", "url": "https://www.bmv.de/SharedDocs/DE/Artikel/K/digitaler-fuehrerschein.html" }
+      ],
+      "publishedAt": "2026-12-16T14:10:22Z",
+      "relevance": 60,
+      "size": "normal"
+    },
+    {
+      "id": "ben-schneider-darts-talent",
+      "topic": "darts",
+      "kicker": "Nachwuchs",
+      "headline": "Zwölf Jahre alt, schon in der Spitze: Ben Schneider mischt die Darts-Welt auf",
+      "teaser": "Mit neun schaute er die WM im Ally Pally, heute schlägt der Zwölfjährige Tour-Card-Spieler.",
+      "body": [
+        "Mit neun Jahren verfolgte Ben Schneider die Darts-WM im Fernsehen und wünschte sich eine Dartscheibe zum Geburtstag. Drei Jahre später gehört er laut Sportschau als Jüngster zu den besten 16 der U18-Darts-WM in Gibraltar. Die Sportschau widmet dem deutschen Talent passend zur laufenden WM ein Porträt.",
+        "Für Aufsehen sorgte Schneider zuvor bei der MyDartCoach Championship 2026: Dort setzte er sich laut DartsNews gegen 487 Konkurrenten durch, darunter auch Inhaber einer PDC Tour Card, und gewann das Finale 6:3 gegen den 16-jährigen Elias Jahn. Einen Ausrüstervertrag hat er bereits."
+      ],
+      "keyPoints": [
+        "Zwölfjähriger aus Deutschland, Top 16 bei der U18-WM.",
+        "Sieg bei der MyDartCoach Championship gegen 487 Gegner.",
+        "Finale 6:3 gegen Elias Jahn."
+      ],
+      "whyItMatters": "Du verfolgst deutsche Spieler – hier wächst womöglich einer heran, von dem man in einigen Jahren im Ally Pally hört.",
+      "image": {
+        "url": "https://images.sportschau.de/image/c60c83bd-5b70-4fd2-b9f1-ade435b9fedf/AAABon379o8/AAABnSSvrFg/16x9-big/ben-schneider-100.jpg?width=1920",
+        "alt": "Nachwuchsspieler Ben Schneider an der Dartscheibe",
+        "credit": "Sportschau"
+      },
+      "sources": [
+        { "name": "Sportschau", "title": "12-Jähriger erobert die Darts-Welt", "url": "https://www.sportschau.de/darts/12-jaehriger-erobert-die-darts-welt,video-moma-darts-talent-100.html" },
+        { "name": "DartsNews", "title": "12-year-old German darts prodigy beats PDC Tour Card holders", "url": "https://dartsnews.com/other/12-year-old-german-darts-prodigy-beats-pdc-tour-card-holders-and-487-rivals-win-mydartcoach-championship" }
+      ],
+      "publishedAt": "2026-12-16T13:11:27Z",
+      "relevance": 60,
+      "size": "normal"
+    },
+    {
+      "id": "mtg-mirage-tutors-geschichte",
+      "topic": "mtg",
+      "kicker": "MTG-Geschichte",
+      "headline": "Vier Tutoren aus Mirage – und wie sie Magic seit 30 Jahren prägen",
+      "teaser": "Mystical, Worldly, Enlightened und Vampiric Tutor stammen aus dem Mirage-Block. Polygon zeichnet nach, warum sie bis heute jedes Commander-Deck beeinflussen.",
+      "body": [
+        "Polygon widmet den Tutoren aus dem Mirage-Block einen ausführlichen Rückblick: Mystical Tutor, Worldly Tutor, Enlightened Tutor und Vampiric Tutor erschienen vor rund 30 Jahren und gehören bis heute zu den bekanntesten Suchkarten des Spiels. Der Artikel beschreibt, wie diese vier Sprüche den Umgang mit Kartensuche im Design von Magic dauerhaft verändert haben.",
+        "Für Commander-Spieler ist das Thema aktuell: Tutoren sind ein zentraler Baustein für Combo-Decks, und nach der Bracket-Reform mit dem Verbot von Zwei-Karten-Combos in Bracket 3 entscheidet ihre Zahl im Deck mit darüber, wie stark ein Deck tatsächlich ist."
+      ],
+      "keyPoints": [
+        "Vier Tutoren aus dem Mirage-Block, rund 30 Jahre alt.",
+        "Polygon-Rückblick auf ihren Einfluss aufs Spieldesign.",
+        "Relevant für die Einstufung von Combo-Decks."
+      ],
+      "whyItMatters": "Hintergrundwissen für Deckbau und Bracket-Einstufung – gerade jetzt, wo Combos neu bewertet werden.",
+      "image": {
+        "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vampiric-tutor-visions-header.jpg",
+        "alt": "Kartenillustration von Vampiric Tutor",
+        "credit": "Polygon"
+      },
+      "sources": [
+        { "name": "Polygon", "title": "How Magic: The Gathering's Mirage Block Tutors Changed the Game Forever", "url": "https://www.polygon.com/magic-the-gathering-mirage-block-tutors/" }
+      ],
+      "publishedAt": "2026-12-16T11:01:18Z",
+      "relevance": 64,
+      "size": "normal"
+    },
+    {
+      "id": "star-trek-commander-prognose",
+      "topic": "mtg",
+      "kicker": "Commander",
+      "headline": "Star-Trek-Commander: Welche einfarbigen Legenden werden wirklich gespielt?",
+      "teaser": "EDHREC tippt, welche Star-Trek-Commander binnen eines Jahres auf mehr als 1.200 Decks kommen.",
+      "body": [
+        "Mit Star Trek steht das nächste große Crossover für Commander an. EDHREC startet eine Serie, in der Autor Kyle für jede einfarbige Star-Trek-Legende vorhersagt, ob sie innerhalb eines Jahres mehr als 1.200 registrierte Decks erreicht – oder darunter bleibt.",
+        "Teil eins behandelt die einfarbigen Commander, weitere Teile sollen folgen. Für Deckbauer ist das eine schnelle Orientierung, welche neuen Legenden das Potenzial für eine eigene Spielergemeinde haben, bevor man Karten kauft."
+      ],
+      "keyPoints": [
+        "Prognose-Serie zu den Star-Trek-Commandern.",
+        "Maßstab: 1.200 EDHREC-Decks binnen eines Jahres.",
+        "Teil eins: einfarbige Legenden."
+      ],
+      "whyItMatters": "Wenn du für Star Trek schon Commander-Ideen hast, siehst du hier, welche Legenden die Community voraussichtlich am meisten spielt.",
+      "image": {
+        "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/11/trk-68-kobayashi-maru-scenario.jpg",
+        "alt": "Kartenillustration Kobayashi Maru Scenario",
+        "credit": "EDHREC"
+      },
+      "sources": [
+        { "name": "EDHREC", "title": "The Over/Under – Predicting the Popularity of Star Trek Commanders, Part 1", "url": "https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-star-trek-commanders-part-1-mono-color/" }
+      ],
+      "publishedAt": "2026-12-16T11:30:16Z",
+      "relevance": 62,
+      "size": "normal"
+    },
+    {
+      "id": "oracle-patchday-dezember",
+      "topic": "tech",
+      "kicker": "Patchday",
+      "headline": "Oracle verteilt am Dezember-Patchday rund 300 Sicherheitsflicken",
+      "teaser": "Betroffen sind zahlreiche Produkte, darunter Fusion Middleware und E-Business Suite. Einige Lücken sind kritisch.",
+      "body": [
+        "Oracle hat am Dienstag sein Dezember-Sicherheitsupdate veröffentlicht. Heise zählt 305 Flicken, Oracles Vorankündigung hatte 300 neue Patches genannt. Einige der geschlossenen Lücken stuft der Hersteller als kritisch ein. Laut Vorankündigung entfallen allein 62 Patches auf Fusion Middleware und 27 auf die E-Business Suite.",
+        "Administratoren sollten die Risikomatrizen im offiziellen Advisory prüfen und die betroffenen Systeme zügig aktualisieren. Der nächste reguläre Oracle-Termin ist laut Hersteller der 16. Februar 2027."
+      ],
+      "keyPoints": [
+        "Rund 300 Sicherheitsflicken (heise: 305).",
+        "62 für Fusion Middleware, 27 für E-Business Suite.",
+        "Nächster Termin: 16. Februar 2027."
+      ],
+      "whyItMatters": "Falls du mit Oracle-Software, Java-Middleware oder MySQL zu tun hast: Patchday-Notizen jetzt durchsehen.",
+      "image": {
+        "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/7/3/1/Oracle-Problem-Sicherheit-0a35352190a242f8.png",
+        "alt": "Oracle-Logo mit Warnsymbol",
+        "credit": "heise online"
+      },
+      "sources": [
+        { "name": "heise online", "title": "Oracle verteilt 305 Softwareflicken am Dezember-Patchday", "url": "https://www.heise.de/news/Oracle-Patchday-305-Sicherheitspatches-fuer-diverse-Programme-11562920.html" },
+        { "name": "Oracle", "title": "Critical Security Patch Update – December 2026", "url": "https://www.oracle.com/security-alerts/cspudec2026.html" }
+      ],
+      "publishedAt": "2026-12-16T10:59:00Z",
+      "relevance": 54,
+      "size": "normal"
+    },
+    {
+      "id": "palworld-side-by-side-update",
+      "topic": "games",
+      "kicker": "Palworld",
+      "headline": "Palworld 1.1 „Side by Side“: Turmbosse lassen sich jetzt rekrutieren",
+      "teaser": "Das kostenlose Update ist erschienen und erfüllt einen der größten Wünsche der Community.",
+      "body": [
+        "Pocketpair hat das Update 1.1 „Side by Side“ für Palworld veröffentlicht. Wichtigste Neuerung: Die Turmbosse lassen sich nun als Verbündete rekrutieren – ein Feature, das sich viele Spieler lange gewünscht hatten. Das Update ist kostenlos.",
+        "Laut Polygon bringt die Version außerdem einen neuen, extremen Schwierigkeitsgrad sowie Komfortverbesserungen für Basen und Erkundung. Publishing-Chef John Buckley hatte 1.1 vorab als Update bezeichnet, das vor allem auf Wünschen der Spieler beruht."
+      ],
+      "keyPoints": [
+        "Turmbosse als Verbündete rekrutierbar.",
+        "Neuer extremer Schwierigkeitsgrad laut Polygon.",
+        "Kostenloses Update."
+      ],
+      "whyItMatters": "Falls Palworld bei dir noch installiert ist: ein guter Anlass für eine Runde über die Feiertage.",
+      "image": {
+        "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/palworld-treasure.png",
+        "alt": "Szene aus Palworld",
+        "credit": "Polygon"
+      },
+      "sources": [
+        { "name": "Polygon", "title": "Palworld's Side By Side Update Officially Arrives With Big Changes", "url": "https://www.polygon.com/palworld-v1-1-side-by-side-update-patch-notes/" },
+        { "name": "GamingOnLinux", "title": "Palworld Side by Side update launches December 15", "url": "https://www.gamingonlinux.com/2026/12/palworld-side-by-side-update-launches-december-15/" }
+      ],
+      "publishedAt": "2026-12-16T13:58:31Z",
+      "relevance": 44,
+      "size": "normal"
+    }
+  ],
+  "quickHits": [
+    { "topic": "mtg", "text": "EDHREC rankt alle 13 Commander-Karten, die Artefakten Fähigkeiten verleihen – vom Sol-Ring-für-alle bis zum Schutzpaket.", "source": "EDHREC", "url": "https://edhrec.com/articles/ranking-all-13-artifact-anthems/" },
+    { "topic": "darts", "text": "Martin Schindler steigt am Freitag gegen Mario Vandenbogaerde in die WM ein, am Samstag folgt das deutsche Duell Pietreczko gegen Klose.", "source": "ran", "url": "https://ran.joyn.de/sports/darts/darts-wm/spielplan" },
+    { "topic": "tech", "text": "Kehrtwende bei Microsoft: Das klassische Outlook soll laut heise bis mindestens 2035 erhalten bleiben.", "source": "heise online", "url": "https://www.heise.de/news/Klassisches-Outlook-bleibt-bis-mindestens-2035-11563224.html" },
+    { "topic": "tech", "text": "Nagios XI: Ein Update schließt zwei Lücken, über die Angreifer an Passwort-Hashes gelangen konnten; Angriffe sind bisher nicht bekannt.", "source": "heise online", "url": "https://www.heise.de/news/Monitoring-Software-Nagios-XI-Angreifer-koennen-auf-Passworthashes-zugreifen-11562631.html" },
+    { "topic": "games", "text": "Vampire Survivors kündigt sein letztes großes Update an – mit einer besonders umfangreichen Erweiterung.", "source": "PC Gamer", "url": "https://www.pcgamer.com/games/action/vampire-survivors-has-announced-what-its-final-update-will-be-because-were-stupid-enough-to-announce-something-like-this/" },
+    { "topic": "welt", "text": "Großbritannien will die BBC künftig nach deutschem Vorbild über einen Beitrag aller Haushalte finanzieren.", "source": "tagesschau", "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html" },
+    { "topic": "welt", "text": "Nach einer Explosion in einer indischen Kohlemine ist die Zahl der Toten auf mindestens 18 gestiegen.", "source": "tagesschau", "url": "https://www.tagesschau.de/ausland/asien/indien-explosion-kohlemine-todesopfer-100.html" },
+    { "topic": "neues-thema-y5x", "text": "Die Pensionen im öffentlichen Dienst sind im Schnitt um rund 4,7 Prozent gestiegen.", "source": "tagesschau", "url": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html" },
+    { "topic": "sport", "text": "Das DFB-Pokal-Viertelfinale ist terminiert: Gespielt wird in den ersten beiden Februarwochen, drei Partien laufen im Free-TV.", "source": "kicker", "url": "https://www.kicker.de/drei-spiele-im-free-tv-pokal-viertelfinale-zeitgenau-angesetzt-1281042/artikel" }
   ]
- },
- "articles": [
-  {
-   "id": "commander-brackets-clash-high-power",
-   "topic": "mtg",
-   "kicker": "Commander-Brackets",
-   "headline": "Bracket 3 heißt jetzt „Clash“ – und verbietet Zwei-Karten-Combos",
-   "teaser": "Neben den Unbans hat das Commander Format Panel die Brackets grundlegend umgebaut. Wer Decks bisher in Bracket 3 eingestuft hat, sollte nachprüfen.",
-   "body": [
-    "Die Unbans von Griselbrand und Sylvan Primordial waren nur ein Teil des Updates vom 14. Dezember. EDHREC nennt den Umbau des Bracket-Systems die größte Änderung seit dessen Start. Die Stufen tragen jetzt Namen, und vor allem die bisher sehr breite Bracket 3 wird enger gefasst: Sie heißt nun „Clash“, erlaubt bis zu drei Game Changer, aber keine Zwei-Karten-Combos mehr.",
-    "Für stärkere Decks, die bisher am oberen Ende von Bracket 3 lagen, gibt es eine neue Stufe 4 „High-Power“. Dort sind Combos und Extrazüge erlaubt, dazu bis zu sechs Game Changer. Ganz oben steht Bracket 5 „Unlimited“ ohne Einschränkungen. Ob die alten Stufen 4 und 5 dafür zusammengelegt wurden oder nur Grenzen und Namen verschoben, beschreiben die Quellen unterschiedlich.",
-    "Auch die Game-Changer-Liste ändert sich: Laut Berichten kommen zehn Karten hinzu, darunter Griselbrand, Sylvan Primordial, Entomb und Mana Drain, vier fliegen herunter, etwa Consecrated Sphinx und Panoptic Mirror. Uneinig sind sich die Zusammenfassungen bei der Faustregel, wie viele Züge eine Clash-Partie mindestens dauern soll. Die EDHREC-Redaktion sieht in der neuen Bracket 3 vor allem eines: endlich eine klare Identität."
-   ],
-   "keyPoints": [
-    "Bracket 3 „Clash“: bis zu drei Game Changer, keine Zwei-Karten-Combos.",
-    "Neue Bracket 4 „High-Power“: Combos und Extrazüge, bis zu sechs Game Changer.",
-    "Bracket 5 „Unlimited“ ohne Einschränkungen.",
-    "Game-Changer-Liste: zehn neue Karten, vier gestrichen."
-   ],
-   "whyItMatters": "Wenn in deinen Commander-Decks eine Zwei-Karten-Combo steckt, rutschen sie nach den neuen Regeln aus Bracket 3 heraus – vor dem nächsten Spieleabend lohnt ein Blick in die Listen.",
-   "image": {
-    "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/12/pw26-25-sol-ring.jpg",
-    "alt": "Kartenillustration von Sol Ring",
-    "credit": "EDHREC"
-   },
-   "sources": [
-    {
-     "name": "EDHREC",
-     "title": "Commander Bracket System Sees Overhaul",
-     "url": "https://edhrec.com/articles/commander-bracket-system-sees-overhaul/"
-    },
-    {
-     "name": "EDHREC",
-     "title": "EDHREC Reacts to December Bracket Changes",
-     "url": "https://edhrec.com/articles/edhrec-reacts-to-december-bracket-changes/"
-    },
-    {
-     "name": "TheGamer",
-     "title": "Two Huge MTG Cards Just Got Unbanned In Commander Alongside A Bracket Rework",
-     "url": "https://www.thegamer.com/mtg-commander-announcement-december-2026/"
-    },
-    {
-     "name": "MTG Salvation",
-     "title": "Big Changes Made to the Bracket System",
-     "url": "https://www.mtgsalvation.com/news/50160-big-changes-made-to-the-bracket-system-by"
-    }
-   ],
-   "publishedAt": "2026-12-14T16:09:08Z",
-   "relevance": 94,
-   "size": "hero"
-  },
-  {
-   "id": "claude-widgets-homescreen",
-   "topic": "ki",
-   "kicker": "Anthropic",
-   "headline": "Claude baut auf Zuruf eigene Widgets für iPhone, iPad und Android",
-   "teaser": "Eine neue Beta lässt Claude Homescreen-Widgets aus einer Beschreibung erstellen. Sie aktualisieren sich auch bei geschlossener App.",
-   "body": [
-    "Anthropic hat eine Beta-Funktion gestartet, mit der Claude eigene Homescreen-Widgets baut. Man beschreibt im Chat, was das Widget zeigen und wie es aussehen soll, Claude erstellt es und nimmt auf Wunsch Änderungen vor. Danach landet es über den normalen Widget-Dialog auf dem Homescreen. Als Beispiele nennt Anthropic eine Karte zur Vorbereitung auf das nächste Meeting mit Beitrittsknopf und eine Anzeigetafel im Retro-Stil.",
-    "Die Daten kommen aus einer verbundenen App oder von Websites, die man freigibt; Claude fragt vorher um Erlaubnis. Die Widgets aktualisieren sich laut Anthropic meist alle 15 bis 60 Minuten, auch wenn die App geschlossen ist. Voraussetzung sind iOS bzw. iPadOS 26.4 oder Android 12 sowie ein Pro-, Max- oder Ultra-Abo.",
-    "Die Einschränkungen sind deutlich: Teilen lassen sich die Widgets noch nicht, die meisten Gesundheits- und Finanz-Konnektoren werden nicht unterstützt, und jede Anfrage zählt gegen die Nutzungslimits. Anthropic warnt selbst, dass die Beta nicht immer im ersten Anlauf funktioniert."
-   ],
-   "keyPoints": [
-    "Beta für Pro, Max und Ultra, nicht im Gratis-Plan.",
-    "iOS/iPadOS 26.4 oder Android 12 nötig.",
-    "Aktualisierung meist alle 15–60 Minuten, auch bei geschlossener App.",
-    "Noch nicht teilbar, Widget-Anfragen zählen gegen die Limits."
-   ],
-   "whyItMatters": "Ein neues Claude-Feature, das du ohne Code sofort ausprobieren kannst – und ein Hinweis, wohin Anthropic die Apps entwickelt: weg vom reinen Chat, hin zu kleinen Werkzeugen.",
-   "image": {
-    "url": "https://claude.com/de/resources/articles/make-widgets/opengraph-image/og",
-    "alt": "Claude baut auf Zuruf eigene Widgets für iPhone, iPad und Android",
-    "credit": "Anthropic"
-   },
-   "sources": [
-    {
-     "name": "Anthropic",
-     "title": "Make your own phone widgets with Claude",
-     "url": "https://claude.com/blog/make-widgets"
-    },
-    {
-     "name": "MacRumors",
-     "title": "Claude can now build custom Home Screen widgets",
-     "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/"
-    }
-   ],
-   "publishedAt": "2026-12-14T18:00:00Z",
-   "relevance": 92,
-   "size": "large"
-  },
-  {
-   "id": "openai-skydive-mac-steuerung",
-   "topic": "ki",
-   "kicker": "OpenAI",
-   "headline": "Skydive: ChatGPT steuert den Mac per Sprache – vorerst nicht für Pro-Nutzer in der EU",
-   "teaser": "OpenAIs neuer Modus sieht den Bildschirm, klickt und tippt selbst. Bei Pro-Abos sind EWR, Großbritannien und die Schweiz zunächst ausgenommen.",
-   "body": [
-    "OpenAI hat mit Skydive eine neue Computersteuerung in die ChatGPT-App für macOS eingebaut. Nach einer gesprochenen oder getippten Anweisung sieht Skydive den Bildschirm, klickt, tippt und wechselt zwischen Apps. Gestartet wird über die Seitenleiste oder per Tastenkürzel, standardmäßig Control + Leertaste. Bei der Einrichtung verlangt macOS Freigaben für Bildschirmaufnahme und Steuerung.",
-    "Die Verteilung läuft schrittweise: Laut Berichten erhalten Pro-Abonnenten außerhalb des Europäischen Wirtschaftsraums, Großbritanniens und der Schweiz Zugriff, dazu Business-Premium-Kunden weltweit. Eine Windows-Version ist angekündigt, aber ohne Termin. Einen Aufpreis gibt es nicht, Skydive zehrt von den vorhandenen Nutzungslimits.",
-    "Bei der Geschwindigkeit gehen die Angaben auseinander: Mal ist von mehr als zehnmal, mal von 17-mal schneller als die bisherige Computersteuerung die Rede. Laut Interesting Engineering prüft OpenAI geplante Aktionen in Echtzeit, andere Beobachter vermissen konkrete Angaben zu Schutzmechanismen. Damit verschärft sich der Wettbewerb um Agenten, die direkt am Rechner arbeiten."
-   ],
-   "keyPoints": [
-    "Computersteuerung per Sprache oder Text in ChatGPT für macOS.",
-    "Pro-Abos im EWR, in Großbritannien und der Schweiz vorerst ausgenommen.",
-    "Windows angekündigt, ohne Termin.",
-    "Tempo-Angaben schwanken zwischen „über 10x“ und „17x“."
-   ],
-   "whyItMatters": "Computer-Use-Agenten sind das Feld, in dem Claude und ChatGPT gerade direkt konkurrieren – und für dich in Deutschland heißt es bei Skydive vorerst: abwarten.",
-   "image": {
-    "url": "https://help.openai.com/og-image.png",
-    "alt": "Skydive: ChatGPT steuert den Mac per Sprache – vorerst nicht für Pro-Nutzer in der EU",
-    "credit": "OpenAI Help Center"
-   },
-   "sources": [
-    {
-     "name": "OpenAI Help Center",
-     "title": "Using Skydive on your Mac",
-     "url": "https://help.openai.com/en/articles/20001745"
-    },
-    {
-     "name": "Digital Trends",
-     "title": "OpenAI reveals Skydive",
-     "url": "https://digitaltrends.com/computing/openai-reveals-skydive-a-new-tool-to-let-chatgpt-control-your-computer-faster-than-a-human"
-    },
-    {
-     "name": "Interesting Engineering",
-     "title": "OpenAI Skydive: ChatGPT desktop control",
-     "url": "https://interestingengineering.com/ai-robotics/openai-skydive-chatgpt-desktop-control"
-    }
-   ],
-   "publishedAt": "2026-12-14T18:00:00Z",
-   "relevance": 88,
-   "size": "large"
-  },
-  {
-   "id": "darts-wm-searle-sykes-rekord",
-   "topic": "darts",
-   "kicker": "Darts-WM",
-   "headline": "Searle schlägt Sykes im Sudden-Death-Leg – mit 21 Maximums als Erstrunden-Rekord",
-   "teaser": "Ryan Searle vergab vier Matchdarts, Tom Sykes holte acht Legs in Folge. Am Ende rettete sich der Favorit im allerletzten Leg.",
-   "body": [
-    "Das bisher spektakulärste Spiel der Darts-WM fand am Dienstag im Alexandra Palace statt. Ryan Searle, an Position 14 gesetzt, führte gegen Tom Sykes bereits mit 2:0 Sätzen und 2:0 Legs, vergab dann aber vier Matchdarts. Sykes antwortete mit acht gewonnenen Legs am Stück und erzwang einen Entscheidungssatz.",
-    "Den gewann Searle erst im Sudden-Death-Leg und damit 3:2. Zusammen warfen beide 21 Maximums, Sykes 12 und Searle 9. Laut Sport1, ORF und ESPN ist das ein Rekord für ein Erstrundenspiel der WM. Auch die Averages waren hoch: Sykes kam auf 100,3, Searle auf 95,96.",
-    "Sykes hatte sich in diesem Herbst ins Rampenlicht gespielt, unter anderem mit einem Sieg über Luke Humphries beim Grand Slam of Darts. Für Searle geht es nun in Runde zwei weiter, Sykes scheidet trotz des höheren Averages aus."
-   ],
-   "keyPoints": [
-    "Searle gewinnt 3:2 im Sudden-Death-Leg.",
-    "21 Maximums: Rekord für ein WM-Erstrundenspiel.",
-    "Sykes mit 100,3 Average und acht Legs in Serie.",
-    "Searle hatte zuvor vier Matchdarts vergeben."
-   ],
-   "whyItMatters": "Das Spiel, über das in der ersten WM-Woche alle reden – falls du es verpasst hast, lohnt sich die Zusammenfassung.",
-   "image": {
-    "url": "https://www.dartn.de/wp-content/uploads/2026/12/TL_2027WCR1_SearleWins2-scaled.jpg",
-    "alt": "Searle schlägt Sykes im Sudden-Death-Leg – mit 21 Maximums als Erstrunden-Rekord",
-    "credit": "dartn.de"
-   },
-   "sources": [
-    {
-     "name": "ESPN",
-     "title": "Ryan Searle triumphs in last-leg decider vs. Tom Sykes",
-     "url": "https://www.espn.com/darts/story/_/id/50790136/world-darts-championship-2027-ryan-searle-tom-sykes"
-    },
-    {
-     "name": "sport.ORF.at",
-     "title": "Erstrundenkrimi endet mit 180er-Rekord",
-     "url": "https://sport.orf.at/stories/3166343/"
-    },
-    {
-     "name": "dartn.de",
-     "title": "Searle schlägt Sykes nach irrem Thriller im Sudden-Death-Leg",
-     "url": "https://www.dartn.de/news/dart-wm-2027-searle-schlaegt-sykes-nach-irrem-thriller-im-sudden-death-leg/"
-    }
-   ],
-   "publishedAt": "2026-12-15T18:53:17Z",
-   "relevance": 84,
-   "size": "large"
-  },
-  {
-   "id": "ki-zweifel-wall-street-dax",
-   "topic": "neues-thema-y5x",
-   "kicker": "Börse",
-   "headline": "KI-Zweifel belasten die Börsen: Dow tiefer, DAX kämpft um 25.000 Punkte",
-   "teaser": "Anleger fragen sich, ob sich die Milliarden für KI auszahlen. Dazu kommen Zinssorgen – und Nvidia rutscht auf ein Jahrestief.",
-   "body": [
-    "Der Dow Jones schloss am Dienstag 1,62 Prozent tiefer bei 47.713,51 Punkten und hat laut UPI damit seine Gewinne aus 2026 aufgezehrt. Als Hauptgrund nennen Marktberichte Zweifel an der Ertragskraft der hohen KI-Ausgaben. Hinzu kamen Aussagen von New Yorks Fed-Präsident John Williams, wonach 2027 weitere Zinserhöhungen nötig sein könnten; den KI-Boom nannte er einen anhaltenden Inflationstreiber.",
-    "Besonders unter Druck stand Nvidia: Laut einem Bericht der Financial Times gewährt der Konzern großen Kunden lange Zahlungsziele, was Fragen zur Finanzierung des Booms aufwirft. Die Aktie fiel auf ein Jahrestief. Dazu kommt die politische Affäre um Konzernchef Jensen Huang, über die in Washington weiter verhandelt wird.",
-    "In Frankfurt hatte der DAX am Dienstag 0,85 Prozent auf 25.142 Punkte verloren. Für Mittwoch erwarteten Händler einen schwächeren Start rund um die Marke von 25.000 Punkten. Wie stark sich die Stimmung im Tagesverlauf dreht, ist offen."
-   ],
-   "keyPoints": [
-    "Dow Jones: −1,62 Prozent auf 47.713,51 Punkte.",
-    "Treiber: Zweifel an KI-Renditen, Zinssorgen.",
-    "Nvidia auf Jahrestief nach Bericht über lange Zahlungsziele.",
-    "DAX schloss Dienstag bei 25.142 Punkten."
-   ],
-   "whyItMatters": "Du verfolgst Aktien und KI gleichzeitig – hier treffen beide aufeinander: Die Börse beginnt, die KI-Ausgaben kritischer zu bewerten.",
-   "image": {
-    "url": "https://mdb.ad-hoc-news.de/bild/bild-2405044_1200_675.webp",
-    "alt": "KI-Zweifel belasten die Börsen: Dow tiefer, DAX kämpft um 25.000 Punkte",
-    "credit": "ad-hoc-news"
-   },
-   "sources": [
-    {
-     "name": "ad-hoc-news",
-     "title": "Dow Jones schloss am Dienstag 1,62 Prozent tiefer",
-     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dow-jones-schloss-am-dienstag-1-62-prozent-tiefer-bei-47-713-51-punkten/70677649"
-    },
-    {
-     "name": "UPI",
-     "title": "Dow plunges nearly 800 points, erasing gains for 2026",
-     "url": "https://www.upi.com/Top_News/US/2026/12/15/stock-market-dow-jones-AI/8891797373579"
-    },
-    {
-     "name": "wallstreet-online",
-     "title": "Aktien Frankfurt Eröffnung: DAX kämpft erneut um die 25 000",
-     "url": "https://www.wallstreet-online.de/nachricht/21846324-aktien-frankfurt-eroeffnung-dax-kaempft-25-000-ki-ausverkauf"
-    }
-   ],
-   "publishedAt": "2026-12-15T21:30:00Z",
-   "relevance": 80,
-   "size": "normal"
-  },
-  {
-   "id": "angriffe-onlyoffice-netscaler-vcenter",
-   "topic": "tech",
-   "kicker": "Sicherheit",
-   "headline": "Angreifer nutzen Lücken in OnlyOffice, NetScaler und vCenter aus",
-   "teaser": "Gleich drei verbreitete Produkte stehen unter aktiven Attacken. Admins sollten Updates schnell einspielen.",
-   "body": [
-    "Laut heise laufen derzeit Angriffe auf Sicherheitslücken in OnlyOffice, Citrix NetScaler und VMware vCenter. Die Redaktion rät Administratoren, rasch zu handeln und verfügbare Updates einzuspielen.",
-    "Bei vCenter berichtet BornCity über eine kritische Lücke im Syslog-Server-Bestandteil mit einer CVSS-Bewertung von 9,8, die bereits ausgenutzt wird; Deutschland gehört demnach zu den am stärksten betroffenen Ländern. Empfohlen werden die aktuellen vCenter-Builds der Versionen 9.1, 9.0 und 8.0. NetScaler steht seit Monaten immer wieder im Visier, Citrix musste in diesem Jahr mehrfach Notfall-Patches veröffentlichen.",
-    "Zu OnlyOffice nennen die verfügbaren Zusammenfassungen keine Details. Wer das Büropaket selbst betreibt, sollte die Hinweise des Herstellers prüfen und auf die neueste Version aktualisieren."
-   ],
-   "keyPoints": [
-    "Aktive Angriffe auf OnlyOffice, NetScaler und vCenter.",
-    "vCenter-Lücke mit CVSS 9,8, Deutschland stark betroffen.",
-    "Admins sollten Updates sofort einspielen."
-   ],
-   "whyItMatters": "Wenn du selbst Server oder Dienste wie OnlyOffice betreibst oder in einem Team mit vCenter arbeitest, ist das ein Patch-Thema für heute.",
-   "image": {
-    "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/6/2/2025-05-16-0101-Exploit-609a788880017130.jpeg",
-    "alt": "Symbolbild Exploit",
-    "credit": "heise online"
-   },
-   "sources": [
-    {
-     "name": "heise online",
-     "title": "Angriffe auf Lücken in OnlyOffice, NetScaler und vCenter",
-     "url": "https://www.heise.de/news/Angriffe-auf-Luecken-in-OnlyOffice-NetScaler-und-vCenter-11562407.html"
-    },
-    {
-     "name": "BornCity",
-     "title": "vCenter-Angriffe: Deutschland vorn",
-     "url": "https://borncity.com/news/vcenter-angriffe-361-betroffene-systeme-in-47-laendern-deutschland-vorn/"
-    }
-   ],
-   "publishedAt": "2026-12-16T08:15:00Z",
-   "relevance": 78,
-   "size": "normal"
-  },
-  {
-   "id": "azure-ausfall-elf-stunden",
-   "topic": "tech",
-   "kicker": "Microsoft Azure",
-   "headline": "Elf Stunden Azure-Ausfall: Speicherdienst legte 37 Regionen lahm",
-   "teaser": "Ein Teil von Azure Storage fiel am Wochenende weltweit aus, Flüge wurden gestrichen. Es ist der nächste große Ausfall binnen eines Monats.",
-   "body": [
-    "Vom Abend des 13. bis zum frühen Morgen des 14. Dezember war ein Teil von Azure Storage in 37 Regionen gestört, insgesamt rund elf Stunden. Betroffen waren virtuelle Maschinen, Datenbanken und darauf aufbauende Dienste. Die indische Fluglinie IndiGo strich nach Angaben des indischen Luftfahrtministeriums am Montag 287 von 2.253 geplanten Flügen.",
-    "Laut Ars Technica verzögerten Probleme mit Werkzeugen und Berechtigungen die automatische Wiederherstellung. Ein Fix war früh fertig, ihn breit auszurollen dauerte aber Stunden. Microsoft fand nach eigenen Angaben keine Hinweise auf einen Cyberangriff; einen vorläufigen Bericht will der Konzern innerhalb von 72 Stunden nach der Wiederherstellung veröffentlichen.",
-    "Der Zeitpunkt ist heikel: Erst einen Monat zuvor waren Exchange Online und abhängige Microsoft-365-Dienste fast 24 Stunden lang gestört. Microsoft hatte danach intern den „Code Red“ für Zuverlässigkeit ausgerufen."
-   ],
-   "keyPoints": [
-    "Rund elf Stunden Störung von Azure Storage, 37 Regionen.",
-    "IndiGo strich 287 Flüge.",
-    "Kein Hinweis auf Cyberangriff, Bericht folgt.",
-    "Zweiter großer Microsoft-Ausfall binnen eines Monats."
-   ],
-   "whyItMatters": "Für Entwickler, die auf eine Cloud-Region setzen, ist das ein weiteres Argument, Ausfallsicherheit über Regionen hinweg ernst zu nehmen.",
-   "image": {
-    "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Microsoft_Azure_Storage_Racks.png",
-    "alt": "Server-Racks von Microsoft Azure Storage",
-    "credit": "Ars Technica"
-   },
-   "sources": [
-    {
-     "name": "Ars Technica",
-     "title": "Microsoft cloud reliability woes continue with 11-hour Azure outage",
-     "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/"
-    },
-    {
-     "name": "GeekWire",
-     "title": "Microsoft restores Azure Storage after outage",
-     "url": "https://geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps"
-    }
-   ],
-   "publishedAt": "2026-12-14T19:47:27Z",
-   "relevance": 74,
-   "size": "normal"
-  },
-  {
-   "id": "ki-agenten-asien-muse-bird",
-   "topic": "ki",
-   "kicker": "KI-Agenten",
-   "headline": "Agenten-Wettlauf in Asien: Meta bringt Muse nach Indien, Naver startet Bird",
-   "teaser": "Persönliche KI-Agenten, die einkaufen und buchen, drängen in neue Märkte. In Korea trifft Metas Muse auf Navers Gegenentwurf.",
-   "body": [
-    "Meta weitet seinen KI-Agenten Muse aus. In Indien können sich Nutzer auf eine Warteliste setzen, einen offiziellen Starttermin gibt es noch nicht. Berichten zufolge sind dort Preise von 1.799 Rupien für die Stufe „Power“ und 8.999 Rupien für „Maximum“ gelistet. Muse soll E-Mails schreiben, Reisen buchen und Einkäufe erledigen. Ob der WhatsApp-Zugang in Indien schon funktioniert, beschreiben die Quellen widersprüchlich.",
-    "In Südkorea ist Muse bereits gestartet und kam laut Reuters am ersten Tag auf 270.000 Nutzer. Der heimische Platzhirsch Naver hält mit Bird dagegen: eine eigenständige App auf Basis des Sprachmodells HyperClova X, die Aufgaben auch auf Websites außerhalb des Naver-Ökosystems erledigen soll. Naver hat den Start bis Jahresende angekündigt, lokale Medien nannten den 16. Dezember als frühestmöglichen Termin."
-   ],
-   "keyPoints": [
-    "Muse in Indien: Warteliste, Preise ab 1.799 Rupien laut Berichten.",
-    "Muse in Korea: 270.000 Nutzer am Starttag.",
-    "Naver Bird: eigene App mit HyperClova X, Start bis Jahresende."
-   ],
-   "whyItMatters": "Agenten, die eigenständig einkaufen und buchen, sind gerade das große Thema – hier siehst du, wie schnell große Plattformen sie weltweit ausrollen.",
-   "image": {
-    "url": "https://apicms.thestar.com.my/uploads/images/2026/12/14/4261535.jfif",
-    "alt": "Agenten-Wettlauf in Asien: Meta bringt Muse nach Indien, Naver startet Bird",
-    "credit": "The Star (Reuters)"
-   },
-   "sources": [
-    {
-     "name": "The Star (Reuters)",
-     "title": "Naver readies Bird AI agent",
-     "url": "https://www.thestar.com.my/business/business-news/2026/12/14/naver-readies-bird-ai-agent-to-defend-grip-on-seoul-internet-market"
-    },
-    {
-     "name": "Analytics India Magazine",
-     "title": "Meta to introduce Muse AI agent in India",
-     "url": "https://analyticsindiamag.com/ai-news/meta-to-introduce-muse-ai-agent-in-india-starting-with-1799-plan-report"
-    }
-   ],
-   "publishedAt": "2026-12-16T05:38:09Z",
-   "relevance": 70,
-   "size": "normal"
-  },
-  {
-   "id": "claude-code-dezember-updates",
-   "topic": "ki",
-   "kicker": "Claude Code",
-   "headline": "Claude Code im Dezember: Code-Review gegen alte PRs testen, gefährliche rm-Befehle blocken",
-   "teaser": "Mehrere Versionen in einer Woche bringen neue Review-Werkzeuge, OpenTelemetry-Tracing und Workflow-Verbesserungen.",
-   "body": [
-    "Claude Code bekommt derzeit fast täglich neue Versionen. Laut dem Release-Tracker Havoptic lässt sich mit Version 2.1.347 vom 14. Dezember das Code-Review über /eval-builder gegen frühere Pull Requests testen; außerdem blockiert Claude Code nun gefährliche rm-Befehle. Version 2.1.346 brachte OpenTelemetry-Tracing und erlaubt Befehlen in der macOS-Sandbox, Git-Repositories anzulegen.",
-    "Mit 2.1.345 kam die Möglichkeit, abgebrochene Workflows fortzusetzen, dazu Textauswahl per Umschalt-Klick im Vollbild und neue Anmeldeoptionen für Unternehmen. Schon Anfang Dezember hatte eine Wochenübersicht gemeldet, dass /code-review eine REVIEW.md im Projekt berücksichtigt und die automatische Verdichtung bei Modellen mit großem Kontext erst bei rund 400.000 Tokens einsetzt.",
-    "Die Angaben stammen von inoffiziellen Trackern, die sich beim Stand der neuesten Version teils widersprechen. Wer sichergehen will, prüft mit claude --version und aktualisiert mit claude update."
-   ],
-   "keyPoints": [
-    "2.1.347: Code-Review gegen alte PRs testen, rm-Schutz.",
-    "2.1.346: OpenTelemetry-Tracing.",
-    "2.1.345: abgebrochene Workflows fortsetzen.",
-    "Angaben aus inoffiziellen Release-Trackern."
-   ],
-   "whyItMatters": "Du interessierst dich ausdrücklich für Claude Code – die neuen Review- und Sicherheitsfunktionen betreffen deinen Alltag mit dem Werkzeug direkt.",
-   "image": {
-    "url": "https://www.havoptic.com/og-image.jpg",
-    "alt": "Claude Code im Dezember: Code-Review gegen alte PRs testen, gefährliche rm-Befehle blocken",
-    "credit": "Havoptic"
-   },
-   "sources": [
-    {
-     "name": "Havoptic",
-     "title": "Claude Code – What's new",
-     "url": "https://www.havoptic.com/whats-new/claude-code"
-    },
-    {
-     "name": "Van de Blaak",
-     "title": "FRIDAY Claude Code news, 4 December 2026",
-     "url": "https://www.vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-04/?lang=en"
-    }
-   ],
-   "publishedAt": "2026-12-15T12:00:00Z",
-   "relevance": 76,
-   "size": "normal"
-  },
-  {
-   "id": "kaliningrad-putin-aufruestung",
-   "topic": "welt",
-   "kicker": "Russland",
-   "headline": "Kaliningrad: Putin kündigt Aufrüstung an, die Menschen vor Ort sind verunsichert",
-   "teaser": "Russland will seine Ostsee-Exklave militärisch verstärken. Belege für die behaupteten westlichen Pläne legt Putin nicht vor.",
-   "body": [
-    "Wladimir Putin hatte bei seiner Jahrespressekonferenz am 10. Dezember angekündigt, die militärische Präsenz in Kaliningrad auszubauen. Der Westen wolle Russland die Exklave entreißen, behauptete er, ohne dafür Belege zu nennen. Welche Truppen oder Waffensysteme kommen sollen und bis wann, ließ er offen.",
-    "Die Tagesschau beschreibt nun, wie die Ankündigung vor Ort ankommt: Viele Bewohner zeigen sich verunsichert. Ein angebliches Telefonat westlicher Politiker über einen Angriff auf Kaliningrad, das in Russland kursierte, gilt laut Medienberichten als Fälschung. Der ukrainische Präsident Selenskyj sprach unter Berufung auf seinen Militärgeheimdienst von geplant mehr als 40.000 Soldaten; unabhängig bestätigt ist das nicht.",
-    "Kaliningrad liegt zwischen den NATO-Staaten Polen und Litauen und ist für Russland strategisch wichtig. Analysten halten einen offenen Angriff derzeit für unwahrscheinlich, solange Russland in der Ukraine gebunden ist."
-   ],
-   "keyPoints": [
-    "Putin will Militär in Kaliningrad verstärken, ohne Details.",
-    "Behauptete westliche Annexionspläne ohne Belege.",
-    "Angabe von 40.000 Soldaten stammt aus der Ukraine, unbestätigt."
-   ],
-   "whyItMatters": "Eine der großen außenpolitischen Geschichten der Woche, weil sie die Sicherheitslage an der NATO-Ostflanke direkt berührt.",
-   "image": {
-    "url": "https://images.tagesschau.de/image/fc97152a-585c-44ed-87e5-9c29a460dd6c/AAABonnxFV8/AAABnSSvrFg/16x9-big/kaliningrad-128.jpg?width=1920",
-    "alt": "Straßenszene in Kaliningrad",
-    "credit": "tagesschau"
-   },
-   "sources": [
-    {
-     "name": "tagesschau",
-     "title": "Wie Putin in Kaliningrad eine Drohkulisse aufbaut",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "title": "Russia to deploy upgraded military assets in Kaliningrad",
-     "url": "https://aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin"
-    },
-    {
-     "name": "Blick",
-     "title": "Warum Putin die Exklave aufrüstet",
-     "url": "https://www.blick.ch/ausland/kaliningrad-warum-putin-die-exklave-aufruestet/c46q201"
-    }
-   ],
-   "publishedAt": "2026-12-16T08:27:43Z",
-   "relevance": 68,
-   "size": "normal"
-  },
-  {
-   "id": "sachsen-anhalt-afd-medienvertraege",
-   "topic": "welt",
-   "kicker": "Sachsen-Anhalt",
-   "headline": "AfD-Antrag: Sachsen-Anhalt soll sieben Medien-Staatsverträge kündigen",
-   "teaser": "Der Landtag berät über einen Vorstoß, der den öffentlich-rechtlichen Rundfunk grundlegend umbauen soll. Ein Blick in die Slowakei zeigt, wohin so etwas führen kann.",
-   "body": [
-    "Im Landtag von Sachsen-Anhalt steht ein Antrag der AfD-Fraktion zur Beratung: Ministerpräsident Siegmund soll sieben medienrechtliche Staatsverträge kündigen. Diese Verträge regeln unter anderem Auftrag und Finanzierung von ARD, ZDF und Deutschlandradio. Die AfD-Minderheitsregierung will statt des bisherigen Systems einen „Grundfunk“ schaffen. Die Tagesschau erklärt in einem FAQ, was eine Kündigung bedeuten würde.",
-    "Journalisten aus der Slowakei kommt die Debatte bekannt vor. Dort ist der öffentliche Rundfunk nach einem Umbau durch die Regierung nach Darstellung der Tagesschau zum Sprachrohr der Regierung geworden. Ob und wann der Antrag in Magdeburg eine Mehrheit findet, ist offen."
-   ],
-   "keyPoints": [
-    "AfD fordert Kündigung von sieben Medien-Staatsverträgen.",
-    "Ziel: ein „Grundfunk“ statt des bisherigen Systems.",
-    "Vergleich: Umbau des Rundfunks in der Slowakei."
-   ],
-   "whyItMatters": "Eine der größten innenpolitischen Fragen des Tages, die über Sachsen-Anhalt hinaus das ganze Rundfunksystem betrifft.",
-   "image": {
-    "url": "https://images.tagesschau.de/image/7774b2f1-b0c0-4081-84f3-c1392768d0c1/AAABolATqzI/AAABnSSvrFg/16x9-big/landtag-sachsen-anhalt-386.jpg?width=1920",
-    "alt": "Landtag von Sachsen-Anhalt",
-    "credit": "tagesschau"
-   },
-   "sources": [
-    {
-     "name": "tagesschau",
-     "title": "Worum es beim AfD-Antrag zu Medien geht",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html"
-    },
-    {
-     "name": "tagesschau",
-     "title": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde",
-     "url": "https://www.tagesschau.de/ausland/europa/slowakei-rundfunk-100.html"
-    }
-   ],
-   "publishedAt": "2026-12-16T04:05:40Z",
-   "relevance": 66,
-   "size": "normal"
-  },
-  {
-   "id": "nvidia-huang-weitere-affaeren",
-   "topic": "welt",
-   "kicker": "Nvidia",
-   "headline": "Nvidia-Chef Huang räumt laut Berichten weitere Affären ein",
-   "teaser": "Vor einem Geheimdienstausschuss soll Jensen Huang weitere Beziehungen eingestanden haben. Trump sagt, die Lage habe der US-Wirtschaft geschadet.",
-   "body": [
-    "Nvidia-Chef Jensen Huang soll laut Medienberichten vor dem Geheimdienstausschuss des US-Repräsentantenhauses weitere Affären eingeräumt haben, berichtet die Tagesschau. Präsident Donald Trump sagte, die Situation habe der amerikanischen Wirtschaft geschadet.",
-    "Hintergrund ist eine Beziehung Huangs zu einer chinesischen Geschäftsfrau, die Berichten zufolge Verbindungen zum chinesischen Geheimdienst haben soll. Bei einer Anhörung im Bankenausschuss des Senats Anfang Dezember hatte Huang eingeräumt, die Affäre seinem Aufsichtsrat nicht gemeldet zu haben; er betonte aber, nie sensible Informationen weitergegeben zu haben. Huang war im November zurückgetreten und später auf Drängen Trumps wieder eingesetzt worden. Der Ausschuss erwägt eine Vorladung des Nvidia-Aufsichtsrats."
-   ],
-   "keyPoints": [
-    "Berichte: Huang räumt vor Ausschuss weitere Affären ein.",
-    "Trump: Lage hat der US-Wirtschaft geschadet.",
-    "Kern der Affäre: mögliche Verbindung einer Partnerin zum chinesischen Geheimdienst."
-   ],
-   "whyItMatters": "Nvidia liefert die Chips für fast jede KI – die Affäre um den Konzernchef bewegt Politik, Börse und KI-Branche gleichzeitig.",
-   "image": {
-    "url": "https://images.tagesschau.de/image/14267450-bb80-4032-9f24-d4e076b83d7f/AAABohG89jg/AAABnSSvrFg/16x9-big/huang-138.jpg?width=1920",
-    "alt": "Nvidia-Chef Jensen Huang",
-    "credit": "tagesschau"
-   },
-   "sources": [
-    {
-     "name": "tagesschau",
-     "title": "Nvidia-Chef Huang räumt Berichten zufolge weitere Affären ein",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-weitere-affaeren-100.html"
-    },
-    {
-     "name": "Nextgov",
-     "title": "Nvidia CEO says he never reported affair that raised Chinese spying concerns",
-     "url": "https://www.nextgov.com/people/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417554/"
-    }
-   ],
-   "publishedAt": "2026-12-16T08:25:27Z",
-   "relevance": 64,
-   "size": "normal"
-  },
-  {
-   "id": "vodafone-ziggo-modems-zerstoert",
-   "topic": "tech",
-   "kicker": "Cyberangriff",
-   "headline": "Vodafone Ziggo: Angriff über Firmware-Lücke zerstörte rund 11.000 Modems",
-   "teaser": "Was im Sommer als technischer Defekt galt, war ein Cyberangriff. Die betroffenen Geschäftskunden-Modems mussten ausgetauscht werden.",
-   "body": [
-    "Der niederländische Anbieter Vodafone Ziggo musste im Sommer rund 11.000 Modems von Geschäftskunden ersetzen. Damals sprach das Unternehmen von einem technischen Problem. Inzwischen ist laut niederländischen Fachmedien klar: Unbekannte Angreifer nutzten eine bis dahin unbekannte Lücke in der Firmware aus und machten die Geräte dauerhaft unbrauchbar.",
-    "Betroffen waren Berichten zufolge Modems vom Typ Ubee 1318ZG. Rund 2.000 Geschäftskunden meldeten Probleme, manche waren mehr als eine Woche offline. Alle anfälligen Geräte wurden laut Vodafone Ziggo bereits getauscht, Kunden müssen nichts tun. Wer hinter dem Angriff steckt, ist nicht bekannt."
-   ],
-   "keyPoints": [
-    "Rund 11.000 Modems durch Zero-Day dauerhaft beschädigt.",
-    "Zunächst als technischer Defekt dargestellt.",
-    "Angreifer unbekannt, Geräte inzwischen getauscht."
-   ],
-   "whyItMatters": "Ein seltener Fall, in dem ein Angriff Hardware dauerhaft zerstört – ein Lehrstück, warum Firmware-Sicherheit bei Netzgeräten zählt.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Golem",
-     "title": "Vodafone Ziggo: Zahlreiche Modems durch Cyberangriff dauerhaft zerstört",
-     "url": "https://www.golem.de/news/vodafone-ziggo-zahlreiche-modems-durch-cyberangriff-dauerhaft-zerstoert-2612-216393.html"
-    },
-    {
-     "name": "Dutch IT Channel",
-     "title": "Grote modemstoring Ziggo Zakelijk blijkt cyberaanval",
-     "url": "https://www.dutchitchannel.nl/news/767314/grote-modemstoring-ziggo-zakelijk-blijkt-cyberaanval"
-    }
-   ],
-   "publishedAt": "2026-12-15T11:39:05Z",
-   "relevance": 62,
-   "size": "normal"
-  },
-  {
-   "id": "apple-sanktionen-entwicklerkonten",
-   "topic": "tech",
-   "kicker": "Apple",
-   "headline": "Russland-Sanktionen: Apple sperrt Konten von Entwicklern, die längst ausgewandert sind",
-   "teaser": "Apple setzt EU-Sanktionen so um, dass auch Entwickler, die Russland verlassen haben, ihre Konten verlieren. Wiederherstellung gibt es nur gegen das Entfernen von Apps.",
-   "body": [
-    "Apple hat seit September Entwicklerkonten gesperrt, nachdem die EU neue Sanktionen gegen Krypto-Dienste mit Bezug zu Russland und Belarus erlassen hatte. Laut Ars Technica trifft das nicht nur Entwickler in diesen Ländern, sondern auch solche, die längst ausgewandert sind und dauerhaft anderswo leben. Die Staatsangehörigkeit spielt laut dem Bericht keine Rolle, entscheidend ist offenbar der frühere Wohnsitz.",
-    "Mindestens drei Entwickler berichteten Ars, dass Apple ihre Wohnsitznachweise nicht geprüft habe; auf eingereichte Unterlagen kamen nur automatische oder gar keine Antworten. Um ihre Konten zurückzubekommen, müssen Betroffene laut dem Bericht Apps aus dem Store nehmen."
-   ],
-   "keyPoints": [
-    "Sperren folgen auf EU-Sanktionen gegen Krypto-Dienste.",
-    "Betroffen auch ausgewanderte Entwickler.",
-    "Wiederherstellung nur gegen Entfernen von Apps."
-   ],
-   "whyItMatters": "Zeigt, wie abhängig Entwickler von den Store-Regeln einer Plattform sind – und wie wenig Einspruchsmöglichkeiten sie haben.",
-   "image": {
-    "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307094758.jpg",
-    "alt": "Apple-Logo",
-    "credit": "Ars Technica"
-   },
-   "sources": [
-    {
-     "name": "Ars Technica",
-     "title": "Apple's messy compliance with Russia sanctions hits developers who left country",
-     "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/"
-    }
-   ],
-   "publishedAt": "2026-12-14T21:18:21Z",
-   "relevance": 56,
-   "size": "normal"
-  },
-  {
-   "id": "commander-combos-ranking-clash",
-   "topic": "mtg",
-   "kicker": "Deckbau",
-   "headline": "Die 23 besten Commander-Combos – und was sie jetzt für dein Bracket bedeuten",
-   "teaser": "Draftsim hat eine Rangliste starker Commander-Combos veröffentlicht. Nach den neuen Bracket-Regeln ist sie auch eine Checkliste.",
-   "body": [
-    "Draftsim hat eine aktualisierte Rangliste mit 23 Commander-Combos veröffentlicht, sortiert nach Stärke. Die Liste richtet sich an alle, die ihrem Deck eine kompaktere Siegbedingung geben wollen. Der Autor betont, dass das für gemütliche Runden keineswegs nötig ist.",
-    "Durch das neue Bracket-System bekommt so eine Liste eine zweite Funktion: Da Bracket 3 „Clash“ keine Zwei-Karten-Combos mehr erlaubt, lässt sich damit prüfen, ob ein Deck versehentlich eine solche Combo enthält. Wer gezielt Combos spielen will, landet jetzt in der neuen Stufe „High-Power“ oder darüber."
-   ],
-   "keyPoints": [
-    "Draftsim rankt 23 Commander-Combos.",
-    "Zwei-Karten-Combos sind in „Clash“ nicht mehr erlaubt.",
-    "Combo-Decks gehören jetzt mindestens in „High-Power“."
-   ],
-   "whyItMatters": "Deckbau ist eines deiner Kernthemen – nach der Bracket-Reform ist das eine praktische Hilfe, eigene Listen neu einzustufen.",
-   "image": {
-    "url": "https://draftsim.com/wp-content/uploads/2025/11/Molten-Duplication-Illustration-by-Justyna-Dura.png",
-    "alt": "Illustration von Molten Duplication",
-    "credit": "Draftsim"
-   },
-   "sources": [
-    {
-     "name": "Draftsim",
-     "title": "The 23 Best Commander Combos in Magic Ranked",
-     "url": "https://draftsim.com/mtg-commander-combos/"
-    }
-   ],
-   "publishedAt": "2026-12-15T11:18:11Z",
-   "relevance": 60,
-   "size": "normal"
-  }
- ],
- "quickHits": [
-  {
-   "topic": "ki",
-   "text": "OpenAI-Chef Sam Altman und Präsident Greg Brockman werben in Washington für eine neue US-Bundesbehörde zur KI-Regulierung.",
-   "source": "News4JAX (AP)",
-   "url": "https://www.news4jax.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/"
-  },
-  {
-   "topic": "mtg",
-   "text": "EDHREC stellt ein Voltron-Deck um den Frosch-Krieger Blor the Impervious vor.",
-   "source": "EDHREC",
-   "url": "https://edhrec.com/articles/commander-deck-tech-blor-the-impervious/"
-  },
-  {
-   "topic": "mtg",
-   "text": "Regel-Auffrischung: Draftsim erklärt Manifest und Manifest Dread samt Geschichte und FAQ.",
-   "source": "Draftsim",
-   "url": "https://draftsim.com/mtg-manifest/"
-  },
-  {
-   "topic": "tech",
-   "text": "Virtualbox: Zwei wichtige Entwickler arbeiten nicht mehr für Oracle, das offizielle Repository lässt sich nicht mehr aktualisieren – Oracle schweigt zur Zukunft.",
-   "source": "Golem",
-   "url": "https://www.golem.de/news/desktop-virtualisierung-virtualbox-entwickler-koennen-offizielles-repository-nicht-mehr-aktualisieren-2612-216394.html"
-  },
-  {
-   "topic": "tech",
-   "text": "BetterSPICE simuliert Schaltungen live beim Zeichnen und lässt Mikrocontroller-Code mitlaufen, kostenlos im Browser oder als Desktop-App.",
-   "source": "heise online",
-   "url": "https://www.heise.de/news/BetterSPICE-Schaltungssimulator-laesst-Mikrocontroller-Code-live-mitlaufen-11561824.html"
-  },
-  {
-   "topic": "welt",
-   "text": "USA: Ein ICE-Beamter, der tödliche Schüsse auf den Krankenpfleger Alex Pretti abgab, ist angeklagt worden.",
-   "source": "tagesschau",
-   "url": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html"
-  },
-  {
-   "topic": "neues-thema-y5x",
-   "text": "ETFs fürs staatliche Altersvorsorgedepot: Die Tagesschau zeigt, was der sich wandelnde ETF-Markt dafür bietet.",
-   "source": "tagesschau",
-   "url": "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html"
-  },
-  {
-   "topic": "games",
-   "text": "Commandos: Origins ist seit dem 15. Dezember auch für Nintendo Switch 2 erschienen.",
-   "source": "dlcompare",
-   "url": "https://www.dlcompare.com/gaming-news/this-week-s-video-game-releases-december-2026-week-51"
-  },
-  {
-   "topic": "sport",
-   "text": "NHL: J.J. Peterka schießt Boston in der Overtime zum 4:3 gegen Florida.",
-   "source": "kicker",
-   "url": "https://www.kicker.de/boston-gegen-florida-2026-nhl-5244994/spielbericht"
-  }
- ]
 }
