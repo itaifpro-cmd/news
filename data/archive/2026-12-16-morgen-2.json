@@ -100,7 +100,11 @@
     "Noch nicht teilbar, Widget-Anfragen zählen gegen die Limits."
    ],
    "whyItMatters": "Ein neues Claude-Feature, das du ohne Code sofort ausprobieren kannst – und ein Hinweis, wohin Anthropic die Apps entwickelt: weg vom reinen Chat, hin zu kleinen Werkzeugen.",
-   "image": null,
+   "image": {
+    "url": "https://claude.com/de/resources/articles/make-widgets/opengraph-image/og",
+    "alt": "Claude baut auf Zuruf eigene Widgets für iPhone, iPad und Android",
+    "credit": "Anthropic"
+   },
    "sources": [
     {
      "name": "Anthropic",
@@ -135,7 +139,11 @@
     "Tempo-Angaben schwanken zwischen „über 10x“ und „17x“."
    ],
    "whyItMatters": "Computer-Use-Agenten sind das Feld, in dem Claude und ChatGPT gerade direkt konkurrieren – und für dich in Deutschland heißt es bei Skydive vorerst: abwarten.",
-   "image": null,
+   "image": {
+    "url": "https://help.openai.com/og-image.png",
+    "alt": "Skydive: ChatGPT steuert den Mac per Sprache – vorerst nicht für Pro-Nutzer in der EU",
+    "credit": "OpenAI Help Center"
+   },
    "sources": [
     {
      "name": "OpenAI Help Center",
@@ -175,7 +183,11 @@
     "Searle hatte zuvor vier Matchdarts vergeben."
    ],
    "whyItMatters": "Das Spiel, über das in der ersten WM-Woche alle reden – falls du es verpasst hast, lohnt sich die Zusammenfassung.",
-   "image": null,
+   "image": {
+    "url": "https://www.dartn.de/wp-content/uploads/2026/12/TL_2027WCR1_SearleWins2-scaled.jpg",
+    "alt": "Searle schlägt Sykes im Sudden-Death-Leg – mit 21 Maximums als Erstrunden-Rekord",
+    "credit": "dartn.de"
+   },
    "sources": [
     {
      "name": "ESPN",
@@ -215,7 +227,11 @@
     "DAX schloss Dienstag bei 25.142 Punkten."
    ],
    "whyItMatters": "Du verfolgst Aktien und KI gleichzeitig – hier treffen beide aufeinander: Die Börse beginnt, die KI-Ausgaben kritischer zu bewerten.",
-   "image": null,
+   "image": {
+    "url": "https://mdb.ad-hoc-news.de/bild/bild-2405044_1200_675.webp",
+    "alt": "KI-Zweifel belasten die Börsen: Dow tiefer, DAX kämpft um 25.000 Punkte",
+    "credit": "ad-hoc-news"
+   },
    "sources": [
     {
      "name": "ad-hoc-news",
@@ -330,7 +346,11 @@
     "Naver Bird: eigene App mit HyperClova X, Start bis Jahresende."
    ],
    "whyItMatters": "Agenten, die eigenständig einkaufen und buchen, sind gerade das große Thema – hier siehst du, wie schnell große Plattformen sie weltweit ausrollen.",
-   "image": null,
+   "image": {
+    "url": "https://apicms.thestar.com.my/uploads/images/2026/12/14/4261535.jfif",
+    "alt": "Agenten-Wettlauf in Asien: Meta bringt Muse nach Indien, Naver startet Bird",
+    "credit": "The Star (Reuters)"
+   },
    "sources": [
     {
      "name": "The Star (Reuters)",
@@ -365,7 +385,11 @@
     "Angaben aus inoffiziellen Release-Trackern."
    ],
    "whyItMatters": "Du interessierst dich ausdrücklich für Claude Code – die neuen Review- und Sicherheitsfunktionen betreffen deinen Alltag mit dem Werkzeug direkt.",
-   "image": null,
+   "image": {
+    "url": "https://www.havoptic.com/og-image.jpg",
+    "alt": "Claude Code im Dezember: Code-Review gegen alte PRs testen, gefährliche rm-Befehle blocken",
+    "credit": "Havoptic"
+   },
    "sources": [
     {
      "name": "Havoptic",

@@ -1,457 +1,680 @@
 {
-  "id": "2026-12-16-morgen-2",
-  "label": "Morgenausgabe",
-  "generatedAt": "2026-12-16T10:05:00+01:00",
-  "briefing": {
-    "title": "Commander-Brackets neu sortiert, Claude baut Homescreen-Widgets",
-    "text": "Das überarbeitete Bracket-System macht aus der alten Bracket 3 die strengere Stufe „Clash“ ohne Zwei-Karten-Combos und schafft darüber eine eigene High-Power-Stufe. Anthropic lässt Claude jetzt Widgets für iPhone, iPad und Android bauen, OpenAI antwortet mit Skydive, das den Mac per Sprache steuert. An der Wall Street wachsen die Zweifel am KI-Boom, der DAX kämpft um die 25.000 Punkte. Und bei der Darts-WM endet ein Erstrundenkrimi mit einem 180er-Rekord.",
-    "points": [
-      { "text": "Commander: Bracket 3 heißt jetzt „Clash“ und verbietet Zwei-Karten-Combos, High-Power wird zur eigenen Stufe.", "article": "commander-brackets-clash-high-power" },
-      { "text": "Claude baut auf Zuruf eigene Homescreen-Widgets, als Beta für zahlende Nutzer.", "article": "claude-widgets-homescreen" },
-      { "text": "OpenAI Skydive: ChatGPT steuert den Mac per Sprache – Pro-Nutzer in der EU bleiben vorerst außen vor.", "article": "openai-skydive-mac-steuerung" },
-      { "text": "Wall Street: Der Dow verliert 1,62 Prozent, Zweifel an der Rendite von KI-Investitionen belasten.", "article": "ki-zweifel-wall-street-dax" },
-      { "text": "Darts-WM: Searle schlägt Sykes im Sudden-Death-Leg, zusammen 21 Maximums.", "article": "darts-wm-searle-sykes-rekord" },
-      { "text": "Angreifer nutzen Lücken in OnlyOffice, NetScaler und vCenter aus.", "article": "angriffe-onlyoffice-netscaler-vcenter" }
-    ]
-  },
-  "articles": [
-    {
-      "id": "commander-brackets-clash-high-power",
-      "topic": "mtg",
-      "kicker": "Commander-Brackets",
-      "headline": "Bracket 3 heißt jetzt „Clash“ – und verbietet Zwei-Karten-Combos",
-      "teaser": "Neben den Unbans hat das Commander Format Panel die Brackets grundlegend umgebaut. Wer Decks bisher in Bracket 3 eingestuft hat, sollte nachprüfen.",
-      "body": [
-        "Die Unbans von Griselbrand und Sylvan Primordial waren nur ein Teil des Updates vom 14. Dezember. EDHREC nennt den Umbau des Bracket-Systems die größte Änderung seit dessen Start. Die Stufen tragen jetzt Namen, und vor allem die bisher sehr breite Bracket 3 wird enger gefasst: Sie heißt nun „Clash“, erlaubt bis zu drei Game Changer, aber keine Zwei-Karten-Combos mehr.",
-        "Für stärkere Decks, die bisher am oberen Ende von Bracket 3 lagen, gibt es eine neue Stufe 4 „High-Power“. Dort sind Combos und Extrazüge erlaubt, dazu bis zu sechs Game Changer. Ganz oben steht Bracket 5 „Unlimited“ ohne Einschränkungen. Ob die alten Stufen 4 und 5 dafür zusammengelegt wurden oder nur Grenzen und Namen verschoben, beschreiben die Quellen unterschiedlich.",
-        "Auch die Game-Changer-Liste ändert sich: Laut Berichten kommen zehn Karten hinzu, darunter Griselbrand, Sylvan Primordial, Entomb und Mana Drain, vier fliegen herunter, etwa Consecrated Sphinx und Panoptic Mirror. Uneinig sind sich die Zusammenfassungen bei der Faustregel, wie viele Züge eine Clash-Partie mindestens dauern soll. Die EDHREC-Redaktion sieht in der neuen Bracket 3 vor allem eines: endlich eine klare Identität."
-      ],
-      "keyPoints": [
-        "Bracket 3 „Clash“: bis zu drei Game Changer, keine Zwei-Karten-Combos.",
-        "Neue Bracket 4 „High-Power“: Combos und Extrazüge, bis zu sechs Game Changer.",
-        "Bracket 5 „Unlimited“ ohne Einschränkungen.",
-        "Game-Changer-Liste: zehn neue Karten, vier gestrichen."
-      ],
-      "whyItMatters": "Wenn in deinen Commander-Decks eine Zwei-Karten-Combo steckt, rutschen sie nach den neuen Regeln aus Bracket 3 heraus – vor dem nächsten Spieleabend lohnt ein Blick in die Listen.",
-      "image": {
-        "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/12/pw26-25-sol-ring.jpg",
-        "alt": "Kartenillustration von Sol Ring",
-        "credit": "EDHREC"
-      },
-      "sources": [
-        { "name": "EDHREC", "title": "Commander Bracket System Sees Overhaul", "url": "https://edhrec.com/articles/commander-bracket-system-sees-overhaul/" },
-        { "name": "EDHREC", "title": "EDHREC Reacts to December Bracket Changes", "url": "https://edhrec.com/articles/edhrec-reacts-to-december-bracket-changes/" },
-        { "name": "TheGamer", "title": "Two Huge MTG Cards Just Got Unbanned In Commander Alongside A Bracket Rework", "url": "https://www.thegamer.com/mtg-commander-announcement-december-2026/" },
-        { "name": "MTG Salvation", "title": "Big Changes Made to the Bracket System", "url": "https://www.mtgsalvation.com/news/50160-big-changes-made-to-the-bracket-system-by" }
-      ],
-      "publishedAt": "2026-12-14T16:09:08Z",
-      "relevance": 94,
-      "size": "hero"
-    },
-    {
-      "id": "claude-widgets-homescreen",
-      "topic": "ki",
-      "kicker": "Anthropic",
-      "headline": "Claude baut auf Zuruf eigene Widgets für iPhone, iPad und Android",
-      "teaser": "Eine neue Beta lässt Claude Homescreen-Widgets aus einer Beschreibung erstellen. Sie aktualisieren sich auch bei geschlossener App.",
-      "body": [
-        "Anthropic hat eine Beta-Funktion gestartet, mit der Claude eigene Homescreen-Widgets baut. Man beschreibt im Chat, was das Widget zeigen und wie es aussehen soll, Claude erstellt es und nimmt auf Wunsch Änderungen vor. Danach landet es über den normalen Widget-Dialog auf dem Homescreen. Als Beispiele nennt Anthropic eine Karte zur Vorbereitung auf das nächste Meeting mit Beitrittsknopf und eine Anzeigetafel im Retro-Stil.",
-        "Die Daten kommen aus einer verbundenen App oder von Websites, die man freigibt; Claude fragt vorher um Erlaubnis. Die Widgets aktualisieren sich laut Anthropic meist alle 15 bis 60 Minuten, auch wenn die App geschlossen ist. Voraussetzung sind iOS bzw. iPadOS 26.4 oder Android 12 sowie ein Pro-, Max- oder Ultra-Abo.",
-        "Die Einschränkungen sind deutlich: Teilen lassen sich die Widgets noch nicht, die meisten Gesundheits- und Finanz-Konnektoren werden nicht unterstützt, und jede Anfrage zählt gegen die Nutzungslimits. Anthropic warnt selbst, dass die Beta nicht immer im ersten Anlauf funktioniert."
-      ],
-      "keyPoints": [
-        "Beta für Pro, Max und Ultra, nicht im Gratis-Plan.",
-        "iOS/iPadOS 26.4 oder Android 12 nötig.",
-        "Aktualisierung meist alle 15–60 Minuten, auch bei geschlossener App.",
-        "Noch nicht teilbar, Widget-Anfragen zählen gegen die Limits."
-      ],
-      "whyItMatters": "Ein neues Claude-Feature, das du ohne Code sofort ausprobieren kannst – und ein Hinweis, wohin Anthropic die Apps entwickelt: weg vom reinen Chat, hin zu kleinen Werkzeugen.",
-      "image": null,
-      "sources": [
-        { "name": "Anthropic", "title": "Make your own phone widgets with Claude", "url": "https://claude.com/blog/make-widgets" },
-        { "name": "MacRumors", "title": "Claude can now build custom Home Screen widgets", "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/" }
-      ],
-      "publishedAt": "2026-12-14T18:00:00Z",
-      "relevance": 92,
-      "size": "large"
-    },
-    {
-      "id": "openai-skydive-mac-steuerung",
-      "topic": "ki",
-      "kicker": "OpenAI",
-      "headline": "Skydive: ChatGPT steuert den Mac per Sprache – vorerst nicht für Pro-Nutzer in der EU",
-      "teaser": "OpenAIs neuer Modus sieht den Bildschirm, klickt und tippt selbst. Bei Pro-Abos sind EWR, Großbritannien und die Schweiz zunächst ausgenommen.",
-      "body": [
-        "OpenAI hat mit Skydive eine neue Computersteuerung in die ChatGPT-App für macOS eingebaut. Nach einer gesprochenen oder getippten Anweisung sieht Skydive den Bildschirm, klickt, tippt und wechselt zwischen Apps. Gestartet wird über die Seitenleiste oder per Tastenkürzel, standardmäßig Control + Leertaste. Bei der Einrichtung verlangt macOS Freigaben für Bildschirmaufnahme und Steuerung.",
-        "Die Verteilung läuft schrittweise: Laut Berichten erhalten Pro-Abonnenten außerhalb des Europäischen Wirtschaftsraums, Großbritanniens und der Schweiz Zugriff, dazu Business-Premium-Kunden weltweit. Eine Windows-Version ist angekündigt, aber ohne Termin. Einen Aufpreis gibt es nicht, Skydive zehrt von den vorhandenen Nutzungslimits.",
-        "Bei der Geschwindigkeit gehen die Angaben auseinander: Mal ist von mehr als zehnmal, mal von 17-mal schneller als die bisherige Computersteuerung die Rede. Laut Interesting Engineering prüft OpenAI geplante Aktionen in Echtzeit, andere Beobachter vermissen konkrete Angaben zu Schutzmechanismen. Damit verschärft sich der Wettbewerb um Agenten, die direkt am Rechner arbeiten."
-      ],
-      "keyPoints": [
-        "Computersteuerung per Sprache oder Text in ChatGPT für macOS.",
-        "Pro-Abos im EWR, in Großbritannien und der Schweiz vorerst ausgenommen.",
-        "Windows angekündigt, ohne Termin.",
-        "Tempo-Angaben schwanken zwischen „über 10x“ und „17x“."
-      ],
-      "whyItMatters": "Computer-Use-Agenten sind das Feld, in dem Claude und ChatGPT gerade direkt konkurrieren – und für dich in Deutschland heißt es bei Skydive vorerst: abwarten.",
-      "image": null,
-      "sources": [
-        { "name": "OpenAI Help Center", "title": "Using Skydive on your Mac", "url": "https://help.openai.com/en/articles/20001745" },
-        { "name": "Digital Trends", "title": "OpenAI reveals Skydive", "url": "https://digitaltrends.com/computing/openai-reveals-skydive-a-new-tool-to-let-chatgpt-control-your-computer-faster-than-a-human" },
-        { "name": "Interesting Engineering", "title": "OpenAI Skydive: ChatGPT desktop control", "url": "https://interestingengineering.com/ai-robotics/openai-skydive-chatgpt-desktop-control" }
-      ],
-      "publishedAt": "2026-12-14T18:00:00Z",
-      "relevance": 88,
-      "size": "large"
-    },
-    {
-      "id": "darts-wm-searle-sykes-rekord",
-      "topic": "darts",
-      "kicker": "Darts-WM",
-      "headline": "Searle schlägt Sykes im Sudden-Death-Leg – mit 21 Maximums als Erstrunden-Rekord",
-      "teaser": "Ryan Searle vergab vier Matchdarts, Tom Sykes holte acht Legs in Folge. Am Ende rettete sich der Favorit im allerletzten Leg.",
-      "body": [
-        "Das bisher spektakulärste Spiel der Darts-WM fand am Dienstag im Alexandra Palace statt. Ryan Searle, an Position 14 gesetzt, führte gegen Tom Sykes bereits mit 2:0 Sätzen und 2:0 Legs, vergab dann aber vier Matchdarts. Sykes antwortete mit acht gewonnenen Legs am Stück und erzwang einen Entscheidungssatz.",
-        "Den gewann Searle erst im Sudden-Death-Leg und damit 3:2. Zusammen warfen beide 21 Maximums, Sykes 12 und Searle 9. Laut Sport1, ORF und ESPN ist das ein Rekord für ein Erstrundenspiel der WM. Auch die Averages waren hoch: Sykes kam auf 100,3, Searle auf 95,96.",
-        "Sykes hatte sich in diesem Herbst ins Rampenlicht gespielt, unter anderem mit einem Sieg über Luke Humphries beim Grand Slam of Darts. Für Searle geht es nun in Runde zwei weiter, Sykes scheidet trotz des höheren Averages aus."
-      ],
-      "keyPoints": [
-        "Searle gewinnt 3:2 im Sudden-Death-Leg.",
-        "21 Maximums: Rekord für ein WM-Erstrundenspiel.",
-        "Sykes mit 100,3 Average und acht Legs in Serie.",
-        "Searle hatte zuvor vier Matchdarts vergeben."
-      ],
-      "whyItMatters": "Das Spiel, über das in der ersten WM-Woche alle reden – falls du es verpasst hast, lohnt sich die Zusammenfassung.",
-      "image": null,
-      "sources": [
-        { "name": "ESPN", "title": "Ryan Searle triumphs in last-leg decider vs. Tom Sykes", "url": "https://www.espn.com/darts/story/_/id/50790136/world-darts-championship-2027-ryan-searle-tom-sykes" },
-        { "name": "sport.ORF.at", "title": "Erstrundenkrimi endet mit 180er-Rekord", "url": "https://sport.orf.at/stories/3166343/" },
-        { "name": "dartn.de", "title": "Searle schlägt Sykes nach irrem Thriller im Sudden-Death-Leg", "url": "https://www.dartn.de/news/dart-wm-2027-searle-schlaegt-sykes-nach-irrem-thriller-im-sudden-death-leg/" }
-      ],
-      "publishedAt": "2026-12-15T18:53:17Z",
-      "relevance": 84,
-      "size": "large"
-    },
-    {
-      "id": "ki-zweifel-wall-street-dax",
-      "topic": "neues-thema-dig",
-      "kicker": "Börse",
-      "headline": "KI-Zweifel belasten die Börsen: Dow tiefer, DAX kämpft um 25.000 Punkte",
-      "teaser": "Anleger fragen sich, ob sich die Milliarden für KI auszahlen. Dazu kommen Zinssorgen – und Nvidia rutscht auf ein Jahrestief.",
-      "body": [
-        "Der Dow Jones schloss am Dienstag 1,62 Prozent tiefer bei 47.713,51 Punkten und hat laut UPI damit seine Gewinne aus 2026 aufgezehrt. Als Hauptgrund nennen Marktberichte Zweifel an der Ertragskraft der hohen KI-Ausgaben. Hinzu kamen Aussagen von New Yorks Fed-Präsident John Williams, wonach 2027 weitere Zinserhöhungen nötig sein könnten; den KI-Boom nannte er einen anhaltenden Inflationstreiber.",
-        "Besonders unter Druck stand Nvidia: Laut einem Bericht der Financial Times gewährt der Konzern großen Kunden lange Zahlungsziele, was Fragen zur Finanzierung des Booms aufwirft. Die Aktie fiel auf ein Jahrestief. Dazu kommt die politische Affäre um Konzernchef Jensen Huang, über die in Washington weiter verhandelt wird.",
-        "In Frankfurt hatte der DAX am Dienstag 0,85 Prozent auf 25.142 Punkte verloren. Für Mittwoch erwarteten Händler einen schwächeren Start rund um die Marke von 25.000 Punkten. Wie stark sich die Stimmung im Tagesverlauf dreht, ist offen."
-      ],
-      "keyPoints": [
-        "Dow Jones: −1,62 Prozent auf 47.713,51 Punkte.",
-        "Treiber: Zweifel an KI-Renditen, Zinssorgen.",
-        "Nvidia auf Jahrestief nach Bericht über lange Zahlungsziele.",
-        "DAX schloss Dienstag bei 25.142 Punkten."
-      ],
-      "whyItMatters": "Du verfolgst Aktien und KI gleichzeitig – hier treffen beide aufeinander: Die Börse beginnt, die KI-Ausgaben kritischer zu bewerten.",
-      "image": null,
-      "sources": [
-        { "name": "ad-hoc-news", "title": "Dow Jones schloss am Dienstag 1,62 Prozent tiefer", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dow-jones-schloss-am-dienstag-1-62-prozent-tiefer-bei-47-713-51-punkten/70677649" },
-        { "name": "UPI", "title": "Dow plunges nearly 800 points, erasing gains for 2026", "url": "https://www.upi.com/Top_News/US/2026/12/15/stock-market-dow-jones-AI/8891797373579" },
-        { "name": "wallstreet-online", "title": "Aktien Frankfurt Eröffnung: DAX kämpft erneut um die 25 000", "url": "https://www.wallstreet-online.de/nachricht/21846324-aktien-frankfurt-eroeffnung-dax-kaempft-25-000-ki-ausverkauf" }
-      ],
-      "publishedAt": "2026-12-15T21:30:00Z",
-      "relevance": 80,
-      "size": "normal"
-    },
-    {
-      "id": "angriffe-onlyoffice-netscaler-vcenter",
-      "topic": "tech",
-      "kicker": "Sicherheit",
-      "headline": "Angreifer nutzen Lücken in OnlyOffice, NetScaler und vCenter aus",
-      "teaser": "Gleich drei verbreitete Produkte stehen unter aktiven Attacken. Admins sollten Updates schnell einspielen.",
-      "body": [
-        "Laut heise laufen derzeit Angriffe auf Sicherheitslücken in OnlyOffice, Citrix NetScaler und VMware vCenter. Die Redaktion rät Administratoren, rasch zu handeln und verfügbare Updates einzuspielen.",
-        "Bei vCenter berichtet BornCity über eine kritische Lücke im Syslog-Server-Bestandteil mit einer CVSS-Bewertung von 9,8, die bereits ausgenutzt wird; Deutschland gehört demnach zu den am stärksten betroffenen Ländern. Empfohlen werden die aktuellen vCenter-Builds der Versionen 9.1, 9.0 und 8.0. NetScaler steht seit Monaten immer wieder im Visier, Citrix musste in diesem Jahr mehrfach Notfall-Patches veröffentlichen.",
-        "Zu OnlyOffice nennen die verfügbaren Zusammenfassungen keine Details. Wer das Büropaket selbst betreibt, sollte die Hinweise des Herstellers prüfen und auf die neueste Version aktualisieren."
-      ],
-      "keyPoints": [
-        "Aktive Angriffe auf OnlyOffice, NetScaler und vCenter.",
-        "vCenter-Lücke mit CVSS 9,8, Deutschland stark betroffen.",
-        "Admins sollten Updates sofort einspielen."
-      ],
-      "whyItMatters": "Wenn du selbst Server oder Dienste wie OnlyOffice betreibst oder in einem Team mit vCenter arbeitest, ist das ein Patch-Thema für heute.",
-      "image": {
-        "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/6/2/2025-05-16-0101-Exploit-609a788880017130.jpeg",
-        "alt": "Symbolbild Exploit",
-        "credit": "heise online"
-      },
-      "sources": [
-        { "name": "heise online", "title": "Angriffe auf Lücken in OnlyOffice, NetScaler und vCenter", "url": "https://www.heise.de/news/Angriffe-auf-Luecken-in-OnlyOffice-NetScaler-und-vCenter-11562407.html" },
-        { "name": "BornCity", "title": "vCenter-Angriffe: Deutschland vorn", "url": "https://borncity.com/news/vcenter-angriffe-361-betroffene-systeme-in-47-laendern-deutschland-vorn/" }
-      ],
-      "publishedAt": "2026-12-16T08:15:00Z",
-      "relevance": 78,
-      "size": "normal"
-    },
-    {
-      "id": "azure-ausfall-elf-stunden",
-      "topic": "tech",
-      "kicker": "Microsoft Azure",
-      "headline": "Elf Stunden Azure-Ausfall: Speicherdienst legte 37 Regionen lahm",
-      "teaser": "Ein Teil von Azure Storage fiel am Wochenende weltweit aus, Flüge wurden gestrichen. Es ist der nächste große Ausfall binnen eines Monats.",
-      "body": [
-        "Vom Abend des 13. bis zum frühen Morgen des 14. Dezember war ein Teil von Azure Storage in 37 Regionen gestört, insgesamt rund elf Stunden. Betroffen waren virtuelle Maschinen, Datenbanken und darauf aufbauende Dienste. Die indische Fluglinie IndiGo strich nach Angaben des indischen Luftfahrtministeriums am Montag 287 von 2.253 geplanten Flügen.",
-        "Laut Ars Technica verzögerten Probleme mit Werkzeugen und Berechtigungen die automatische Wiederherstellung. Ein Fix war früh fertig, ihn breit auszurollen dauerte aber Stunden. Microsoft fand nach eigenen Angaben keine Hinweise auf einen Cyberangriff; einen vorläufigen Bericht will der Konzern innerhalb von 72 Stunden nach der Wiederherstellung veröffentlichen.",
-        "Der Zeitpunkt ist heikel: Erst einen Monat zuvor waren Exchange Online und abhängige Microsoft-365-Dienste fast 24 Stunden lang gestört. Microsoft hatte danach intern den „Code Red“ für Zuverlässigkeit ausgerufen."
-      ],
-      "keyPoints": [
-        "Rund elf Stunden Störung von Azure Storage, 37 Regionen.",
-        "IndiGo strich 287 Flüge.",
-        "Kein Hinweis auf Cyberangriff, Bericht folgt.",
-        "Zweiter großer Microsoft-Ausfall binnen eines Monats."
-      ],
-      "whyItMatters": "Für Entwickler, die auf eine Cloud-Region setzen, ist das ein weiteres Argument, Ausfallsicherheit über Regionen hinweg ernst zu nehmen.",
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Microsoft_Azure_Storage_Racks.png",
-        "alt": "Server-Racks von Microsoft Azure Storage",
-        "credit": "Ars Technica"
-      },
-      "sources": [
-        { "name": "Ars Technica", "title": "Microsoft cloud reliability woes continue with 11-hour Azure outage", "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/" },
-        { "name": "GeekWire", "title": "Microsoft restores Azure Storage after outage", "url": "https://geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps" }
-      ],
-      "publishedAt": "2026-12-14T19:47:27Z",
-      "relevance": 74,
-      "size": "normal"
-    },
-    {
-      "id": "ki-agenten-asien-muse-bird",
-      "topic": "ki",
-      "kicker": "KI-Agenten",
-      "headline": "Agenten-Wettlauf in Asien: Meta bringt Muse nach Indien, Naver startet Bird",
-      "teaser": "Persönliche KI-Agenten, die einkaufen und buchen, drängen in neue Märkte. In Korea trifft Metas Muse auf Navers Gegenentwurf.",
-      "body": [
-        "Meta weitet seinen KI-Agenten Muse aus. In Indien können sich Nutzer auf eine Warteliste setzen, einen offiziellen Starttermin gibt es noch nicht. Berichten zufolge sind dort Preise von 1.799 Rupien für die Stufe „Power“ und 8.999 Rupien für „Maximum“ gelistet. Muse soll E-Mails schreiben, Reisen buchen und Einkäufe erledigen. Ob der WhatsApp-Zugang in Indien schon funktioniert, beschreiben die Quellen widersprüchlich.",
-        "In Südkorea ist Muse bereits gestartet und kam laut Reuters am ersten Tag auf 270.000 Nutzer. Der heimische Platzhirsch Naver hält mit Bird dagegen: eine eigenständige App auf Basis des Sprachmodells HyperClova X, die Aufgaben auch auf Websites außerhalb des Naver-Ökosystems erledigen soll. Naver hat den Start bis Jahresende angekündigt, lokale Medien nannten den 16. Dezember als frühestmöglichen Termin."
-      ],
-      "keyPoints": [
-        "Muse in Indien: Warteliste, Preise ab 1.799 Rupien laut Berichten.",
-        "Muse in Korea: 270.000 Nutzer am Starttag.",
-        "Naver Bird: eigene App mit HyperClova X, Start bis Jahresende."
-      ],
-      "whyItMatters": "Agenten, die eigenständig einkaufen und buchen, sind gerade das große Thema – hier siehst du, wie schnell große Plattformen sie weltweit ausrollen.",
-      "image": null,
-      "sources": [
-        { "name": "The Star (Reuters)", "title": "Naver readies Bird AI agent", "url": "https://www.thestar.com.my/business/business-news/2026/12/14/naver-readies-bird-ai-agent-to-defend-grip-on-seoul-internet-market" },
-        { "name": "Analytics India Magazine", "title": "Meta to introduce Muse AI agent in India", "url": "https://analyticsindiamag.com/ai-news/meta-to-introduce-muse-ai-agent-in-india-starting-with-1799-plan-report" }
-      ],
-      "publishedAt": "2026-12-16T05:38:09Z",
-      "relevance": 70,
-      "size": "normal"
-    },
-    {
-      "id": "claude-code-dezember-updates",
-      "topic": "ki",
-      "kicker": "Claude Code",
-      "headline": "Claude Code im Dezember: Code-Review gegen alte PRs testen, gefährliche rm-Befehle blocken",
-      "teaser": "Mehrere Versionen in einer Woche bringen neue Review-Werkzeuge, OpenTelemetry-Tracing und Workflow-Verbesserungen.",
-      "body": [
-        "Claude Code bekommt derzeit fast täglich neue Versionen. Laut dem Release-Tracker Havoptic lässt sich mit Version 2.1.347 vom 14. Dezember das Code-Review über /eval-builder gegen frühere Pull Requests testen; außerdem blockiert Claude Code nun gefährliche rm-Befehle. Version 2.1.346 brachte OpenTelemetry-Tracing und erlaubt Befehlen in der macOS-Sandbox, Git-Repositories anzulegen.",
-        "Mit 2.1.345 kam die Möglichkeit, abgebrochene Workflows fortzusetzen, dazu Textauswahl per Umschalt-Klick im Vollbild und neue Anmeldeoptionen für Unternehmen. Schon Anfang Dezember hatte eine Wochenübersicht gemeldet, dass /code-review eine REVIEW.md im Projekt berücksichtigt und die automatische Verdichtung bei Modellen mit großem Kontext erst bei rund 400.000 Tokens einsetzt.",
-        "Die Angaben stammen von inoffiziellen Trackern, die sich beim Stand der neuesten Version teils widersprechen. Wer sichergehen will, prüft mit claude --version und aktualisiert mit claude update."
-      ],
-      "keyPoints": [
-        "2.1.347: Code-Review gegen alte PRs testen, rm-Schutz.",
-        "2.1.346: OpenTelemetry-Tracing.",
-        "2.1.345: abgebrochene Workflows fortsetzen.",
-        "Angaben aus inoffiziellen Release-Trackern."
-      ],
-      "whyItMatters": "Du interessierst dich ausdrücklich für Claude Code – die neuen Review- und Sicherheitsfunktionen betreffen deinen Alltag mit dem Werkzeug direkt.",
-      "image": null,
-      "sources": [
-        { "name": "Havoptic", "title": "Claude Code – What's new", "url": "https://www.havoptic.com/whats-new/claude-code" },
-        { "name": "Van de Blaak", "title": "FRIDAY Claude Code news, 4 December 2026", "url": "https://www.vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-04/?lang=en" }
-      ],
-      "publishedAt": "2026-12-15T12:00:00Z",
-      "relevance": 76,
-      "size": "normal"
-    },
-    {
-      "id": "kaliningrad-putin-aufruestung",
-      "topic": "welt",
-      "kicker": "Russland",
-      "headline": "Kaliningrad: Putin kündigt Aufrüstung an, die Menschen vor Ort sind verunsichert",
-      "teaser": "Russland will seine Ostsee-Exklave militärisch verstärken. Belege für die behaupteten westlichen Pläne legt Putin nicht vor.",
-      "body": [
-        "Wladimir Putin hatte bei seiner Jahrespressekonferenz am 10. Dezember angekündigt, die militärische Präsenz in Kaliningrad auszubauen. Der Westen wolle Russland die Exklave entreißen, behauptete er, ohne dafür Belege zu nennen. Welche Truppen oder Waffensysteme kommen sollen und bis wann, ließ er offen.",
-        "Die Tagesschau beschreibt nun, wie die Ankündigung vor Ort ankommt: Viele Bewohner zeigen sich verunsichert. Ein angebliches Telefonat westlicher Politiker über einen Angriff auf Kaliningrad, das in Russland kursierte, gilt laut Medienberichten als Fälschung. Der ukrainische Präsident Selenskyj sprach unter Berufung auf seinen Militärgeheimdienst von geplant mehr als 40.000 Soldaten; unabhängig bestätigt ist das nicht.",
-        "Kaliningrad liegt zwischen den NATO-Staaten Polen und Litauen und ist für Russland strategisch wichtig. Analysten halten einen offenen Angriff derzeit für unwahrscheinlich, solange Russland in der Ukraine gebunden ist."
-      ],
-      "keyPoints": [
-        "Putin will Militär in Kaliningrad verstärken, ohne Details.",
-        "Behauptete westliche Annexionspläne ohne Belege.",
-        "Angabe von 40.000 Soldaten stammt aus der Ukraine, unbestätigt."
-      ],
-      "whyItMatters": "Eine der großen außenpolitischen Geschichten der Woche, weil sie die Sicherheitslage an der NATO-Ostflanke direkt berührt.",
-      "image": {
-        "url": "https://images.tagesschau.de/image/fc97152a-585c-44ed-87e5-9c29a460dd6c/AAABonnxFV8/AAABnSSvrFg/16x9-big/kaliningrad-128.jpg?width=1920",
-        "alt": "Straßenszene in Kaliningrad",
-        "credit": "tagesschau"
-      },
-      "sources": [
-        { "name": "tagesschau", "title": "Wie Putin in Kaliningrad eine Drohkulisse aufbaut", "url": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html" },
-        { "name": "Al Jazeera", "title": "Russia to deploy upgraded military assets in Kaliningrad", "url": "https://aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin" },
-        { "name": "Blick", "title": "Warum Putin die Exklave aufrüstet", "url": "https://www.blick.ch/ausland/kaliningrad-warum-putin-die-exklave-aufruestet/c46q201" }
-      ],
-      "publishedAt": "2026-12-16T08:27:43Z",
-      "relevance": 68,
-      "size": "normal"
-    },
-    {
-      "id": "sachsen-anhalt-afd-medienvertraege",
-      "topic": "welt",
-      "kicker": "Sachsen-Anhalt",
-      "headline": "AfD-Antrag: Sachsen-Anhalt soll sieben Medien-Staatsverträge kündigen",
-      "teaser": "Der Landtag berät über einen Vorstoß, der den öffentlich-rechtlichen Rundfunk grundlegend umbauen soll. Ein Blick in die Slowakei zeigt, wohin so etwas führen kann.",
-      "body": [
-        "Im Landtag von Sachsen-Anhalt steht ein Antrag der AfD-Fraktion zur Beratung: Ministerpräsident Siegmund soll sieben medienrechtliche Staatsverträge kündigen. Diese Verträge regeln unter anderem Auftrag und Finanzierung von ARD, ZDF und Deutschlandradio. Die AfD-Minderheitsregierung will statt des bisherigen Systems einen „Grundfunk“ schaffen. Die Tagesschau erklärt in einem FAQ, was eine Kündigung bedeuten würde.",
-        "Journalisten aus der Slowakei kommt die Debatte bekannt vor. Dort ist der öffentliche Rundfunk nach einem Umbau durch die Regierung nach Darstellung der Tagesschau zum Sprachrohr der Regierung geworden. Ob und wann der Antrag in Magdeburg eine Mehrheit findet, ist offen."
-      ],
-      "keyPoints": [
-        "AfD fordert Kündigung von sieben Medien-Staatsverträgen.",
-        "Ziel: ein „Grundfunk“ statt des bisherigen Systems.",
-        "Vergleich: Umbau des Rundfunks in der Slowakei."
-      ],
-      "whyItMatters": "Eine der größten innenpolitischen Fragen des Tages, die über Sachsen-Anhalt hinaus das ganze Rundfunksystem betrifft.",
-      "image": {
-        "url": "https://images.tagesschau.de/image/7774b2f1-b0c0-4081-84f3-c1392768d0c1/AAABolATqzI/AAABnSSvrFg/16x9-big/landtag-sachsen-anhalt-386.jpg?width=1920",
-        "alt": "Landtag von Sachsen-Anhalt",
-        "credit": "tagesschau"
-      },
-      "sources": [
-        { "name": "tagesschau", "title": "Worum es beim AfD-Antrag zu Medien geht", "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html" },
-        { "name": "tagesschau", "title": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde", "url": "https://www.tagesschau.de/ausland/europa/slowakei-rundfunk-100.html" }
-      ],
-      "publishedAt": "2026-12-16T04:05:40Z",
-      "relevance": 66,
-      "size": "normal"
-    },
-    {
-      "id": "nvidia-huang-weitere-affaeren",
-      "topic": "welt",
-      "kicker": "Nvidia",
-      "headline": "Nvidia-Chef Huang räumt laut Berichten weitere Affären ein",
-      "teaser": "Vor einem Geheimdienstausschuss soll Jensen Huang weitere Beziehungen eingestanden haben. Trump sagt, die Lage habe der US-Wirtschaft geschadet.",
-      "body": [
-        "Nvidia-Chef Jensen Huang soll laut Medienberichten vor dem Geheimdienstausschuss des US-Repräsentantenhauses weitere Affären eingeräumt haben, berichtet die Tagesschau. Präsident Donald Trump sagte, die Situation habe der amerikanischen Wirtschaft geschadet.",
-        "Hintergrund ist eine Beziehung Huangs zu einer chinesischen Geschäftsfrau, die Berichten zufolge Verbindungen zum chinesischen Geheimdienst haben soll. Bei einer Anhörung im Bankenausschuss des Senats Anfang Dezember hatte Huang eingeräumt, die Affäre seinem Aufsichtsrat nicht gemeldet zu haben; er betonte aber, nie sensible Informationen weitergegeben zu haben. Huang war im November zurückgetreten und später auf Drängen Trumps wieder eingesetzt worden. Der Ausschuss erwägt eine Vorladung des Nvidia-Aufsichtsrats."
-      ],
-      "keyPoints": [
-        "Berichte: Huang räumt vor Ausschuss weitere Affären ein.",
-        "Trump: Lage hat der US-Wirtschaft geschadet.",
-        "Kern der Affäre: mögliche Verbindung einer Partnerin zum chinesischen Geheimdienst."
-      ],
-      "whyItMatters": "Nvidia liefert die Chips für fast jede KI – die Affäre um den Konzernchef bewegt Politik, Börse und KI-Branche gleichzeitig.",
-      "image": {
-        "url": "https://images.tagesschau.de/image/14267450-bb80-4032-9f24-d4e076b83d7f/AAABohG89jg/AAABnSSvrFg/16x9-big/huang-138.jpg?width=1920",
-        "alt": "Nvidia-Chef Jensen Huang",
-        "credit": "tagesschau"
-      },
-      "sources": [
-        { "name": "tagesschau", "title": "Nvidia-Chef Huang räumt Berichten zufolge weitere Affären ein", "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-weitere-affaeren-100.html" },
-        { "name": "Nextgov", "title": "Nvidia CEO says he never reported affair that raised Chinese spying concerns", "url": "https://www.nextgov.com/people/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417554/" }
-      ],
-      "publishedAt": "2026-12-16T08:25:27Z",
-      "relevance": 64,
-      "size": "normal"
-    },
-    {
-      "id": "vodafone-ziggo-modems-zerstoert",
-      "topic": "tech",
-      "kicker": "Cyberangriff",
-      "headline": "Vodafone Ziggo: Angriff über Firmware-Lücke zerstörte rund 11.000 Modems",
-      "teaser": "Was im Sommer als technischer Defekt galt, war ein Cyberangriff. Die betroffenen Geschäftskunden-Modems mussten ausgetauscht werden.",
-      "body": [
-        "Der niederländische Anbieter Vodafone Ziggo musste im Sommer rund 11.000 Modems von Geschäftskunden ersetzen. Damals sprach das Unternehmen von einem technischen Problem. Inzwischen ist laut niederländischen Fachmedien klar: Unbekannte Angreifer nutzten eine bis dahin unbekannte Lücke in der Firmware aus und machten die Geräte dauerhaft unbrauchbar.",
-        "Betroffen waren Berichten zufolge Modems vom Typ Ubee 1318ZG. Rund 2.000 Geschäftskunden meldeten Probleme, manche waren mehr als eine Woche offline. Alle anfälligen Geräte wurden laut Vodafone Ziggo bereits getauscht, Kunden müssen nichts tun. Wer hinter dem Angriff steckt, ist nicht bekannt."
-      ],
-      "keyPoints": [
-        "Rund 11.000 Modems durch Zero-Day dauerhaft beschädigt.",
-        "Zunächst als technischer Defekt dargestellt.",
-        "Angreifer unbekannt, Geräte inzwischen getauscht."
-      ],
-      "whyItMatters": "Ein seltener Fall, in dem ein Angriff Hardware dauerhaft zerstört – ein Lehrstück, warum Firmware-Sicherheit bei Netzgeräten zählt.",
-      "image": null,
-      "sources": [
-        { "name": "Golem", "title": "Vodafone Ziggo: Zahlreiche Modems durch Cyberangriff dauerhaft zerstört", "url": "https://www.golem.de/news/vodafone-ziggo-zahlreiche-modems-durch-cyberangriff-dauerhaft-zerstoert-2612-216393.html" },
-        { "name": "Dutch IT Channel", "title": "Grote modemstoring Ziggo Zakelijk blijkt cyberaanval", "url": "https://www.dutchitchannel.nl/news/767314/grote-modemstoring-ziggo-zakelijk-blijkt-cyberaanval" }
-      ],
-      "publishedAt": "2026-12-15T11:39:05Z",
-      "relevance": 62,
-      "size": "normal"
-    },
-    {
-      "id": "apple-sanktionen-entwicklerkonten",
-      "topic": "tech",
-      "kicker": "Apple",
-      "headline": "Russland-Sanktionen: Apple sperrt Konten von Entwicklern, die längst ausgewandert sind",
-      "teaser": "Apple setzt EU-Sanktionen so um, dass auch Entwickler, die Russland verlassen haben, ihre Konten verlieren. Wiederherstellung gibt es nur gegen das Entfernen von Apps.",
-      "body": [
-        "Apple hat seit September Entwicklerkonten gesperrt, nachdem die EU neue Sanktionen gegen Krypto-Dienste mit Bezug zu Russland und Belarus erlassen hatte. Laut Ars Technica trifft das nicht nur Entwickler in diesen Ländern, sondern auch solche, die längst ausgewandert sind und dauerhaft anderswo leben. Die Staatsangehörigkeit spielt laut dem Bericht keine Rolle, entscheidend ist offenbar der frühere Wohnsitz.",
-        "Mindestens drei Entwickler berichteten Ars, dass Apple ihre Wohnsitznachweise nicht geprüft habe; auf eingereichte Unterlagen kamen nur automatische oder gar keine Antworten. Um ihre Konten zurückzubekommen, müssen Betroffene laut dem Bericht Apps aus dem Store nehmen."
-      ],
-      "keyPoints": [
-        "Sperren folgen auf EU-Sanktionen gegen Krypto-Dienste.",
-        "Betroffen auch ausgewanderte Entwickler.",
-        "Wiederherstellung nur gegen Entfernen von Apps."
-      ],
-      "whyItMatters": "Zeigt, wie abhängig Entwickler von den Store-Regeln einer Plattform sind – und wie wenig Einspruchsmöglichkeiten sie haben.",
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307094758.jpg",
-        "alt": "Apple-Logo",
-        "credit": "Ars Technica"
-      },
-      "sources": [
-        { "name": "Ars Technica", "title": "Apple's messy compliance with Russia sanctions hits developers who left country", "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/" }
-      ],
-      "publishedAt": "2026-12-14T21:18:21Z",
-      "relevance": 56,
-      "size": "normal"
-    },
-    {
-      "id": "commander-combos-ranking-clash",
-      "topic": "mtg",
-      "kicker": "Deckbau",
-      "headline": "Die 23 besten Commander-Combos – und was sie jetzt für dein Bracket bedeuten",
-      "teaser": "Draftsim hat eine Rangliste starker Commander-Combos veröffentlicht. Nach den neuen Bracket-Regeln ist sie auch eine Checkliste.",
-      "body": [
-        "Draftsim hat eine aktualisierte Rangliste mit 23 Commander-Combos veröffentlicht, sortiert nach Stärke. Die Liste richtet sich an alle, die ihrem Deck eine kompaktere Siegbedingung geben wollen. Der Autor betont, dass das für gemütliche Runden keineswegs nötig ist.",
-        "Durch das neue Bracket-System bekommt so eine Liste eine zweite Funktion: Da Bracket 3 „Clash“ keine Zwei-Karten-Combos mehr erlaubt, lässt sich damit prüfen, ob ein Deck versehentlich eine solche Combo enthält. Wer gezielt Combos spielen will, landet jetzt in der neuen Stufe „High-Power“ oder darüber."
-      ],
-      "keyPoints": [
-        "Draftsim rankt 23 Commander-Combos.",
-        "Zwei-Karten-Combos sind in „Clash“ nicht mehr erlaubt.",
-        "Combo-Decks gehören jetzt mindestens in „High-Power“."
-      ],
-      "whyItMatters": "Deckbau ist eines deiner Kernthemen – nach der Bracket-Reform ist das eine praktische Hilfe, eigene Listen neu einzustufen.",
-      "image": {
-        "url": "https://draftsim.com/wp-content/uploads/2025/11/Molten-Duplication-Illustration-by-Justyna-Dura.png",
-        "alt": "Illustration von Molten Duplication",
-        "credit": "Draftsim"
-      },
-      "sources": [
-        { "name": "Draftsim", "title": "The 23 Best Commander Combos in Magic Ranked", "url": "https://draftsim.com/mtg-commander-combos/" }
-      ],
-      "publishedAt": "2026-12-15T11:18:11Z",
-      "relevance": 60,
-      "size": "normal"
-    }
-  ],
-  "quickHits": [
-    { "topic": "ki", "text": "OpenAI-Chef Sam Altman und Präsident Greg Brockman werben in Washington für eine neue US-Bundesbehörde zur KI-Regulierung.", "source": "News4JAX (AP)", "url": "https://www.news4jax.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/" },
-    { "topic": "mtg", "text": "EDHREC stellt ein Voltron-Deck um den Frosch-Krieger Blor the Impervious vor.", "source": "EDHREC", "url": "https://edhrec.com/articles/commander-deck-tech-blor-the-impervious/" },
-    { "topic": "mtg", "text": "Regel-Auffrischung: Draftsim erklärt Manifest und Manifest Dread samt Geschichte und FAQ.", "source": "Draftsim", "url": "https://draftsim.com/mtg-manifest/" },
-    { "topic": "tech", "text": "Virtualbox: Zwei wichtige Entwickler arbeiten nicht mehr für Oracle, das offizielle Repository lässt sich nicht mehr aktualisieren – Oracle schweigt zur Zukunft.", "source": "Golem", "url": "https://www.golem.de/news/desktop-virtualisierung-virtualbox-entwickler-koennen-offizielles-repository-nicht-mehr-aktualisieren-2612-216394.html" },
-    { "topic": "tech", "text": "BetterSPICE simuliert Schaltungen live beim Zeichnen und lässt Mikrocontroller-Code mitlaufen, kostenlos im Browser oder als Desktop-App.", "source": "heise online", "url": "https://www.heise.de/news/BetterSPICE-Schaltungssimulator-laesst-Mikrocontroller-Code-live-mitlaufen-11561824.html" },
-    { "topic": "welt", "text": "USA: Ein ICE-Beamter, der tödliche Schüsse auf den Krankenpfleger Alex Pretti abgab, ist angeklagt worden.", "source": "tagesschau", "url": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html" },
-    { "topic": "neues-thema-dig", "text": "ETFs fürs staatliche Altersvorsorgedepot: Die Tagesschau zeigt, was der sich wandelnde ETF-Markt dafür bietet.", "source": "tagesschau", "url": "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html" },
-    { "topic": "games", "text": "Commandos: Origins ist seit dem 15. Dezember auch für Nintendo Switch 2 erschienen.", "source": "dlcompare", "url": "https://www.dlcompare.com/gaming-news/this-week-s-video-game-releases-december-2026-week-51" },
-    { "topic": "sport", "text": "NHL: J.J. Peterka schießt Boston in der Overtime zum 4:3 gegen Florida.", "source": "kicker", "url": "https://www.kicker.de/boston-gegen-florida-2026-nhl-5244994/spielbericht" }
+ "id": "2026-12-16-morgen-2",
+ "label": "Morgenausgabe",
+ "generatedAt": "2026-12-16T10:05:00+01:00",
+ "briefing": {
+  "title": "Commander-Brackets neu sortiert, Claude baut Homescreen-Widgets",
+  "text": "Das überarbeitete Bracket-System macht aus der alten Bracket 3 die strengere Stufe „Clash“ ohne Zwei-Karten-Combos und schafft darüber eine eigene High-Power-Stufe. Anthropic lässt Claude jetzt Widgets für iPhone, iPad und Android bauen, OpenAI antwortet mit Skydive, das den Mac per Sprache steuert. An der Wall Street wachsen die Zweifel am KI-Boom, der DAX kämpft um die 25.000 Punkte. Und bei der Darts-WM endet ein Erstrundenkrimi mit einem 180er-Rekord.",
+  "points": [
+   {
+    "text": "Commander: Bracket 3 heißt jetzt „Clash“ und verbietet Zwei-Karten-Combos, High-Power wird zur eigenen Stufe.",
+    "article": "commander-brackets-clash-high-power"
+   },
+   {
+    "text": "Claude baut auf Zuruf eigene Homescreen-Widgets, als Beta für zahlende Nutzer.",
+    "article": "claude-widgets-homescreen"
+   },
+   {
+    "text": "OpenAI Skydive: ChatGPT steuert den Mac per Sprache – Pro-Nutzer in der EU bleiben vorerst außen vor.",
+    "article": "openai-skydive-mac-steuerung"
+   },
+   {
+    "text": "Wall Street: Der Dow verliert 1,62 Prozent, Zweifel an der Rendite von KI-Investitionen belasten.",
+    "article": "ki-zweifel-wall-street-dax"
+   },
+   {
+    "text": "Darts-WM: Searle schlägt Sykes im Sudden-Death-Leg, zusammen 21 Maximums.",
+    "article": "darts-wm-searle-sykes-rekord"
+   },
+   {
+    "text": "Angreifer nutzen Lücken in OnlyOffice, NetScaler und vCenter aus.",
+    "article": "angriffe-onlyoffice-netscaler-vcenter"
+   }
   ]
+ },
+ "articles": [
+  {
+   "id": "commander-brackets-clash-high-power",
+   "topic": "mtg",
+   "kicker": "Commander-Brackets",
+   "headline": "Bracket 3 heißt jetzt „Clash“ – und verbietet Zwei-Karten-Combos",
+   "teaser": "Neben den Unbans hat das Commander Format Panel die Brackets grundlegend umgebaut. Wer Decks bisher in Bracket 3 eingestuft hat, sollte nachprüfen.",
+   "body": [
+    "Die Unbans von Griselbrand und Sylvan Primordial waren nur ein Teil des Updates vom 14. Dezember. EDHREC nennt den Umbau des Bracket-Systems die größte Änderung seit dessen Start. Die Stufen tragen jetzt Namen, und vor allem die bisher sehr breite Bracket 3 wird enger gefasst: Sie heißt nun „Clash“, erlaubt bis zu drei Game Changer, aber keine Zwei-Karten-Combos mehr.",
+    "Für stärkere Decks, die bisher am oberen Ende von Bracket 3 lagen, gibt es eine neue Stufe 4 „High-Power“. Dort sind Combos und Extrazüge erlaubt, dazu bis zu sechs Game Changer. Ganz oben steht Bracket 5 „Unlimited“ ohne Einschränkungen. Ob die alten Stufen 4 und 5 dafür zusammengelegt wurden oder nur Grenzen und Namen verschoben, beschreiben die Quellen unterschiedlich.",
+    "Auch die Game-Changer-Liste ändert sich: Laut Berichten kommen zehn Karten hinzu, darunter Griselbrand, Sylvan Primordial, Entomb und Mana Drain, vier fliegen herunter, etwa Consecrated Sphinx und Panoptic Mirror. Uneinig sind sich die Zusammenfassungen bei der Faustregel, wie viele Züge eine Clash-Partie mindestens dauern soll. Die EDHREC-Redaktion sieht in der neuen Bracket 3 vor allem eines: endlich eine klare Identität."
+   ],
+   "keyPoints": [
+    "Bracket 3 „Clash“: bis zu drei Game Changer, keine Zwei-Karten-Combos.",
+    "Neue Bracket 4 „High-Power“: Combos und Extrazüge, bis zu sechs Game Changer.",
+    "Bracket 5 „Unlimited“ ohne Einschränkungen.",
+    "Game-Changer-Liste: zehn neue Karten, vier gestrichen."
+   ],
+   "whyItMatters": "Wenn in deinen Commander-Decks eine Zwei-Karten-Combo steckt, rutschen sie nach den neuen Regeln aus Bracket 3 heraus – vor dem nächsten Spieleabend lohnt ein Blick in die Listen.",
+   "image": {
+    "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/12/pw26-25-sol-ring.jpg",
+    "alt": "Kartenillustration von Sol Ring",
+    "credit": "EDHREC"
+   },
+   "sources": [
+    {
+     "name": "EDHREC",
+     "title": "Commander Bracket System Sees Overhaul",
+     "url": "https://edhrec.com/articles/commander-bracket-system-sees-overhaul/"
+    },
+    {
+     "name": "EDHREC",
+     "title": "EDHREC Reacts to December Bracket Changes",
+     "url": "https://edhrec.com/articles/edhrec-reacts-to-december-bracket-changes/"
+    },
+    {
+     "name": "TheGamer",
+     "title": "Two Huge MTG Cards Just Got Unbanned In Commander Alongside A Bracket Rework",
+     "url": "https://www.thegamer.com/mtg-commander-announcement-december-2026/"
+    },
+    {
+     "name": "MTG Salvation",
+     "title": "Big Changes Made to the Bracket System",
+     "url": "https://www.mtgsalvation.com/news/50160-big-changes-made-to-the-bracket-system-by"
+    }
+   ],
+   "publishedAt": "2026-12-14T16:09:08Z",
+   "relevance": 94,
+   "size": "hero"
+  },
+  {
+   "id": "claude-widgets-homescreen",
+   "topic": "ki",
+   "kicker": "Anthropic",
+   "headline": "Claude baut auf Zuruf eigene Widgets für iPhone, iPad und Android",
+   "teaser": "Eine neue Beta lässt Claude Homescreen-Widgets aus einer Beschreibung erstellen. Sie aktualisieren sich auch bei geschlossener App.",
+   "body": [
+    "Anthropic hat eine Beta-Funktion gestartet, mit der Claude eigene Homescreen-Widgets baut. Man beschreibt im Chat, was das Widget zeigen und wie es aussehen soll, Claude erstellt es und nimmt auf Wunsch Änderungen vor. Danach landet es über den normalen Widget-Dialog auf dem Homescreen. Als Beispiele nennt Anthropic eine Karte zur Vorbereitung auf das nächste Meeting mit Beitrittsknopf und eine Anzeigetafel im Retro-Stil.",
+    "Die Daten kommen aus einer verbundenen App oder von Websites, die man freigibt; Claude fragt vorher um Erlaubnis. Die Widgets aktualisieren sich laut Anthropic meist alle 15 bis 60 Minuten, auch wenn die App geschlossen ist. Voraussetzung sind iOS bzw. iPadOS 26.4 oder Android 12 sowie ein Pro-, Max- oder Ultra-Abo.",
+    "Die Einschränkungen sind deutlich: Teilen lassen sich die Widgets noch nicht, die meisten Gesundheits- und Finanz-Konnektoren werden nicht unterstützt, und jede Anfrage zählt gegen die Nutzungslimits. Anthropic warnt selbst, dass die Beta nicht immer im ersten Anlauf funktioniert."
+   ],
+   "keyPoints": [
+    "Beta für Pro, Max und Ultra, nicht im Gratis-Plan.",
+    "iOS/iPadOS 26.4 oder Android 12 nötig.",
+    "Aktualisierung meist alle 15–60 Minuten, auch bei geschlossener App.",
+    "Noch nicht teilbar, Widget-Anfragen zählen gegen die Limits."
+   ],
+   "whyItMatters": "Ein neues Claude-Feature, das du ohne Code sofort ausprobieren kannst – und ein Hinweis, wohin Anthropic die Apps entwickelt: weg vom reinen Chat, hin zu kleinen Werkzeugen.",
+   "image": {
+    "url": "https://claude.com/de/resources/articles/make-widgets/opengraph-image/og",
+    "alt": "Claude baut auf Zuruf eigene Widgets für iPhone, iPad und Android",
+    "credit": "Anthropic"
+   },
+   "sources": [
+    {
+     "name": "Anthropic",
+     "title": "Make your own phone widgets with Claude",
+     "url": "https://claude.com/blog/make-widgets"
+    },
+    {
+     "name": "MacRumors",
+     "title": "Claude can now build custom Home Screen widgets",
+     "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/"
+    }
+   ],
+   "publishedAt": "2026-12-14T18:00:00Z",
+   "relevance": 92,
+   "size": "large"
+  },
+  {
+   "id": "openai-skydive-mac-steuerung",
+   "topic": "ki",
+   "kicker": "OpenAI",
+   "headline": "Skydive: ChatGPT steuert den Mac per Sprache – vorerst nicht für Pro-Nutzer in der EU",
+   "teaser": "OpenAIs neuer Modus sieht den Bildschirm, klickt und tippt selbst. Bei Pro-Abos sind EWR, Großbritannien und die Schweiz zunächst ausgenommen.",
+   "body": [
+    "OpenAI hat mit Skydive eine neue Computersteuerung in die ChatGPT-App für macOS eingebaut. Nach einer gesprochenen oder getippten Anweisung sieht Skydive den Bildschirm, klickt, tippt und wechselt zwischen Apps. Gestartet wird über die Seitenleiste oder per Tastenkürzel, standardmäßig Control + Leertaste. Bei der Einrichtung verlangt macOS Freigaben für Bildschirmaufnahme und Steuerung.",
+    "Die Verteilung läuft schrittweise: Laut Berichten erhalten Pro-Abonnenten außerhalb des Europäischen Wirtschaftsraums, Großbritanniens und der Schweiz Zugriff, dazu Business-Premium-Kunden weltweit. Eine Windows-Version ist angekündigt, aber ohne Termin. Einen Aufpreis gibt es nicht, Skydive zehrt von den vorhandenen Nutzungslimits.",
+    "Bei der Geschwindigkeit gehen die Angaben auseinander: Mal ist von mehr als zehnmal, mal von 17-mal schneller als die bisherige Computersteuerung die Rede. Laut Interesting Engineering prüft OpenAI geplante Aktionen in Echtzeit, andere Beobachter vermissen konkrete Angaben zu Schutzmechanismen. Damit verschärft sich der Wettbewerb um Agenten, die direkt am Rechner arbeiten."
+   ],
+   "keyPoints": [
+    "Computersteuerung per Sprache oder Text in ChatGPT für macOS.",
+    "Pro-Abos im EWR, in Großbritannien und der Schweiz vorerst ausgenommen.",
+    "Windows angekündigt, ohne Termin.",
+    "Tempo-Angaben schwanken zwischen „über 10x“ und „17x“."
+   ],
+   "whyItMatters": "Computer-Use-Agenten sind das Feld, in dem Claude und ChatGPT gerade direkt konkurrieren – und für dich in Deutschland heißt es bei Skydive vorerst: abwarten.",
+   "image": {
+    "url": "https://help.openai.com/og-image.png",
+    "alt": "Skydive: ChatGPT steuert den Mac per Sprache – vorerst nicht für Pro-Nutzer in der EU",
+    "credit": "OpenAI Help Center"
+   },
+   "sources": [
+    {
+     "name": "OpenAI Help Center",
+     "title": "Using Skydive on your Mac",
+     "url": "https://help.openai.com/en/articles/20001745"
+    },
+    {
+     "name": "Digital Trends",
+     "title": "OpenAI reveals Skydive",
+     "url": "https://digitaltrends.com/computing/openai-reveals-skydive-a-new-tool-to-let-chatgpt-control-your-computer-faster-than-a-human"
+    },
+    {
+     "name": "Interesting Engineering",
+     "title": "OpenAI Skydive: ChatGPT desktop control",
+     "url": "https://interestingengineering.com/ai-robotics/openai-skydive-chatgpt-desktop-control"
+    }
+   ],
+   "publishedAt": "2026-12-14T18:00:00Z",
+   "relevance": 88,
+   "size": "large"
+  },
+  {
+   "id": "darts-wm-searle-sykes-rekord",
+   "topic": "darts",
+   "kicker": "Darts-WM",
+   "headline": "Searle schlägt Sykes im Sudden-Death-Leg – mit 21 Maximums als Erstrunden-Rekord",
+   "teaser": "Ryan Searle vergab vier Matchdarts, Tom Sykes holte acht Legs in Folge. Am Ende rettete sich der Favorit im allerletzten Leg.",
+   "body": [
+    "Das bisher spektakulärste Spiel der Darts-WM fand am Dienstag im Alexandra Palace statt. Ryan Searle, an Position 14 gesetzt, führte gegen Tom Sykes bereits mit 2:0 Sätzen und 2:0 Legs, vergab dann aber vier Matchdarts. Sykes antwortete mit acht gewonnenen Legs am Stück und erzwang einen Entscheidungssatz.",
+    "Den gewann Searle erst im Sudden-Death-Leg und damit 3:2. Zusammen warfen beide 21 Maximums, Sykes 12 und Searle 9. Laut Sport1, ORF und ESPN ist das ein Rekord für ein Erstrundenspiel der WM. Auch die Averages waren hoch: Sykes kam auf 100,3, Searle auf 95,96.",
+    "Sykes hatte sich in diesem Herbst ins Rampenlicht gespielt, unter anderem mit einem Sieg über Luke Humphries beim Grand Slam of Darts. Für Searle geht es nun in Runde zwei weiter, Sykes scheidet trotz des höheren Averages aus."
+   ],
+   "keyPoints": [
+    "Searle gewinnt 3:2 im Sudden-Death-Leg.",
+    "21 Maximums: Rekord für ein WM-Erstrundenspiel.",
+    "Sykes mit 100,3 Average und acht Legs in Serie.",
+    "Searle hatte zuvor vier Matchdarts vergeben."
+   ],
+   "whyItMatters": "Das Spiel, über das in der ersten WM-Woche alle reden – falls du es verpasst hast, lohnt sich die Zusammenfassung.",
+   "image": {
+    "url": "https://www.dartn.de/wp-content/uploads/2026/12/TL_2027WCR1_SearleWins2-scaled.jpg",
+    "alt": "Searle schlägt Sykes im Sudden-Death-Leg – mit 21 Maximums als Erstrunden-Rekord",
+    "credit": "dartn.de"
+   },
+   "sources": [
+    {
+     "name": "ESPN",
+     "title": "Ryan Searle triumphs in last-leg decider vs. Tom Sykes",
+     "url": "https://www.espn.com/darts/story/_/id/50790136/world-darts-championship-2027-ryan-searle-tom-sykes"
+    },
+    {
+     "name": "sport.ORF.at",
+     "title": "Erstrundenkrimi endet mit 180er-Rekord",
+     "url": "https://sport.orf.at/stories/3166343/"
+    },
+    {
+     "name": "dartn.de",
+     "title": "Searle schlägt Sykes nach irrem Thriller im Sudden-Death-Leg",
+     "url": "https://www.dartn.de/news/dart-wm-2027-searle-schlaegt-sykes-nach-irrem-thriller-im-sudden-death-leg/"
+    }
+   ],
+   "publishedAt": "2026-12-15T18:53:17Z",
+   "relevance": 84,
+   "size": "large"
+  },
+  {
+   "id": "ki-zweifel-wall-street-dax",
+   "topic": "neues-thema-dig",
+   "kicker": "Börse",
+   "headline": "KI-Zweifel belasten die Börsen: Dow tiefer, DAX kämpft um 25.000 Punkte",
+   "teaser": "Anleger fragen sich, ob sich die Milliarden für KI auszahlen. Dazu kommen Zinssorgen – und Nvidia rutscht auf ein Jahrestief.",
+   "body": [
+    "Der Dow Jones schloss am Dienstag 1,62 Prozent tiefer bei 47.713,51 Punkten und hat laut UPI damit seine Gewinne aus 2026 aufgezehrt. Als Hauptgrund nennen Marktberichte Zweifel an der Ertragskraft der hohen KI-Ausgaben. Hinzu kamen Aussagen von New Yorks Fed-Präsident John Williams, wonach 2027 weitere Zinserhöhungen nötig sein könnten; den KI-Boom nannte er einen anhaltenden Inflationstreiber.",
+    "Besonders unter Druck stand Nvidia: Laut einem Bericht der Financial Times gewährt der Konzern großen Kunden lange Zahlungsziele, was Fragen zur Finanzierung des Booms aufwirft. Die Aktie fiel auf ein Jahrestief. Dazu kommt die politische Affäre um Konzernchef Jensen Huang, über die in Washington weiter verhandelt wird.",
+    "In Frankfurt hatte der DAX am Dienstag 0,85 Prozent auf 25.142 Punkte verloren. Für Mittwoch erwarteten Händler einen schwächeren Start rund um die Marke von 25.000 Punkten. Wie stark sich die Stimmung im Tagesverlauf dreht, ist offen."
+   ],
+   "keyPoints": [
+    "Dow Jones: −1,62 Prozent auf 47.713,51 Punkte.",
+    "Treiber: Zweifel an KI-Renditen, Zinssorgen.",
+    "Nvidia auf Jahrestief nach Bericht über lange Zahlungsziele.",
+    "DAX schloss Dienstag bei 25.142 Punkten."
+   ],
+   "whyItMatters": "Du verfolgst Aktien und KI gleichzeitig – hier treffen beide aufeinander: Die Börse beginnt, die KI-Ausgaben kritischer zu bewerten.",
+   "image": {
+    "url": "https://mdb.ad-hoc-news.de/bild/bild-2405044_1200_675.webp",
+    "alt": "KI-Zweifel belasten die Börsen: Dow tiefer, DAX kämpft um 25.000 Punkte",
+    "credit": "ad-hoc-news"
+   },
+   "sources": [
+    {
+     "name": "ad-hoc-news",
+     "title": "Dow Jones schloss am Dienstag 1,62 Prozent tiefer",
+     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dow-jones-schloss-am-dienstag-1-62-prozent-tiefer-bei-47-713-51-punkten/70677649"
+    },
+    {
+     "name": "UPI",
+     "title": "Dow plunges nearly 800 points, erasing gains for 2026",
+     "url": "https://www.upi.com/Top_News/US/2026/12/15/stock-market-dow-jones-AI/8891797373579"
+    },
+    {
+     "name": "wallstreet-online",
+     "title": "Aktien Frankfurt Eröffnung: DAX kämpft erneut um die 25 000",
+     "url": "https://www.wallstreet-online.de/nachricht/21846324-aktien-frankfurt-eroeffnung-dax-kaempft-25-000-ki-ausverkauf"
+    }
+   ],
+   "publishedAt": "2026-12-15T21:30:00Z",
+   "relevance": 80,
+   "size": "normal"
+  },
+  {
+   "id": "angriffe-onlyoffice-netscaler-vcenter",
+   "topic": "tech",
+   "kicker": "Sicherheit",
+   "headline": "Angreifer nutzen Lücken in OnlyOffice, NetScaler und vCenter aus",
+   "teaser": "Gleich drei verbreitete Produkte stehen unter aktiven Attacken. Admins sollten Updates schnell einspielen.",
+   "body": [
+    "Laut heise laufen derzeit Angriffe auf Sicherheitslücken in OnlyOffice, Citrix NetScaler und VMware vCenter. Die Redaktion rät Administratoren, rasch zu handeln und verfügbare Updates einzuspielen.",
+    "Bei vCenter berichtet BornCity über eine kritische Lücke im Syslog-Server-Bestandteil mit einer CVSS-Bewertung von 9,8, die bereits ausgenutzt wird; Deutschland gehört demnach zu den am stärksten betroffenen Ländern. Empfohlen werden die aktuellen vCenter-Builds der Versionen 9.1, 9.0 und 8.0. NetScaler steht seit Monaten immer wieder im Visier, Citrix musste in diesem Jahr mehrfach Notfall-Patches veröffentlichen.",
+    "Zu OnlyOffice nennen die verfügbaren Zusammenfassungen keine Details. Wer das Büropaket selbst betreibt, sollte die Hinweise des Herstellers prüfen und auf die neueste Version aktualisieren."
+   ],
+   "keyPoints": [
+    "Aktive Angriffe auf OnlyOffice, NetScaler und vCenter.",
+    "vCenter-Lücke mit CVSS 9,8, Deutschland stark betroffen.",
+    "Admins sollten Updates sofort einspielen."
+   ],
+   "whyItMatters": "Wenn du selbst Server oder Dienste wie OnlyOffice betreibst oder in einem Team mit vCenter arbeitest, ist das ein Patch-Thema für heute.",
+   "image": {
+    "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/6/2/2025-05-16-0101-Exploit-609a788880017130.jpeg",
+    "alt": "Symbolbild Exploit",
+    "credit": "heise online"
+   },
+   "sources": [
+    {
+     "name": "heise online",
+     "title": "Angriffe auf Lücken in OnlyOffice, NetScaler und vCenter",
+     "url": "https://www.heise.de/news/Angriffe-auf-Luecken-in-OnlyOffice-NetScaler-und-vCenter-11562407.html"
+    },
+    {
+     "name": "BornCity",
+     "title": "vCenter-Angriffe: Deutschland vorn",
+     "url": "https://borncity.com/news/vcenter-angriffe-361-betroffene-systeme-in-47-laendern-deutschland-vorn/"
+    }
+   ],
+   "publishedAt": "2026-12-16T08:15:00Z",
+   "relevance": 78,
+   "size": "normal"
+  },
+  {
+   "id": "azure-ausfall-elf-stunden",
+   "topic": "tech",
+   "kicker": "Microsoft Azure",
+   "headline": "Elf Stunden Azure-Ausfall: Speicherdienst legte 37 Regionen lahm",
+   "teaser": "Ein Teil von Azure Storage fiel am Wochenende weltweit aus, Flüge wurden gestrichen. Es ist der nächste große Ausfall binnen eines Monats.",
+   "body": [
+    "Vom Abend des 13. bis zum frühen Morgen des 14. Dezember war ein Teil von Azure Storage in 37 Regionen gestört, insgesamt rund elf Stunden. Betroffen waren virtuelle Maschinen, Datenbanken und darauf aufbauende Dienste. Die indische Fluglinie IndiGo strich nach Angaben des indischen Luftfahrtministeriums am Montag 287 von 2.253 geplanten Flügen.",
+    "Laut Ars Technica verzögerten Probleme mit Werkzeugen und Berechtigungen die automatische Wiederherstellung. Ein Fix war früh fertig, ihn breit auszurollen dauerte aber Stunden. Microsoft fand nach eigenen Angaben keine Hinweise auf einen Cyberangriff; einen vorläufigen Bericht will der Konzern innerhalb von 72 Stunden nach der Wiederherstellung veröffentlichen.",
+    "Der Zeitpunkt ist heikel: Erst einen Monat zuvor waren Exchange Online und abhängige Microsoft-365-Dienste fast 24 Stunden lang gestört. Microsoft hatte danach intern den „Code Red“ für Zuverlässigkeit ausgerufen."
+   ],
+   "keyPoints": [
+    "Rund elf Stunden Störung von Azure Storage, 37 Regionen.",
+    "IndiGo strich 287 Flüge.",
+    "Kein Hinweis auf Cyberangriff, Bericht folgt.",
+    "Zweiter großer Microsoft-Ausfall binnen eines Monats."
+   ],
+   "whyItMatters": "Für Entwickler, die auf eine Cloud-Region setzen, ist das ein weiteres Argument, Ausfallsicherheit über Regionen hinweg ernst zu nehmen.",
+   "image": {
+    "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Microsoft_Azure_Storage_Racks.png",
+    "alt": "Server-Racks von Microsoft Azure Storage",
+    "credit": "Ars Technica"
+   },
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "title": "Microsoft cloud reliability woes continue with 11-hour Azure outage",
+     "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/"
+    },
+    {
+     "name": "GeekWire",
+     "title": "Microsoft restores Azure Storage after outage",
+     "url": "https://geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps"
+    }
+   ],
+   "publishedAt": "2026-12-14T19:47:27Z",
+   "relevance": 74,
+   "size": "normal"
+  },
+  {
+   "id": "ki-agenten-asien-muse-bird",
+   "topic": "ki",
+   "kicker": "KI-Agenten",
+   "headline": "Agenten-Wettlauf in Asien: Meta bringt Muse nach Indien, Naver startet Bird",
+   "teaser": "Persönliche KI-Agenten, die einkaufen und buchen, drängen in neue Märkte. In Korea trifft Metas Muse auf Navers Gegenentwurf.",
+   "body": [
+    "Meta weitet seinen KI-Agenten Muse aus. In Indien können sich Nutzer auf eine Warteliste setzen, einen offiziellen Starttermin gibt es noch nicht. Berichten zufolge sind dort Preise von 1.799 Rupien für die Stufe „Power“ und 8.999 Rupien für „Maximum“ gelistet. Muse soll E-Mails schreiben, Reisen buchen und Einkäufe erledigen. Ob der WhatsApp-Zugang in Indien schon funktioniert, beschreiben die Quellen widersprüchlich.",
+    "In Südkorea ist Muse bereits gestartet und kam laut Reuters am ersten Tag auf 270.000 Nutzer. Der heimische Platzhirsch Naver hält mit Bird dagegen: eine eigenständige App auf Basis des Sprachmodells HyperClova X, die Aufgaben auch auf Websites außerhalb des Naver-Ökosystems erledigen soll. Naver hat den Start bis Jahresende angekündigt, lokale Medien nannten den 16. Dezember als frühestmöglichen Termin."
+   ],
+   "keyPoints": [
+    "Muse in Indien: Warteliste, Preise ab 1.799 Rupien laut Berichten.",
+    "Muse in Korea: 270.000 Nutzer am Starttag.",
+    "Naver Bird: eigene App mit HyperClova X, Start bis Jahresende."
+   ],
+   "whyItMatters": "Agenten, die eigenständig einkaufen und buchen, sind gerade das große Thema – hier siehst du, wie schnell große Plattformen sie weltweit ausrollen.",
+   "image": {
+    "url": "https://apicms.thestar.com.my/uploads/images/2026/12/14/4261535.jfif",
+    "alt": "Agenten-Wettlauf in Asien: Meta bringt Muse nach Indien, Naver startet Bird",
+    "credit": "The Star (Reuters)"
+   },
+   "sources": [
+    {
+     "name": "The Star (Reuters)",
+     "title": "Naver readies Bird AI agent",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/14/naver-readies-bird-ai-agent-to-defend-grip-on-seoul-internet-market"
+    },
+    {
+     "name": "Analytics India Magazine",
+     "title": "Meta to introduce Muse AI agent in India",
+     "url": "https://analyticsindiamag.com/ai-news/meta-to-introduce-muse-ai-agent-in-india-starting-with-1799-plan-report"
+    }
+   ],
+   "publishedAt": "2026-12-16T05:38:09Z",
+   "relevance": 70,
+   "size": "normal"
+  },
+  {
+   "id": "claude-code-dezember-updates",
+   "topic": "ki",
+   "kicker": "Claude Code",
+   "headline": "Claude Code im Dezember: Code-Review gegen alte PRs testen, gefährliche rm-Befehle blocken",
+   "teaser": "Mehrere Versionen in einer Woche bringen neue Review-Werkzeuge, OpenTelemetry-Tracing und Workflow-Verbesserungen.",
+   "body": [
+    "Claude Code bekommt derzeit fast täglich neue Versionen. Laut dem Release-Tracker Havoptic lässt sich mit Version 2.1.347 vom 14. Dezember das Code-Review über /eval-builder gegen frühere Pull Requests testen; außerdem blockiert Claude Code nun gefährliche rm-Befehle. Version 2.1.346 brachte OpenTelemetry-Tracing und erlaubt Befehlen in der macOS-Sandbox, Git-Repositories anzulegen.",
+    "Mit 2.1.345 kam die Möglichkeit, abgebrochene Workflows fortzusetzen, dazu Textauswahl per Umschalt-Klick im Vollbild und neue Anmeldeoptionen für Unternehmen. Schon Anfang Dezember hatte eine Wochenübersicht gemeldet, dass /code-review eine REVIEW.md im Projekt berücksichtigt und die automatische Verdichtung bei Modellen mit großem Kontext erst bei rund 400.000 Tokens einsetzt.",
+    "Die Angaben stammen von inoffiziellen Trackern, die sich beim Stand der neuesten Version teils widersprechen. Wer sichergehen will, prüft mit claude --version und aktualisiert mit claude update."
+   ],
+   "keyPoints": [
+    "2.1.347: Code-Review gegen alte PRs testen, rm-Schutz.",
+    "2.1.346: OpenTelemetry-Tracing.",
+    "2.1.345: abgebrochene Workflows fortsetzen.",
+    "Angaben aus inoffiziellen Release-Trackern."
+   ],
+   "whyItMatters": "Du interessierst dich ausdrücklich für Claude Code – die neuen Review- und Sicherheitsfunktionen betreffen deinen Alltag mit dem Werkzeug direkt.",
+   "image": {
+    "url": "https://www.havoptic.com/og-image.jpg",
+    "alt": "Claude Code im Dezember: Code-Review gegen alte PRs testen, gefährliche rm-Befehle blocken",
+    "credit": "Havoptic"
+   },
+   "sources": [
+    {
+     "name": "Havoptic",
+     "title": "Claude Code – What's new",
+     "url": "https://www.havoptic.com/whats-new/claude-code"
+    },
+    {
+     "name": "Van de Blaak",
+     "title": "FRIDAY Claude Code news, 4 December 2026",
+     "url": "https://www.vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-04/?lang=en"
+    }
+   ],
+   "publishedAt": "2026-12-15T12:00:00Z",
+   "relevance": 76,
+   "size": "normal"
+  },
+  {
+   "id": "kaliningrad-putin-aufruestung",
+   "topic": "welt",
+   "kicker": "Russland",
+   "headline": "Kaliningrad: Putin kündigt Aufrüstung an, die Menschen vor Ort sind verunsichert",
+   "teaser": "Russland will seine Ostsee-Exklave militärisch verstärken. Belege für die behaupteten westlichen Pläne legt Putin nicht vor.",
+   "body": [
+    "Wladimir Putin hatte bei seiner Jahrespressekonferenz am 10. Dezember angekündigt, die militärische Präsenz in Kaliningrad auszubauen. Der Westen wolle Russland die Exklave entreißen, behauptete er, ohne dafür Belege zu nennen. Welche Truppen oder Waffensysteme kommen sollen und bis wann, ließ er offen.",
+    "Die Tagesschau beschreibt nun, wie die Ankündigung vor Ort ankommt: Viele Bewohner zeigen sich verunsichert. Ein angebliches Telefonat westlicher Politiker über einen Angriff auf Kaliningrad, das in Russland kursierte, gilt laut Medienberichten als Fälschung. Der ukrainische Präsident Selenskyj sprach unter Berufung auf seinen Militärgeheimdienst von geplant mehr als 40.000 Soldaten; unabhängig bestätigt ist das nicht.",
+    "Kaliningrad liegt zwischen den NATO-Staaten Polen und Litauen und ist für Russland strategisch wichtig. Analysten halten einen offenen Angriff derzeit für unwahrscheinlich, solange Russland in der Ukraine gebunden ist."
+   ],
+   "keyPoints": [
+    "Putin will Militär in Kaliningrad verstärken, ohne Details.",
+    "Behauptete westliche Annexionspläne ohne Belege.",
+    "Angabe von 40.000 Soldaten stammt aus der Ukraine, unbestätigt."
+   ],
+   "whyItMatters": "Eine der großen außenpolitischen Geschichten der Woche, weil sie die Sicherheitslage an der NATO-Ostflanke direkt berührt.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/fc97152a-585c-44ed-87e5-9c29a460dd6c/AAABonnxFV8/AAABnSSvrFg/16x9-big/kaliningrad-128.jpg?width=1920",
+    "alt": "Straßenszene in Kaliningrad",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Wie Putin in Kaliningrad eine Drohkulisse aufbaut",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Russia to deploy upgraded military assets in Kaliningrad",
+     "url": "https://aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin"
+    },
+    {
+     "name": "Blick",
+     "title": "Warum Putin die Exklave aufrüstet",
+     "url": "https://www.blick.ch/ausland/kaliningrad-warum-putin-die-exklave-aufruestet/c46q201"
+    }
+   ],
+   "publishedAt": "2026-12-16T08:27:43Z",
+   "relevance": 68,
+   "size": "normal"
+  },
+  {
+   "id": "sachsen-anhalt-afd-medienvertraege",
+   "topic": "welt",
+   "kicker": "Sachsen-Anhalt",
+   "headline": "AfD-Antrag: Sachsen-Anhalt soll sieben Medien-Staatsverträge kündigen",
+   "teaser": "Der Landtag berät über einen Vorstoß, der den öffentlich-rechtlichen Rundfunk grundlegend umbauen soll. Ein Blick in die Slowakei zeigt, wohin so etwas führen kann.",
+   "body": [
+    "Im Landtag von Sachsen-Anhalt steht ein Antrag der AfD-Fraktion zur Beratung: Ministerpräsident Siegmund soll sieben medienrechtliche Staatsverträge kündigen. Diese Verträge regeln unter anderem Auftrag und Finanzierung von ARD, ZDF und Deutschlandradio. Die AfD-Minderheitsregierung will statt des bisherigen Systems einen „Grundfunk“ schaffen. Die Tagesschau erklärt in einem FAQ, was eine Kündigung bedeuten würde.",
+    "Journalisten aus der Slowakei kommt die Debatte bekannt vor. Dort ist der öffentliche Rundfunk nach einem Umbau durch die Regierung nach Darstellung der Tagesschau zum Sprachrohr der Regierung geworden. Ob und wann der Antrag in Magdeburg eine Mehrheit findet, ist offen."
+   ],
+   "keyPoints": [
+    "AfD fordert Kündigung von sieben Medien-Staatsverträgen.",
+    "Ziel: ein „Grundfunk“ statt des bisherigen Systems.",
+    "Vergleich: Umbau des Rundfunks in der Slowakei."
+   ],
+   "whyItMatters": "Eine der größten innenpolitischen Fragen des Tages, die über Sachsen-Anhalt hinaus das ganze Rundfunksystem betrifft.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/7774b2f1-b0c0-4081-84f3-c1392768d0c1/AAABolATqzI/AAABnSSvrFg/16x9-big/landtag-sachsen-anhalt-386.jpg?width=1920",
+    "alt": "Landtag von Sachsen-Anhalt",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Worum es beim AfD-Antrag zu Medien geht",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html"
+    },
+    {
+     "name": "tagesschau",
+     "title": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde",
+     "url": "https://www.tagesschau.de/ausland/europa/slowakei-rundfunk-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-16T04:05:40Z",
+   "relevance": 66,
+   "size": "normal"
+  },
+  {
+   "id": "nvidia-huang-weitere-affaeren",
+   "topic": "welt",
+   "kicker": "Nvidia",
+   "headline": "Nvidia-Chef Huang räumt laut Berichten weitere Affären ein",
+   "teaser": "Vor einem Geheimdienstausschuss soll Jensen Huang weitere Beziehungen eingestanden haben. Trump sagt, die Lage habe der US-Wirtschaft geschadet.",
+   "body": [
+    "Nvidia-Chef Jensen Huang soll laut Medienberichten vor dem Geheimdienstausschuss des US-Repräsentantenhauses weitere Affären eingeräumt haben, berichtet die Tagesschau. Präsident Donald Trump sagte, die Situation habe der amerikanischen Wirtschaft geschadet.",
+    "Hintergrund ist eine Beziehung Huangs zu einer chinesischen Geschäftsfrau, die Berichten zufolge Verbindungen zum chinesischen Geheimdienst haben soll. Bei einer Anhörung im Bankenausschuss des Senats Anfang Dezember hatte Huang eingeräumt, die Affäre seinem Aufsichtsrat nicht gemeldet zu haben; er betonte aber, nie sensible Informationen weitergegeben zu haben. Huang war im November zurückgetreten und später auf Drängen Trumps wieder eingesetzt worden. Der Ausschuss erwägt eine Vorladung des Nvidia-Aufsichtsrats."
+   ],
+   "keyPoints": [
+    "Berichte: Huang räumt vor Ausschuss weitere Affären ein.",
+    "Trump: Lage hat der US-Wirtschaft geschadet.",
+    "Kern der Affäre: mögliche Verbindung einer Partnerin zum chinesischen Geheimdienst."
+   ],
+   "whyItMatters": "Nvidia liefert die Chips für fast jede KI – die Affäre um den Konzernchef bewegt Politik, Börse und KI-Branche gleichzeitig.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/14267450-bb80-4032-9f24-d4e076b83d7f/AAABohG89jg/AAABnSSvrFg/16x9-big/huang-138.jpg?width=1920",
+    "alt": "Nvidia-Chef Jensen Huang",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Nvidia-Chef Huang räumt Berichten zufolge weitere Affären ein",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-weitere-affaeren-100.html"
+    },
+    {
+     "name": "Nextgov",
+     "title": "Nvidia CEO says he never reported affair that raised Chinese spying concerns",
+     "url": "https://www.nextgov.com/people/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417554/"
+    }
+   ],
+   "publishedAt": "2026-12-16T08:25:27Z",
+   "relevance": 64,
+   "size": "normal"
+  },
+  {
+   "id": "vodafone-ziggo-modems-zerstoert",
+   "topic": "tech",
+   "kicker": "Cyberangriff",
+   "headline": "Vodafone Ziggo: Angriff über Firmware-Lücke zerstörte rund 11.000 Modems",
+   "teaser": "Was im Sommer als technischer Defekt galt, war ein Cyberangriff. Die betroffenen Geschäftskunden-Modems mussten ausgetauscht werden.",
+   "body": [
+    "Der niederländische Anbieter Vodafone Ziggo musste im Sommer rund 11.000 Modems von Geschäftskunden ersetzen. Damals sprach das Unternehmen von einem technischen Problem. Inzwischen ist laut niederländischen Fachmedien klar: Unbekannte Angreifer nutzten eine bis dahin unbekannte Lücke in der Firmware aus und machten die Geräte dauerhaft unbrauchbar.",
+    "Betroffen waren Berichten zufolge Modems vom Typ Ubee 1318ZG. Rund 2.000 Geschäftskunden meldeten Probleme, manche waren mehr als eine Woche offline. Alle anfälligen Geräte wurden laut Vodafone Ziggo bereits getauscht, Kunden müssen nichts tun. Wer hinter dem Angriff steckt, ist nicht bekannt."
+   ],
+   "keyPoints": [
+    "Rund 11.000 Modems durch Zero-Day dauerhaft beschädigt.",
+    "Zunächst als technischer Defekt dargestellt.",
+    "Angreifer unbekannt, Geräte inzwischen getauscht."
+   ],
+   "whyItMatters": "Ein seltener Fall, in dem ein Angriff Hardware dauerhaft zerstört – ein Lehrstück, warum Firmware-Sicherheit bei Netzgeräten zählt.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Golem",
+     "title": "Vodafone Ziggo: Zahlreiche Modems durch Cyberangriff dauerhaft zerstört",
+     "url": "https://www.golem.de/news/vodafone-ziggo-zahlreiche-modems-durch-cyberangriff-dauerhaft-zerstoert-2612-216393.html"
+    },
+    {
+     "name": "Dutch IT Channel",
+     "title": "Grote modemstoring Ziggo Zakelijk blijkt cyberaanval",
+     "url": "https://www.dutchitchannel.nl/news/767314/grote-modemstoring-ziggo-zakelijk-blijkt-cyberaanval"
+    }
+   ],
+   "publishedAt": "2026-12-15T11:39:05Z",
+   "relevance": 62,
+   "size": "normal"
+  },
+  {
+   "id": "apple-sanktionen-entwicklerkonten",
+   "topic": "tech",
+   "kicker": "Apple",
+   "headline": "Russland-Sanktionen: Apple sperrt Konten von Entwicklern, die längst ausgewandert sind",
+   "teaser": "Apple setzt EU-Sanktionen so um, dass auch Entwickler, die Russland verlassen haben, ihre Konten verlieren. Wiederherstellung gibt es nur gegen das Entfernen von Apps.",
+   "body": [
+    "Apple hat seit September Entwicklerkonten gesperrt, nachdem die EU neue Sanktionen gegen Krypto-Dienste mit Bezug zu Russland und Belarus erlassen hatte. Laut Ars Technica trifft das nicht nur Entwickler in diesen Ländern, sondern auch solche, die längst ausgewandert sind und dauerhaft anderswo leben. Die Staatsangehörigkeit spielt laut dem Bericht keine Rolle, entscheidend ist offenbar der frühere Wohnsitz.",
+    "Mindestens drei Entwickler berichteten Ars, dass Apple ihre Wohnsitznachweise nicht geprüft habe; auf eingereichte Unterlagen kamen nur automatische oder gar keine Antworten. Um ihre Konten zurückzubekommen, müssen Betroffene laut dem Bericht Apps aus dem Store nehmen."
+   ],
+   "keyPoints": [
+    "Sperren folgen auf EU-Sanktionen gegen Krypto-Dienste.",
+    "Betroffen auch ausgewanderte Entwickler.",
+    "Wiederherstellung nur gegen Entfernen von Apps."
+   ],
+   "whyItMatters": "Zeigt, wie abhängig Entwickler von den Store-Regeln einer Plattform sind – und wie wenig Einspruchsmöglichkeiten sie haben.",
+   "image": {
+    "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307094758.jpg",
+    "alt": "Apple-Logo",
+    "credit": "Ars Technica"
+   },
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "title": "Apple's messy compliance with Russia sanctions hits developers who left country",
+     "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/"
+    }
+   ],
+   "publishedAt": "2026-12-14T21:18:21Z",
+   "relevance": 56,
+   "size": "normal"
+  },
+  {
+   "id": "commander-combos-ranking-clash",
+   "topic": "mtg",
+   "kicker": "Deckbau",
+   "headline": "Die 23 besten Commander-Combos – und was sie jetzt für dein Bracket bedeuten",
+   "teaser": "Draftsim hat eine Rangliste starker Commander-Combos veröffentlicht. Nach den neuen Bracket-Regeln ist sie auch eine Checkliste.",
+   "body": [
+    "Draftsim hat eine aktualisierte Rangliste mit 23 Commander-Combos veröffentlicht, sortiert nach Stärke. Die Liste richtet sich an alle, die ihrem Deck eine kompaktere Siegbedingung geben wollen. Der Autor betont, dass das für gemütliche Runden keineswegs nötig ist.",
+    "Durch das neue Bracket-System bekommt so eine Liste eine zweite Funktion: Da Bracket 3 „Clash“ keine Zwei-Karten-Combos mehr erlaubt, lässt sich damit prüfen, ob ein Deck versehentlich eine solche Combo enthält. Wer gezielt Combos spielen will, landet jetzt in der neuen Stufe „High-Power“ oder darüber."
+   ],
+   "keyPoints": [
+    "Draftsim rankt 23 Commander-Combos.",
+    "Zwei-Karten-Combos sind in „Clash“ nicht mehr erlaubt.",
+    "Combo-Decks gehören jetzt mindestens in „High-Power“."
+   ],
+   "whyItMatters": "Deckbau ist eines deiner Kernthemen – nach der Bracket-Reform ist das eine praktische Hilfe, eigene Listen neu einzustufen.",
+   "image": {
+    "url": "https://draftsim.com/wp-content/uploads/2025/11/Molten-Duplication-Illustration-by-Justyna-Dura.png",
+    "alt": "Illustration von Molten Duplication",
+    "credit": "Draftsim"
+   },
+   "sources": [
+    {
+     "name": "Draftsim",
+     "title": "The 23 Best Commander Combos in Magic Ranked",
+     "url": "https://draftsim.com/mtg-commander-combos/"
+    }
+   ],
+   "publishedAt": "2026-12-15T11:18:11Z",
+   "relevance": 60,
+   "size": "normal"
+  }
+ ],
+ "quickHits": [
+  {
+   "topic": "ki",
+   "text": "OpenAI-Chef Sam Altman und Präsident Greg Brockman werben in Washington für eine neue US-Bundesbehörde zur KI-Regulierung.",
+   "source": "News4JAX (AP)",
+   "url": "https://www.news4jax.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/"
+  },
+  {
+   "topic": "mtg",
+   "text": "EDHREC stellt ein Voltron-Deck um den Frosch-Krieger Blor the Impervious vor.",
+   "source": "EDHREC",
+   "url": "https://edhrec.com/articles/commander-deck-tech-blor-the-impervious/"
+  },
+  {
+   "topic": "mtg",
+   "text": "Regel-Auffrischung: Draftsim erklärt Manifest und Manifest Dread samt Geschichte und FAQ.",
+   "source": "Draftsim",
+   "url": "https://draftsim.com/mtg-manifest/"
+  },
+  {
+   "topic": "tech",
+   "text": "Virtualbox: Zwei wichtige Entwickler arbeiten nicht mehr für Oracle, das offizielle Repository lässt sich nicht mehr aktualisieren – Oracle schweigt zur Zukunft.",
+   "source": "Golem",
+   "url": "https://www.golem.de/news/desktop-virtualisierung-virtualbox-entwickler-koennen-offizielles-repository-nicht-mehr-aktualisieren-2612-216394.html"
+  },
+  {
+   "topic": "tech",
+   "text": "BetterSPICE simuliert Schaltungen live beim Zeichnen und lässt Mikrocontroller-Code mitlaufen, kostenlos im Browser oder als Desktop-App.",
+   "source": "heise online",
+   "url": "https://www.heise.de/news/BetterSPICE-Schaltungssimulator-laesst-Mikrocontroller-Code-live-mitlaufen-11561824.html"
+  },
+  {
+   "topic": "welt",
+   "text": "USA: Ein ICE-Beamter, der tödliche Schüsse auf den Krankenpfleger Alex Pretti abgab, ist angeklagt worden.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html"
+  },
+  {
+   "topic": "neues-thema-dig",
+   "text": "ETFs fürs staatliche Altersvorsorgedepot: Die Tagesschau zeigt, was der sich wandelnde ETF-Markt dafür bietet.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html"
+  },
+  {
+   "topic": "games",
+   "text": "Commandos: Origins ist seit dem 15. Dezember auch für Nintendo Switch 2 erschienen.",
+   "source": "dlcompare",
+   "url": "https://www.dlcompare.com/gaming-news/this-week-s-video-game-releases-december-2026-week-51"
+  },
+  {
+   "topic": "sport",
+   "text": "NHL: J.J. Peterka schießt Boston in der Overtime zum 4:3 gegen Florida.",
+   "source": "kicker",
+   "url": "https://www.kicker.de/boston-gegen-florida-2026-nhl-5244994/spielbericht"
+  }
+ ]
 }
