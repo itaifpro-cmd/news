@@ -65,6 +65,18 @@ function absolutize(u, base) {
   try { return new URL(u, base).href; } catch { return ''; }
 }
 
+// Tracking-Parameter entfernen, damit Links sauber und Dubletten erkennbar sind
+export function cleanUrl(u) {
+  try {
+    const url = new URL(u);
+    for (const k of [...url.searchParams.keys()]) {
+      if (/^(utm_|wt_|at_|mc_|ref$|ref_src$|rss$|feed$|cmpid$|ns_|xtor$)/i.test(k)) url.searchParams.delete(k);
+    }
+    if (/^#?(omrss|ref=rss|rss)$/i.test(url.hash)) url.hash = '';
+    return url.href;
+  } catch { return u; }
+}
+
 const cut = (s, n) => (s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : s);
 const hash = (s) => createHash('sha1').update(s).digest('hex').slice(0, 12);
 
@@ -105,6 +117,7 @@ export function parseFeed(xml, feed) {
     }
     if (!link) link = stripHtml(tag(b, 'guid'));
     if (!title || !/^https?:/.test(link)) continue;
+    link = cleanUrl(link);
 
     const rawDesc = tag(b, 'description') || tag(b, 'summary') || '';
     const rawContent = tag(b, 'content:encoded') || tag(b, 'content') || '';

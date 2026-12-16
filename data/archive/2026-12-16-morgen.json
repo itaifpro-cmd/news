@@ -1,0 +1,771 @@
+{
+ "id": "2026-12-16-morgen",
+ "label": "Morgenausgabe",
+ "generatedAt": "2026-12-16T09:05:00+01:00",
+ "briefing": {
+  "title": "Griselbrand ist zurück, Google schickt Gemini auf Einkaufstour",
+  "text": "Commander bekommt mit Griselbrand und Sylvan Primordial zwei lange verbannte Karten zurück, allerdings gleich mit Game-Changer-Etikett. Bei der Darts-WM fliegt mit Chris Dobey der erste gesetzte Spieler raus. Google macht Gemini zum Agenten, der einkauft und telefoniert. Und auf dem iPhone klafft eine öffentlich dokumentierte Lücke, für die es noch keinen Patch gibt.",
+  "points": [
+   {
+    "text": "Commander: Griselbrand und Sylvan Primordial sind seit 14. Dezember wieder erlaubt, landen aber auf der Game-Changer-Liste.",
+    "article": "commander-griselbrand-unban"
+   },
+   {
+    "text": "Darts-WM: Der 2,05 Meter große Cor Dekker wirft Chris Dobey in Runde eins raus.",
+    "article": "darts-wm-dekker-dobey"
+   },
+   {
+    "text": "Google: Der neue Gemini-Agent kauft ein und ruft Geschäfte an, vorerst nur in den USA.",
+    "article": "gemini-agent-einkaufen"
+   },
+   {
+    "text": "iPhone: Exploit „hotd0g“ liest fremde App-Daten aus, ein Update von Apple fehlt noch.",
+    "article": "ios-zero-day-hotd0g"
+   },
+   {
+    "text": "Kiew: Bei russischen Raketenangriffen sterben mindestens sieben Menschen.",
+    "article": "kiew-raketenangriffe"
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "commander-griselbrand-unban",
+   "topic": "mtg",
+   "kicker": "Commander-Bannliste",
+   "headline": "Griselbrand ist frei – aber nur mit Game-Changer-Etikett",
+   "teaser": "Wizards hebt den Bann von Griselbrand und Sylvan Primordial auf. Beide Karten kommen direkt auf die Game-Changer-Liste, gleichzeitig werden die Brackets umgebaut.",
+   "body": [
+    "Mit dem Update vom 14. Dezember sind zwei der bekanntesten verbannten Karten im Commander wieder spielbar: Griselbrand und Sylvan Primordial. Griselbrand darf damit auch wieder selbst als Commander in die Kommandozone. Ganz ungebremst kommen die beiden aber nicht zurück, denn Wizards setzt sie sofort auf die Liste der Game Changer – also der Karten, die ein Deck automatisch in höhere Power-Brackets schieben.",
+    "Parallel dazu gibt es ein Beta-Update für das Bracket-System. Die Stufen werden umbenannt und neu sortiert, und die Game-Changer-Liste ändert sich spürbar: Laut Zusammenfassungen der Community kommen unter anderem Entomb, Mana Drain, Displacer Kitten und Mox Opal neu dazu, während etwa Biorhythm und Consecrated Sphinx von der Liste fliegen. Die Details sollte man vor dem nächsten Spieleabend auf der offiziellen Seite gegenprüfen, weil sich die Aufzählungen in einzelnen Quellen unterscheiden.",
+    "EDHREC sieht vor allem für Mono-Schwarz neue Möglichkeiten: Griselbrand als Commander zieht für Lebenspunkte massiv Karten und passt in Reanimator-Strategien. Die Kombination aus Entomb und Griselbrand belegt nach den neuen Regeln allerdings zwei Game-Changer-Plätze, was solche Decks in einer mittleren Bracket eng macht.",
+    "Gavin Verhey hat in seinem wöchentlichen Stream die häufigsten Fragen beantwortet – von Zwei-Karten-Combos bis zur Frage, ob auch Primeval Titan oder Emrakul irgendwann zurückkommen könnten. Wizards will die Bracket-Regeln 2027 regelmäßig überprüfen."
+   ],
+   "keyPoints": [
+    "Griselbrand und Sylvan Primordial sind seit 14. Dezember im Commander erlaubt.",
+    "Beide stehen sofort auf der Game-Changer-Liste.",
+    "Das Bracket-System bekommt neue Namen und eine überarbeitete Game-Changer-Liste.",
+    "Wizards kündigt regelmäßige Bracket-Updates für 2027 an."
+   ],
+   "whyItMatters": "Wenn du Commander-Decks baust oder Decklisten verwaltest, ändern sich gerade Legalität und Bracket-Einstufung einiger Karten – ein guter Moment, deine Listen durchzusehen.",
+   "image": {
+    "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/12/grisel.png",
+    "alt": "Kartenillustration von Griselbrand",
+    "credit": "EDHREC / Wizards of the Coast"
+   },
+   "sources": [
+    {
+     "name": "Wizards of the Coast",
+     "title": "Commander Banned and Restricted, 14. Dezember 2026",
+     "url": "https://magic.wizards.com/de/news/announcements/commander-banned-and-restricted-december-14-2026"
+    },
+    {
+     "name": "Wizards of the Coast",
+     "title": "Commander Brackets Beta Update",
+     "url": "https://magic.wizards.com/de/news/announcements/commander-brackets-beta-update-december-14-2026"
+    },
+    {
+     "name": "EDHREC",
+     "title": "Griselbrand Unbanned",
+     "url": "https://edhrec.com/articles/griselbrand-unbanned-a-game-changer-for-monoblack-commander/"
+    },
+    {
+     "name": "EDHREC",
+     "title": "Gavin Verhey beantwortet Fragen",
+     "url": "https://edhrec.com/articles/gavin-verhey-answers-commander-unbans-and-bracket-questions/"
+    }
+   ],
+   "publishedAt": "2026-12-15T17:35:12Z",
+   "relevance": 96,
+   "size": "hero",
+   "tags": [
+    "Commander",
+    "Bannliste",
+    "Brackets"
+   ]
+  },
+  {
+   "id": "gemini-agent-einkaufen",
+   "topic": "ki",
+   "kicker": "Google",
+   "headline": "Gemini wird zum Agenten, der einkauft und telefoniert",
+   "teaser": "Google baut Gemini zum persönlichen Assistenten um: Er beobachtet Preise, bezahlt im gesetzten Budget und ruft Geschäfte an. Einkäufe und Anrufe gibt es zum Start nur in den USA.",
+   "body": [
+    "Google hat einen überarbeiteten Gemini-Agenten für Privatnutzer ausgerollt. Er soll Recherchen, Bestellungen und E-Mails in einem einzigen Gespräch bündeln und dabei auf Kalender und Postfach zugreifen können. Die Funktionen reichen vom morgendlichen Überblick über anstehende Termine bis zum Hinweis auf offene Rechnungen oder doppelt belegte Zeitfenster.",
+    "Neu ist vor allem, dass der Agent selbst handelt: Er kann nach Angeboten Ausschau halten und innerhalb eines festgelegten Budgets mit Google Pay bezahlen. Außerdem ruft er lokale Geschäfte an, um Preise zu erfragen oder Termine zu vereinbaren. Beides funktioniert zum Start allerdings nur in den USA.",
+    "Mit dem Schritt reagiert Google auf die Konkurrenz: Meta hat seinen Agenten Muse im September in den USA gestartet, OpenAI arbeitet mit Dot an einem ähnlichen Assistenten. Laut Berichten kommt der Gemini-Agent auch aufs iPhone."
+   ],
+   "keyPoints": [
+    "Gemini bündelt Recherche, Einkauf und E-Mail in einem Gespräch.",
+    "Bezahlen per Google Pay innerhalb eines Budgets, Anrufe bei Geschäften.",
+    "Einkäufe und Anrufe vorerst nur in den USA.",
+    "Direkte Konkurrenz zu Metas Muse und OpenAIs Dot."
+   ],
+   "whyItMatters": "Agenten, die in echten Diensten handeln, sind genau das Feld, in dem sich Claude, Gemini und Co. gerade messen – hier siehst du, wohin die Großen die Alltagsassistenten treiben.",
+   "image": {
+    "url": "https://cdn.t3n.de/news/wp-content/uploads/2026/07/gemini-mac.jpeg?class=hero",
+    "alt": "Gemini-Oberfläche auf einem Laptop",
+    "credit": "t3n"
+   },
+   "sources": [
+    {
+     "name": "t3n",
+     "title": "Gemini Agent ist da",
+     "url": "https://t3n.de/news/google-gemini-agent-1778682/"
+    },
+    {
+     "name": "Golem",
+     "title": "Google baut Gemini zum persönlichen KI-Agenten um",
+     "url": "https://www.golem.de/news/konkurrenz-fuer-meta-muse-und-openai-dots-google-baut-gemini-zum-persoenlichen-ki-agenten-um-2612-216387.html"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses"
+    }
+   ],
+   "publishedAt": "2026-12-15T10:30:41Z",
+   "relevance": 88,
+   "size": "large",
+   "tags": [
+    "Gemini",
+    "Agenten",
+    "Google"
+   ]
+  },
+  {
+   "id": "darts-wm-dekker-dobey",
+   "topic": "darts",
+   "kicker": "Darts-WM",
+   "headline": "Erster Favorit raus: Cor Dekker schockt Chris Dobey",
+   "teaser": "Der an 16 gesetzte Dobey verliert im Ally Pally 2:3 gegen den 2,05 Meter großen Cor Dekker – obwohl er den besseren Average spielt.",
+   "body": [
+    "Die Darts-WM hat ihre erste große Überraschung: Chris Dobey, an Position 16 gesetzt, ist bereits in der ersten Runde ausgeschieden. Der 39-jährige Cor Dekker gewann ein enges Match mit 3:2 nach Sätzen und verwandelte im Entscheidungssatz seinen zweiten Matchdart auf der Doppel-20.",
+    "Statistisch sprach vieles für Dobey: Er spielte einen Average von 93,78 gegenüber 89,63 und warf mehr hohe Aufnahmen über 140. Dekker war in den entscheidenden Momenten aber kaltschnäuziger und holte am Ende ein Leg mehr. In der zweiten Runde wartet nun Ian White auf ihn.",
+    "Auch sonst lief der Auftakt im Alexandra Palace stark: Medien berichten von einem 180er-Feuerwerk in der ersten Runde, und Scutt gelang ein dreistelliger Average."
+   ],
+   "keyPoints": [
+    "Chris Dobey (Nr. 16) verliert 2:3 gegen Cor Dekker.",
+    "Dobey mit besserem Average (93,78 zu 89,63).",
+    "Dekker trifft in Runde zwei auf Ian White."
+   ],
+   "whyItMatters": "Die WM läuft gerade – und der Turnierbaum sortiert sich schon in Runde eins neu. Gut zu wissen, wenn du Ergebnisse verfolgst oder für dein eigenes WM-Tool festhältst.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Flashscore",
+     "title": "Dobey scheitert in Runde 1",
+     "url": "https://www.flashscore.de/news/darts-pdc-weltmeisterschaft-darts-wm-dobey-scheitert-in-runde-1-goldfinger-mit-gutem-auftritt/nXMHnLhR/"
+    },
+    {
+     "name": "ran",
+     "title": "Dicke Überraschung um Dobey",
+     "url": "https://ran.joyn.de/sports/darts/darts-wm/darts-wm-dicke-ueberraschung-um-dobey-scutt-gelingt-dreistelliges-average-231759"
+    }
+   ],
+   "publishedAt": "2026-12-15T22:00:00Z",
+   "relevance": 86,
+   "size": "large",
+   "tags": [
+    "PDC",
+    "Darts-WM",
+    "Ally Pally"
+   ]
+  },
+  {
+   "id": "claude-explore-start",
+   "topic": "ki",
+   "kicker": "Anthropic",
+   "headline": "Claude Explore: Eine Galerie für Artifacts, die andere schon gebaut haben",
+   "teaser": "Anthropic startet eine Seite, auf der man Dashboards, Rechner und kleine Apps aus Claude findet, übernimmt und umbaut – für Teams privat, für alle öffentlich.",
+   "body": [
+    "Seit dem 9. Dezember gibt es Claude Explore als Beta. Die Seite sammelt Artifacts – also die kleinen Dashboards, Rechner und Apps, die Nutzer mit Claude bauen – und macht sie auffindbar. Man kann sie ansehen, für die eigene Arbeit übernehmen und weiterentwickeln.",
+    "In Team- und Enterprise-Organisationen bekommt jede Firma ihre eigene, private Explore-Seite. Wer ein Artifact für Kollegen freigeben will, schaltet die Option „Show on Explore“ ein. Daneben gibt es eine öffentliche Seite, die auch ohne Konto erreichbar ist und Artifacts von Anthropic-Mitarbeitern und eingeladenen Erstellern zeigt.",
+    "Explore läuft im Web und in der Desktop-App unter claude.ai/explore. Die öffentliche Beta startet allerdings vorerst nicht in der EU und in Großbritannien, und HIPAA-Organisationen sind noch außen vor. Anthropic weist außerdem darauf hin, dass nicht jedes Artifact geprüft ist – vor dem Verbinden eigener Konten sollte man die Berechtigungen ansehen."
+   ],
+   "keyPoints": [
+    "Beta seit 9. Dezember, im Web und in der Desktop-App.",
+    "Private Explore-Seiten für Team und Enterprise, Freigabe per „Show on Explore“.",
+    "Öffentliche Galerie vorerst nicht in der EU und in Großbritannien."
+   ],
+   "whyItMatters": "Du baust selbst Seiten und Tools mit Claude – Explore ist der Ort, an dem solche Artifacts künftig geteilt und weiterverwendet werden.",
+   "image": null,
+   "sources": [
+    {
+     "name": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/"
+    },
+    {
+     "name": "SD Times",
+     "url": "https://sdtimes.com/ai/anthropic-creates-explore-pages-for-finding-artifacts-to-build-on/"
+    },
+    {
+     "name": "Digital Trends",
+     "url": "https://digitaltrends.com/computing/anthropics-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps"
+    }
+   ],
+   "publishedAt": "2026-12-09T18:00:00Z",
+   "relevance": 84,
+   "size": "large",
+   "tags": [
+    "Claude",
+    "Artifacts"
+   ]
+  },
+  {
+   "id": "ios-zero-day-hotd0g",
+   "topic": "tech",
+   "kicker": "Sicherheit",
+   "headline": "iPhone-Lücke „hotd0g“: Exploit ist öffentlich, ein Patch fehlt",
+   "teaser": "Ein Forscher hat nach fast fünf Monaten ohne Fix von Apple einen Exploit veröffentlicht, mit dem eine App Dateien anderer Apps lesen und ändern kann.",
+   "body": [
+    "Unter dem Namen „hotd0g“ hat ein Sicherheitsforscher Code auf GitHub veröffentlicht, der aus der iOS-Sandbox ausbricht. Eine App kann damit Dateien lesen und verändern, die eigentlich anderen Apps gehören – ganz ohne Jailbreak und ohne Kernel-Zugriff. Auf Hacker News sammelte die Meldung über 2.000 Punkte.",
+    "Nach Angaben des Forschers hat er Apple am 24. Juli informiert. Ein zwischenzeitlich angezeigtes Fix-Datum im Herbst verschwand später wieder aus Apples Tracker. Auf Apples Seite mit Sicherheitsupdates ist bislang kein Fix gelistet, eine Stellungnahme gibt es nicht.",
+    "Betroffen sein sollen laut dem Forscher iOS 15.0 bis iOS 27.3 RC, unabhängige Tests bestätigen die Lücke bisher auf einzelnen Versionen. Schlüsselbund, die TCC-Berechtigungsdatenbank und aktuelle Health-Daten konnte er nach eigenen Angaben nicht erreichen. Hinweise auf Angriffe in freier Wildbahn gibt es bislang nicht."
+   ],
+   "keyPoints": [
+    "Sandbox-Ausbruch: Apps können fremde App-Dateien lesen und ändern.",
+    "Apple seit Juli informiert, bisher kein Patch.",
+    "Keine bekannten Angriffe, Schlüsselbund nicht betroffen."
+   ],
+   "whyItMatters": "Bis Apple patcht, gilt: nur Apps aus vertrauenswürdigen Quellen installieren und das nächste iOS-Update zügig einspielen.",
+   "image": {
+    "url": "https://opengraph.githubassets.com/7a67f3626d057027cdbcc60db030395b8c8330fe8c6f951faafb002976e7843e/lostfnm/hotd0g",
+    "alt": "GitHub-Vorschau des Repositorys hotd0g",
+    "credit": "GitHub"
+   },
+   "sources": [
+    {
+     "name": "CyberInsider",
+     "url": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/"
+    },
+    {
+     "name": "Gridinsoft",
+     "url": "https://blog.gridinsoft.com/hotd0g-iphone-zero-day/"
+    },
+    {
+     "name": "GitHub",
+     "title": "lostfnm/hotd0g",
+     "url": "https://github.com/lostfnm/hotd0g"
+    }
+   ],
+   "publishedAt": "2026-12-15T16:03:32Z",
+   "relevance": 80,
+   "size": "large",
+   "tags": [
+    "iOS",
+    "Zero-Day",
+    "Apple"
+   ]
+  },
+  {
+   "id": "doomsdrop-secret-lair",
+   "topic": "mtg",
+   "kicker": "Secret Lair",
+   "headline": "Doomsdrop: Doctor Doom übernimmt heute den Secret-Lair-Shop",
+   "teaser": "Zum Kinostart von „Avengers: Doomsday“ kommen drei Marvel-Drops. Draftsim hat schon gerechnet, ob sich der Kauf lohnt.",
+   "body": [
+    "Ab heute, dem 16. Dezember, gibt es im Secret-Lair-Shop den Marvel-Doomsdrop: drei Drops, die passend zum Kinostart von „Avengers: Doomsday“ Doctor Doom in unterschiedlich großen Rollen zeigen. Der Drop „The Will of Doom“ ist der einzige, der sich komplett um den Herrscher von Latveria dreht, ein weiterer trägt den Namen „Bound by Fate“.",
+    "Für „The Will of Doom“ nennt Wizards 29,99 US-Dollar ohne und 39,99 US-Dollar mit Foil. Wer in den USA ins Kino geht, kann über eine Aktion der Kinokette Regal außerdem eine neue Version von „Doctor Doom, King of Latveria“ bekommen.",
+    "Draftsim hat in seinem Value Report durchgerechnet, ob die Karten den Preis rechtfertigen. Das Fazit fällt gemischt aus: Für Sammler und Marvel-Fans attraktiv, wer nur auf spielstarke Karten schaut, sollte die Listen genau prüfen."
+   ],
+   "keyPoints": [
+    "Verkaufsstart heute, 16. Dezember.",
+    "Drei Drops, „The Will of Doom“ für 29,99/39,99 US-Dollar.",
+    "Value Report: vor allem für Sammler interessant."
+   ],
+   "whyItMatters": "Wenn du überlegst zuzuschlagen: Heute ist Verkaufsstart, und Secret Lairs sind oft schnell vergriffen.",
+   "image": {
+    "url": "https://draftsim.com/wp-content/uploads/2026/12/DoctorDoom-IllustrationbyDavidPalumbo.jpg",
+    "alt": "Illustration von Doctor Doom",
+    "credit": "David Palumbo / Wizards of the Coast via Draftsim"
+   },
+   "sources": [
+    {
+     "name": "Wizards of the Coast",
+     "title": "Secret Lair announces Doomsdrop",
+     "url": "https://magic.wizards.com/de/news/announcements/secret-lair-announces-doomsdrop"
+    },
+    {
+     "name": "Draftsim",
+     "title": "MTG Value Report: Doomsdrop",
+     "url": "https://draftsim.com/mtg-value-report-doomsdrop/"
+    },
+    {
+     "name": "MTG Rocks",
+     "url": "https://mtgrocks.com/secret-lair-doomsdrop-release-date/"
+    }
+   ],
+   "publishedAt": "2026-12-15T18:56:07Z",
+   "relevance": 82,
+   "size": "normal",
+   "tags": [
+    "Secret Lair",
+    "Marvel"
+   ]
+  },
+  {
+   "id": "darts-wm-deutsche-spieler",
+   "topic": "darts",
+   "kicker": "Darts-WM",
+   "headline": "Hopp weiter, Schindler im Fokus, deutsches Duell zum Abschluss",
+   "teaser": "Max Hopp gewinnt seinen Krimi gegen Greg Ritchie. Martin Schindler geht als Nummer zwölf ins Turnier, am 19. Dezember treffen Pietreczko und Klose aufeinander.",
+   "body": [
+    "Aus deutscher Sicht ist die WM ordentlich angelaufen: Max Hopp hat Greg Ritchie mit 3:2 geschlagen und steht in der zweiten Runde. Martin Schindler, als Nummer zwölf der Welt der bestplatzierte Deutsche, trifft zum Auftakt auf den erfahrenen Belgier Mario Vandenbogaerde. Im weiteren Turnierbaum könnte irgendwann Luke Humphries warten.",
+    "Den Abschluss der ersten Runde bildet am 19. Dezember ein deutsches Duell: Ricardo Pietreczko spielt gegen WM-Debütant Daniel Klose. Einer von beiden ist also sicher in Runde zwei.",
+    "Wer wann gegen wen spielt, hat die Sportschau in ihrem Spielplan zusammengestellt. Die Session-Zeiten im Ally Pally sind über die Feiertage verteilt, das Finale steigt traditionell Anfang Januar."
+   ],
+   "keyPoints": [
+    "Max Hopp schlägt Greg Ritchie 3:2.",
+    "Schindler (Nr. 12) startet gegen Mario Vandenbogaerde.",
+    "19. Dezember: Pietreczko gegen Debütant Klose."
+   ],
+   "whyItMatters": "Die deutschen Spieler und ihr Weg durchs Turnier – damit du weißt, wann es sich lohnt einzuschalten.",
+   "image": {
+    "url": "https://images.sportschau.de/image/df305c5c-c830-4549-b9a6-269b6c2caffe/AAABom6jAx8/AAABnSSvrFg/16x9-big/hr-karneval-party-darts-sport-im-ally-pally-100.jpg?width=1920",
+    "alt": "Feiernde Fans im Alexandra Palace",
+    "credit": "Sportschau"
+   },
+   "sources": [
+    {
+     "name": "Sportschau",
+     "title": "Der Spielplan der Darts-WM",
+     "url": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html"
+    },
+    {
+     "name": "Berliner Zeitung",
+     "title": "Hopp schlägt Ritchie",
+     "url": "https://www.berliner-zeitung.de/article/darts-wm-max-hopp-greg-ritchie-runde-zwei-10693394"
+    },
+    {
+     "name": "ran",
+     "title": "Schindlers Turnierbaum",
+     "url": "https://ran.joyn.de/sports/darts/darts-wm/darts-wm2027-martin-schindlers-turnierbaum-und-sein-moeglicher-weg-im-ally-pally-225890"
+    }
+   ],
+   "publishedAt": "2026-12-15T22:33:57Z",
+   "relevance": 78,
+   "size": "normal",
+   "tags": [
+    "Schindler",
+    "Hopp",
+    "Pietreczko"
+   ]
+  },
+  {
+   "id": "anthropic-agenten-arbeit",
+   "topic": "ki",
+   "kicker": "Anthropic",
+   "headline": "Mehr Agenten- als Menschenstunden: Wie Anthropic selbst mit Claude arbeitet",
+   "teaser": "Rund 30.000 Claude-Agenten arbeiten bei Anthropic gleichzeitig an Forschung und Technik. Die Zahlen aus dem Herbst machen gerade wieder die Runde.",
+   "body": [
+    "Anthropic hat offengelegt, wie stark das eigene Unternehmen inzwischen mit KI-Agenten arbeitet. Im August liefen auf der meistgenutzten internen Plattform zu jedem Zeitpunkt etwa 30.000 Agenten, die Forschungs- und Entwicklungsarbeit erledigen. Bereits im März 2026 hätten die Arbeitsstunden der Agenten erstmals die der Menschen überholt.",
+    "Gleichzeitig ist das Unternehmen stark gewachsen, auf zuletzt rund 5.300 Beschäftigte, wobei verschiedene Quellen unterschiedliche Stände nennen. Der Anteil von Einsteigerstellen im technischen Bereich ist deutlich gesunken. Berichten zufolge verbringen die Mitarbeiter mehr Zeit in Abstimmungen, weil Agenten oft auf menschliche Entscheidungen warten.",
+    "In deutschen Finanzportalen kursiert aktuell die Zahl von 43.000 Agenten. Eine Quelle dafür ließ sich nicht finden – Anthropics eigene Angabe liegt bei rund 30.000."
+   ],
+   "keyPoints": [
+    "Rund 30.000 Agenten gleichzeitig auf Anthropics Hauptplattform (Stand August).",
+    "Agentenstunden überholten im März 2026 die Menschenstunden.",
+    "Die Zahl „43.000“ aus Börsenportalen ist nicht belegt."
+   ],
+   "whyItMatters": "Ein Blick darauf, wie die Firma hinter Claude selbst arbeitet – und wohin sich Arbeit mit Agenten wie Claude Code entwickelt.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Anthropic",
+     "title": "How AI is transforming work at Anthropic",
+     "url": "https://www.anthropic.com/news/how-ai-is-transforming-work-at-anthropic"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/10/17/anthropic-says-its-workforce-has-become-less-junior-and-is-spending-more-time-in-meetings/"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/10/19/work-botsitting-meetings-army-of-claudes-anthropic/"
+    }
+   ],
+   "publishedAt": "2026-12-15T22:00:00Z",
+   "relevance": 74,
+   "size": "normal",
+   "tags": [
+    "Anthropic",
+    "Agenten",
+    "Arbeit"
+   ]
+  },
+  {
+   "id": "mtg-arena-star-trek-qualifier",
+   "topic": "mtg",
+   "kicker": "MTG Arena",
+   "headline": "Arena: Star-Trek-Qualifier am Wochenende, Season-Belohnungen an Silvester",
+   "teaser": "Nach dem Contender Draft geht es mit dem Play-in am 18. Dezember und dem Qualifier Weekend am 19. und 20. Dezember weiter.",
+   "body": [
+    "Auf MTG Arena dreht sich im Dezember alles um das Star-Trek-Set, das im November als letztes Set des Jahres erschienen ist. Der Contender Draft endete am 15. Dezember, am 18. Dezember folgt ein Best-of-Three-Play-in und am 19. und 20. Dezember das Qualifier Weekend.",
+    "Die Belohnungen der Dezember-Season gibt es mit dem Start der Januar-Rangliste am 31. Dezember um 12:05 Uhr Pazifikzeit – in Deutschland ist das 21:05 Uhr am Silvesterabend."
+   ],
+   "keyPoints": [
+    "18. Dezember: Play-in, Best-of-Three.",
+    "19. und 20. Dezember: Qualifier Weekend.",
+    "Season-Belohnungen am 31. Dezember um 21:05 Uhr deutscher Zeit."
+   ],
+   "whyItMatters": "Falls du auf Arena spielst: Das Wochenende ist die letzte große Turnierchance des Jahres.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Wizards of the Coast",
+     "title": "MTG Arena Announcements, 14. Dezember 2026",
+     "url": "https://magic.wizards.com/de/news/mtg-arena/announcements-december-14-2026"
+    }
+   ],
+   "publishedAt": "2026-12-14T17:00:00Z",
+   "relevance": 64,
+   "size": "normal",
+   "tags": [
+    "MTG Arena",
+    "Star Trek"
+   ]
+  },
+  {
+   "id": "kiew-raketenangriffe",
+   "topic": "welt",
+   "kicker": "Ukraine",
+   "headline": "Russische Raketen auf Kiew: Mindestens sieben Tote",
+   "teaser": "Bei neuen Angriffen auf die ukrainische Hauptstadt werden mindestens sieben Menschen getötet, auch die Infrastruktur ist beschädigt.",
+   "body": [
+    "Russland hat die ukrainische Hauptstadt Kiew erneut mit Raketen angegriffen. Dabei sind nach bisherigen Angaben mindestens sieben Menschen ums Leben gekommen.",
+    "Bürgermeister Vitali Klitschko meldet zudem Schäden an der kritischen Infrastruktur der Stadt. Angriffe auf Energie- und Versorgungsanlagen treffen die Bevölkerung im Winter besonders hart."
+   ],
+   "keyPoints": [
+    "Mindestens sieben Tote in Kiew.",
+    "Schäden an kritischer Infrastruktur."
+   ],
+   "whyItMatters": "Die wichtigste Auslandsnachricht des Morgens.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/0d67a1c1-7f94-4122-8b52-299825748dc2/AAABonwntVM/AAABnSSvrFg/16x9-big/kiew-angriffe-bushaltestelle-100.jpg?width=1920",
+    "alt": "Zerstörte Bushaltestelle in Kiew",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html"
+    }
+   ],
+   "publishedAt": "2026-12-16T07:28:26Z",
+   "relevance": 72,
+   "size": "normal",
+   "tags": [
+    "Ukraine",
+    "Russland"
+   ]
+  },
+  {
+   "id": "g20-gipfel-miami",
+   "topic": "welt",
+   "kicker": "G20-Gipfel",
+   "headline": "G20 in Miami: Viel KI und Energie, kein Wort zu Klima und Ukraine",
+   "teaser": "Die Abschlusserklärung erwähnt weder Klimaschutz noch den Krieg gegen die Ukraine. Für Kanzler Merz gab es trotzdem einen viralen Moment.",
+   "body": [
+    "Beim G20-Gipfel in Miami standen künstliche Intelligenz und Energie im Mittelpunkt. Klimaschutz und der russische Krieg gegen die Ukraine tauchen in der Abschlusserklärung dagegen gar nicht auf.",
+    "Europa hat sich nach Einschätzung der tagesschau dennoch hörbar eingebracht, das Verhältnis zu Russland dürfte sich durch den Gipfel aber eher verschlechtert haben. Große inhaltliche Beschlüsse gab es nicht – ein Kommentar nennt das Treffen dennoch nützlich, auch weil die deutsche Delegation mit dem Ergebnis zufrieden sein kann."
+   ],
+   "keyPoints": [
+    "Schwerpunkte: KI und Energie.",
+    "Klima und Ukraine fehlen in der Abschlusserklärung.",
+    "Wenig Substanz, aber diplomatisch nützlich."
+   ],
+   "whyItMatters": "Auch auf Gipfelebene ist KI inzwischen Hauptthema – ein Zeichen dafür, wie politisch das Feld geworden ist.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/cac75c2f-797d-4e76-915e-36c6ebfdabc7/AAABon2E7pI/AAABnSSvrFg/16x9-big/gruppenfoto-g-20-102.jpg?width=1920",
+    "alt": "Gruppenfoto der G20-Staats- und Regierungschefs",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Die Lehren aus dem G20-Gipfel",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html"
+    },
+    {
+     "name": "tagesschau",
+     "title": "Kommentar: Wenig Substanz, aber trotzdem nützlich",
+     "url": "https://www.tagesschau.de/kommentar/g-20-miami-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-16T06:42:07Z",
+   "relevance": 66,
+   "size": "normal",
+   "tags": [
+    "G20",
+    "Diplomatie"
+   ]
+  },
+  {
+   "id": "copilot-fusion-energie",
+   "topic": "ki",
+   "kicker": "GitHub Copilot",
+   "headline": "Copilot Fusion braucht 41 Prozent weniger Energie pro Coding-Aufgabe",
+   "teaser": "Eine Analyse mit Microsofts AI for Good Lab vergleicht den Energiebedarf von Coding-Agenten auf Terminal-Bench 4.1.",
+   "body": [
+    "GitHub hat gemeinsam mit Microsofts AI for Good Lab untersucht, wie viel Energie Coding-Agenten pro Lösungsversuch verbrauchen. Gemessen wurde auf dem Benchmark Terminal-Bench 4.1.",
+    "Copilot Fusion kam dabei nach den Schätzungen auf rund 41 Prozent weniger Energie pro Versuch als der Zweitplatzierte. Wie belastbar der Vergleich ist, hängt stark von der Methodik ab – GitHub ist hier Herausgeber in eigener Sache."
+   ],
+   "keyPoints": [
+    "Rund 41 Prozent weniger Energie pro Versuch als der Zweitplatzierte.",
+    "Gemessen auf Terminal-Bench 4.1, Analyse von GitHub selbst."
+   ],
+   "whyItMatters": "Kosten und Energie von Coding-Agenten werden zum Vergleichskriterium – auch für Werkzeuge wie Claude Code.",
+   "image": {
+    "url": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/cost-and-energy-per-attempt.png",
+    "alt": "Diagramm zu Kosten und Energie pro Versuch",
+    "credit": "GitHub"
+   },
+   "sources": [
+    {
+     "name": "GitHub Blog",
+     "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+    }
+   ],
+   "publishedAt": "2026-12-15T16:00:00Z",
+   "relevance": 62,
+   "size": "normal",
+   "tags": [
+    "Copilot",
+    "Coding-Agenten",
+    "Energie"
+   ]
+  },
+  {
+   "id": "apksim-android-macos",
+   "topic": "tech",
+   "kicker": "Entwicklung",
+   "headline": "„apksim“: Android-Apps laufen direkt auf dem Mac – ohne Emulator",
+   "teaser": "Ein neues Google-Tool startet Android-Apps unter macOS und Linux, ganz ohne virtuelle Maschine.",
+   "body": [
+    "Mit „apksim“ hat Google ein Werkzeug vorgestellt, das Android-Apps direkt unter macOS startet. Anders als der klassische Android-Emulator braucht es dafür weder eine virtuelle Maschine noch ein komplettes Android-System im Hintergrund.",
+    "Für Entwickler kann das den Testzyklus deutlich beschleunigen, weil Apps schneller starten und weniger Ressourcen fressen. Laut t3n ist das Tool auch für Linux gedacht."
+   ],
+   "keyPoints": [
+    "Android-Apps ohne Emulator und ohne VM auf dem Mac.",
+    "Schnellere Testzyklen für Entwickler."
+   ],
+   "whyItMatters": "Wenn du Web- oder App-Projekte auch auf Android testest, könnte das den lästigen Emulator überflüssig machen.",
+   "image": {
+    "url": "https://cdn.t3n.de/news/wp-content/uploads/2026/11/android-computer.jpg?class=hero",
+    "alt": "Android-Figur vor einem Computer",
+    "credit": "t3n"
+   },
+   "sources": [
+    {
+     "name": "t3n",
+     "url": "https://t3n.de/news/android-apps-auf-mac-google-1778720/"
+    }
+   ],
+   "publishedAt": "2026-12-15T12:05:24Z",
+   "relevance": 58,
+   "size": "normal",
+   "tags": [
+    "Android",
+    "macOS",
+    "Tools"
+   ]
+  },
+  {
+   "id": "mtg-mono-blau-commander",
+   "topic": "mtg",
+   "kicker": "Deckbau",
+   "headline": "20 unterschätzte Mono-Blau-Commander für frischen Wind am Tisch",
+   "teaser": "Draftsim hat in den EDHREC-Daten nach Commandern gegraben, die kaum jemand spielt – aber mehr können, als ihr Ruf vermuten lässt.",
+   "body": [
+    "Wer am Spieltisch nicht immer dieselben Decks sehen will, findet bei Draftsim eine neue Rangliste: 20 Mono-Blau-Commander, die laut EDHREC-Daten selten gespielt werden, aber interessante Strategien ermöglichen.",
+    "Die Liste eignet sich gut als Ideensammlung für das nächste Projekt – gerade jetzt, wo die Bracket-Regeln neu sortiert werden und viele ihre Decks ohnehin überarbeiten."
+   ],
+   "keyPoints": [
+    "Rangliste von 20 selten gespielten Mono-Blau-Commandern.",
+    "Grundlage sind EDHREC-Daten."
+   ],
+   "whyItMatters": "Futter für deinen nächsten Deckbau-Abend.",
+   "image": {
+    "url": "https://draftsim.com/wp-content/uploads/2026/12/Yshtola-Rhul-Illustration-by-Immanuela-Crovius.png",
+    "alt": "Illustration von Y'shtola Rhul",
+    "credit": "Immanuela Crovius / Wizards of the Coast via Draftsim"
+   },
+   "sources": [
+    {
+     "name": "Draftsim",
+     "url": "https://draftsim.com/mtg-underrated-blue-commanders/"
+    }
+   ],
+   "publishedAt": "2026-12-15T15:00:00Z",
+   "relevance": 56,
+   "size": "normal",
+   "tags": [
+    "Commander",
+    "Deckbau",
+    "Blau"
+   ]
+  },
+  {
+   "id": "spd-vorsitz-schwesig",
+   "topic": "welt",
+   "kicker": "SPD",
+   "headline": "Schwesig will an die SPD-Spitze – wer wird Co-Chef?",
+   "teaser": "Manuela Schwesig kandidiert für den Parteivorsitz. Heute berät das Präsidium, wer an ihrer Seite stehen könnte.",
+   "body": [
+    "Manuela Schwesig will neue SPD-Vorsitzende werden. Offen ist noch, wer die Doppelspitze mit ihr bilden soll – darüber berät heute das Präsidium der Partei in einer Schalte.",
+    "Die tagesschau sortiert, welche Namen für den Co-Vorsitz gehandelt werden und wie die Kandidatensuche weiterläuft."
+   ],
+   "keyPoints": [
+    "Schwesig kandidiert für den SPD-Vorsitz.",
+    "Präsidium berät heute über den Co-Vorsitz."
+   ],
+   "whyItMatters": "Innenpolitisch die Personalie der Woche.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/18830d3e-6742-41e0-801e-1fd03a896342/AAABonxhrpQ/AAABnSSvrFg/16x9-big/schwesig-474.jpg?width=1920",
+    "alt": "Manuela Schwesig",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/spd-vorsitz-146.html"
+    }
+   ],
+   "publishedAt": "2026-12-16T05:35:16Z",
+   "relevance": 52,
+   "size": "normal",
+   "tags": [
+    "SPD",
+    "Innenpolitik"
+   ]
+  },
+  {
+   "id": "steam-replay-2026",
+   "topic": "games",
+   "kicker": "Steam",
+   "headline": "Steam Replay 2026 ist da – und zeigt gnadenlos deine Spielstunden",
+   "teaser": "Valves Jahresrückblick ist zurück. PC Gamer stellt fest: Idle- und Incremental-Games haben erstaunlich viele Stunden gefressen.",
+   "body": [
+    "Valve hat Steam Replay für 2026 freigeschaltet. Der Jahresrückblick zeigt, welche Spiele man wie lange gespielt hat, und vergleicht das mit anderen Nutzern.",
+    "Bei PC Gamer fällt die Bilanz selbstironisch aus: Idle- und Incremental-Games, die nebenbei laufen, landen in den Statistiken erstaunlich weit oben."
+   ],
+   "keyPoints": [
+    "Steam Replay 2026 ist verfügbar.",
+    "Zeigt Spielzeit pro Spiel und den Vergleich mit anderen."
+   ],
+   "whyItMatters": "Ein schneller Blick auf dein eigenes Spieljahr.",
+   "image": {
+    "url": "https://cdn.mos.cms.futurecdn.net/cJ5UsnAyeCLjdYB4U2CWYb-1920-80.jpg",
+    "alt": "Steam-Replay-Grafik",
+    "credit": "PC Gamer"
+   },
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/"
+    }
+   ],
+   "publishedAt": "2026-12-15T23:32:02Z",
+   "relevance": 44,
+   "size": "normal",
+   "tags": [
+    "Steam",
+    "Jahresrückblick"
+   ]
+  },
+  {
+   "id": "bayern-frauen-barcelona",
+   "topic": "sport",
+   "kicker": "Champions League",
+   "headline": "Bayern-Frauen gegen Barcelona: Gruppensieg oder Playoffs",
+   "teaser": "Zum Abschluss der Ligaphase entscheidet das Duell mit dem FC Barcelona, ob die Münchnerinnen die Playoffs umgehen.",
+   "body": [
+    "Die Fußballerinnen des FC Bayern treffen zum Abschluss der Champions-League-Ligaphase auf den FC Barcelona. Mit einem Sieg ist sogar der Gruppensieg möglich.",
+    "Es geht aber auch nach unten: Bei einer Niederlage könnten die Münchnerinnen aus den Top 4 rutschen und müssten dann den Umweg über die Playoffs nehmen."
+   ],
+   "keyPoints": [
+    "Letztes Spiel der Ligaphase gegen Barcelona.",
+    "Top 4 bedeutet: Playoffs umgehen."
+   ],
+   "whyItMatters": "Das große Fußballspiel des Abends.",
+   "image": {
+    "url": "https://images.sportschau.de/image/474f67d2-2cf0-44cb-91c7-fa5d9578ee05/AAABonqejR0/AAABnSSvrFg/16x9-big/br-gute-laune-im-training-bei-den-fc-bayern-frauen-lena-oberdorf-giulia-gwinn-und-vanessa-gilles-v-links-nach-rechts-100.jpg?width=1920",
+    "alt": "Spielerinnen des FC Bayern im Training",
+    "credit": "Sportschau"
+   },
+   "sources": [
+    {
+     "name": "Sportschau",
+     "url": "https://www.sportschau.de/regional/br/br-haben-noch-eine-rechung-offen-fcb-frauen-fordern-barcelona-102.html"
+    },
+    {
+     "name": "kicker",
+     "url": "https://www.kicker.de/wie-die-bayern-frauen-in-der-top-4-der-champions-league-bleiben-1281138/artikel"
+    }
+   ],
+   "publishedAt": "2026-12-16T06:26:39Z",
+   "relevance": 40,
+   "size": "normal",
+   "tags": [
+    "FC Bayern",
+    "Frauenfußball"
+   ]
+  }
+ ],
+ "quickHits": [
+  {
+   "topic": "mtg",
+   "text": "Draftsim fasst zusammen, was Wizards für 2027 schon angekündigt hat",
+   "source": "Draftsim",
+   "url": "https://draftsim.com/mtg-2027-survival-guide/"
+  },
+  {
+   "topic": "tech",
+   "text": "Firefox für Linux: Ein Skript wählt automatisch einen von fünf Installationswegen",
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Firefox-fuer-Linux-Ein-Skript-fuer-fuenf-Installationswege-11562460.html"
+  },
+  {
+   "topic": "ki",
+   "text": "Offener Brief fordert den US-Kongress auf, Open-Weight-Modelle zu schützen",
+   "source": "Open Intelligence Foundation",
+   "url": "https://openintelligence.foundation/protect-open-models/"
+  },
+  {
+   "topic": "tech",
+   "text": "Apple liefert die ersten in Texas gebauten Mac mini aus – vorerst nur für den US-Markt",
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Mittwoch-Millionenstrafe-fuer-Meta-Platforms-Mac-mini-aus-texanischer-Fertigung-11562313.html"
+  },
+  {
+   "topic": "games",
+   "text": "Xbox Labs: Neue PC-App soll bis zu 60 Prozent schneller starten",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/"
+  },
+  {
+   "topic": "games",
+   "text": "Professor Layton und die neue Welt des Dampfes: gute Rätsel, verworrene Story",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review/"
+  },
+  {
+   "topic": "welt",
+   "text": "Oscar-Shortlist: Mehrere deutsche Talente dürfen weiter hoffen",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/kultur/deutsche-oscar-hoffnungen-100.html"
+  },
+  {
+   "topic": "welt",
+   "text": "DAX dürfte schwächer starten, die 25.000-Punkte-Marke wackelt",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html"
+  },
+  {
+   "topic": "sport",
+   "text": "Handball-EM: Die DHB-Frauen spielen zweimal innerhalb von 24 Stunden",
+   "source": "kicker",
+   "url": "https://www.kicker.de/warum-das-dhb-team-zweimal-innerhalb-von-24-stunden-spielt-1281142/artikel"
+  }
+ ]
+}

@@ -6,8 +6,6 @@ name: Seite veröffentlichen
 on:
   push:
     branches: [main]
-    paths-ignore:
-      - data/feeds.json
   workflow_dispatch:
 
 permissions:

@@ -1,3 +1,5 @@
 node_modules/
 .DS_Store
 *.log
+# kommt vom Branch "feeds", siehe .github/workflows/feeds.yml
+data/feeds.json

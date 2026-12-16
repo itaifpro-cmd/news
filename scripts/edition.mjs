@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 // Werkzeuge für die Redaktions-Routine.
 //
-//   node scripts/edition.mjs candidates [--hours 48] [--per-topic 12]
-//       Zeigt die passendsten Meldungen aus data/feeds.json pro Thema,
-//       ohne die, die in den letzten Ausgaben schon vorkamen.
+//   node scripts/edition.mjs candidates [--hours 48] [--per-topic 12] [--no-fetch]
+//       Holt feeds.json vom Branch "feeds" nach data/feeds.json und zeigt die
+//       passendsten Meldungen pro Thema, ohne die aus den letzten Ausgaben.
 //   node scripts/edition.mjs validate [datei]
 //       Prüft eine Ausgabe (Standard: data/edition.json).
 //   node scripts/edition.mjs publish
@@ -11,6 +11,7 @@
 
 import { readFile, writeFile, readdir, unlink, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -56,7 +57,19 @@ async function recentUrls(n = 6) {
   return urls;
 }
 
+// Holt feeds.json vom Branch "feeds" (dort schreibt der GitHub-Workflow hin)
+async function pullFeeds() {
+  try {
+    execFileSync('git', ['fetch', '-q', '--depth=1', 'origin', 'feeds'], { cwd: ROOT, stdio: 'pipe' });
+    const json = execFileSync('git', ['show', 'FETCH_HEAD:feeds.json'], { cwd: ROOT, maxBuffer: 64e6 });
+    await writeFile(P('data/feeds.json'), json);
+  } catch (e) {
+    console.log(`! Konnte den Branch "feeds" nicht holen (${String(e.message).split('\n')[0]}) — nutze vorhandene data/feeds.json, falls da.`);
+  }
+}
+
 async function candidates() {
+  if (!args.includes('--no-fetch')) await pullFeeds();
   const hours = Number(opt('hours', 48));
   const perTopic = Number(opt('per-topic', 12));
   const profile = await readJson('config/profile.json');

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mein Briefing</title>
+<meta name="claude:search" content="Persönliche Nachrichtenseite im Magazin-Stil, die eine Claude-Routine zweimal täglich mit ausgewählten Meldungen füllt. Man liest Artikel mit Bild, Kernpunkten und Quellen, filtert nach Themen, merkt sich Geschichten und stellt Interessen und Gewichtungen selbst ein. Sieht aus wie eine Zeitungs-Startseite mit großem Aufmacher, Briefing-Spalte und Laufband.">
+<meta name="description" content="Dein persönliches News-Briefing, kuratiert von Claude.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0e18" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Spectral:ital,wght@0,500;0,700;0,800;1,500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="mast band">
+  <div class="mast-row">
+    <p class="dateline" id="dateline">Lädt die aktuelle Ausgabe…</p>
+    <div class="tools">
+      <label class="sr" for="ed-sel">Ausgabe wählen</label>
+      <select id="ed-sel" class="edsel" title="Ausgabe wählen"></select>
+      <button class="icon" id="btn-search" type="button" aria-label="Suchen" title="Suchen (/)">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      </button>
+      <button class="icon" id="btn-settings" type="button" aria-label="Einstellungen" title="Interessen & Einstellungen">
+        <svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.2"/><circle cx="10" cy="17" r="2.2"/></svg>
+      </button>
+    </div>
+  </div>
+  <h1 class="logo"><a href="#alle" id="logo">Mein Briefing</a></h1>
+  <p class="greet" id="greet"></p>
+  <form class="search" id="search" role="search" hidden>
+    <label class="sr" for="q">Suche in dieser Ausgabe</label>
+    <input id="q" type="search" placeholder="Suche in Schlagzeilen und Texten…" autocomplete="off">
+  </form>
+</header>
+
+<nav class="topics" aria-label="Themen">
+  <div class="topics-in scroll" id="topics"></div>
+</nav>
+
+<div class="ticker" id="ticker" hidden></div>
+
+<div class="banner band" id="banner" hidden></div>
+
+<main id="main" tabindex="-1">
+  <section class="band empty">
+    <p>Die Ausgabe wird geladen…</p>
+  </section>
+</main>
+
+<footer class="foot band">
+  <div class="foot-in">
+    <p class="logo-s">Mein Briefing</p>
+    <p id="foot-info">Kuratiert von Claude aus deinen Quellen. Jede Meldung verlinkt auf ihr Original.</p>
+    <p class="keys">Tastatur: <kbd>/</kbd> Suche · <kbd>J</kbd>/<kbd>K</kbd> nächster/vorheriger Artikel · <kbd>S</kbd> merken · <kbd>Esc</kbd> schließen</p>
+  </div>
+</footer>
+
+<dialog id="reader" class="reader" aria-label="Artikel">
+  <div class="rbar">
+    <button class="icon" type="button" data-act="close" aria-label="Schließen" title="Schließen (Esc)">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="rnav">
+      <button class="icon" type="button" data-act="prev" aria-label="Vorheriger Artikel" title="Vorheriger (K)">
+        <svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg>
+      </button>
+      <span id="rpos" class="rpos"></span>
+      <button class="icon" type="button" data-act="next" aria-label="Nächster Artikel" title="Nächster (J)">
+        <svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+    <div class="ract">
+      <button class="icon" type="button" data-act="speak" aria-label="Vorlesen" title="Vorlesen">
+        <svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10H4Z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a7.5 7.5 0 0 1 0 11"/></svg>
+      </button>
+      <button class="icon" type="button" data-act="save" aria-label="Merken" title="Merken (S)">
+        <svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4Z"/></svg>
+      </button>
+      <button class="icon" type="button" data-act="link" aria-label="Link kopieren" title="Link kopieren">
+        <svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>
+      </button>
+    </div>
+    <div class="rprog"><i id="rprog"></i></div>
+  </div>
+  <div class="rscroll" id="rscroll"><div id="rcontent"></div></div>
+</dialog>
+
+<dialog id="settings" class="settings" aria-labelledby="set-h">
+  <div class="sbar">
+    <h2 id="set-h">Deine Interessen</h2>
+    <button class="icon" type="button" data-act="close" aria-label="Schließen">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="sscroll">
+    <p class="hint">Änderungen wirken sofort auf dieser Seite. Damit auch die Redaktion (die Claude-Routine) sie bei der nächsten Ausgabe nutzt, speichere sie unten ins Repo.</p>
+
+    <section class="sgroup">
+      <h3>Themen</h3>
+      <p class="hint">Gewicht 0 blendet ein Thema aus, 5 heißt „unbedingt“. Stichwörter und Suchanfragen steuern, was die Redaktion für dich sucht.</p>
+      <div id="s-topics" class="stopics"></div>
+      <button type="button" class="btn ghost" id="s-add">Thema hinzufügen</button>
+    </section>
+
+    <section class="sgroup">
+      <h3>Nicht anzeigen</h3>
+      <p class="hint">Meldungen mit diesen Begriffen fliegen raus — hier und bei der Redaktion.</p>
+      <div id="s-muted" class="chips"></div>
+      <form id="s-mute-form" class="inline">
+        <label class="sr" for="s-mute">Begriff stummschalten</label>
+        <input id="s-mute" placeholder="z. B. Krypto" autocomplete="off">
+        <button class="btn" type="submit">Hinzufügen</button>
+      </form>
+    </section>
+
+    <section class="sgroup">
+      <h3>Darstellung</h3>
+      <div class="row">
+        <label for="s-name">Name für die Begrüßung</label>
+        <input id="s-name" placeholder="optional" autocomplete="given-name">
+      </div>
+      <div class="row">
+        <label for="s-style">Schreibstil der Redaktion</label>
+        <textarea id="s-style" rows="2"></textarea>
+      </div>
+      <fieldset class="seg">
+        <legend>Layout</legend>
+        <label><input type="radio" name="density" value="mag" checked> Magazin</label>
+        <label><input type="radio" name="density" value="compact"> Kompakt</label>
+      </fieldset>
+    </section>
+
+    <section class="sgroup">
+      <h3>Mit dem Repo abgleichen</h3>
+      <p class="hint">Mit einem GitHub-Token (fine-grained, nur dieses Repo, Berechtigung „Contents: Read and write“) speichert die Seite dein Profil und dein Feedback direkt nach <code>config/</code>. Der Token bleibt nur in diesem Browser.</p>
+      <div class="row">
+        <label for="s-repo">Repository</label>
+        <input id="s-repo" placeholder="besitzer/repo" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="row">
+        <label for="s-token">GitHub-Token</label>
+        <input id="s-token" type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="btns">
+        <button type="button" class="btn primary" id="s-push">Ins Repo speichern</button>
+        <button type="button" class="btn" id="s-pull">Aus dem Repo laden</button>
+      </div>
+      <p class="status" id="s-status" role="status"></p>
+      <p class="hint">Ohne Token: Profil kopieren und Claude im Chat sagen „übernimm dieses Profil für die News-Seite“.</p>
+      <div class="btns">
+        <button type="button" class="btn" id="s-copy">Profil als JSON kopieren</button>
+        <button type="button" class="btn ghost" id="s-reset">Lokale Änderungen verwerfen</button>
+      </div>
+    </section>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
