@@ -93,7 +93,11 @@
     "Neue Admin-Konsole für Agenten, Modelle und Kosten."
    ],
    "whyItMatters": "Claude taucht damit auch in Googles Firmenumgebung auf – ein Zeichen, dass die großen Plattformen zunehmend auf Modellwahl statt Exklusivität setzen.",
-   "image": null,
+   "image": {
+    "url": "https://pub-7ef9d13961fb47db8827d680055c3dd2.r2.dev/wp-content/uploads/google-1024x669-1.webp",
+    "alt": "Googles Gemini-Agent für Firmen öffnet sich für Claude – OpenAI soll folgen",
+    "credit": "Computing.net"
+   },
    "sources": [
     {
      "name": "Computing.net",
@@ -203,7 +207,11 @@
     "Perez erstmals in Runde zwei."
    ],
    "whyItMatters": "Der nächste gesetzte Spieler fällt früh – die obere Turnierhälfte wird damit offener.",
-   "image": null,
+   "image": {
+    "url": "https://www.rte.ie/images/002587be-1600.jpg",
+    "alt": "Gawlas wirft Josh Rock raus – Doets und Owen ohne Satzverlust weiter",
+    "credit": "RTÉ"
+   },
    "sources": [
     {
      "name": "RTÉ",
@@ -326,7 +334,11 @@
     "Erste Lockup-Frist lief am 15. Dezember aus."
    ],
    "whyItMatters": "Hier treffen deine Themen KI und Finanzen direkt aufeinander: Der Claude-Entwickler wird zum Schwergewicht in einem der wichtigsten Tech-Indizes.",
-   "image": null,
+   "image": {
+    "url": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+    "alt": "Anthropic zieht am 21. Dezember in den Nasdaq-100 ein",
+    "credit": "CNBC"
+   },
    "sources": [
     {
      "name": "CNBC",
