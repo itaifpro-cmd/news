@@ -47,7 +47,11 @@
     "Noch Forschungsvorschau, Details von Arm in H1 2027."
    ],
    "whyItMatters": "Nach MCP für Software-Tools versucht Anthropic hier dasselbe für Hardware – wenn sich das durchsetzt, könnten Claude-Agenten bald auch Geräte und Sensoren bedienen.",
-   "image": null,
+   "image": {
+    "url": "https://cdn.digitaltoday.co.kr/news/photo/202612/723471_670574_5750.jpg",
+    "alt": "Anthropic und Arm erweitern Standard, damit KI-Agenten Roboter und Maschinen steuern",
+    "credit": "Digital Today"
+   },
    "sources": [
     {
      "name": "Quartz",
@@ -214,7 +218,11 @@
     "Schindler startet am Freitag."
    ],
    "whyItMatters": "Schindlers Weg in der WM wird leichter – genau die Konstellation, die für die deutschen Spieler zählt.",
-   "image": null,
+   "image": {
+    "url": "https://www.dartn.de/wp-content/uploads/2026/12/TL_2027WCR1_ClaytonHunt1-scaled.jpg",
+    "alt": "Mitfavorit Clayton scheitert an Debütant Hunt – Schindler könnte profitieren",
+    "credit": "dartn.de"
+   },
    "sources": [
     {
      "name": "dartn.de",
