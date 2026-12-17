@@ -169,7 +169,11 @@
     "Humphries – Bates 3:0, van Barneveld weiter."
    ],
    "whyItMatters": "Für die deutschen Spieler läuft die WM bisher makellos – genau die Geschichte, die du verfolgst.",
-   "image": null,
+   "image": {
+    "url": "https://bmg-images.forward-publishing.io/2026/12/17/d4712da1-69bf-4245-b8c1-d5131d4e0437.jpeg?rect=0%2C107%2C2048%2C1152&w=1024",
+    "alt": "Springer gewinnt in der Verlängerung – vier Deutsche, vier Siege",
+    "credit": "Volksstimme (dpa)"
+   },
    "sources": [
     {
      "name": "Volksstimme (dpa)",
@@ -207,7 +211,11 @@
     "Sieger trifft auf Luke Humphries."
    ],
    "whyItMatters": "Der nächste deutsche Auftritt im Ally Pally – und bei einem Sieg gleich ein Duell mit einem Ex-Weltmeister.",
-   "image": null,
+   "image": {
+    "url": "https://reshape.sport1.de/c/t/a26e560d-6e70-471e-834d-afcef8e7c6f5/1290x726",
+    "alt": "WM-Debüt für Paul Krohne: Heute wartet Bradley Brooks, danach womöglich Humphries",
+    "credit": "SPORT1"
+   },
    "sources": [
     {
      "name": "MS-Aktuell",
