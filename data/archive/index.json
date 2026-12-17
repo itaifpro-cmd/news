@@ -1,5 +1,12 @@
 [
  {
+  "id": "2026-12-17-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2026-12-17T19:05:00+01:00",
+  "count": 11,
+  "headline": "Anthropic und Arm erweitern Standard, damit KI-Agenten Roboter und Maschinen steuern"
+ },
+ {
   "id": "2026-12-17-morgen",
   "label": "Morgenausgabe",
   "generatedAt": "2026-12-17T07:20:00+01:00",

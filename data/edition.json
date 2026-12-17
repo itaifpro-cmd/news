@@ -1,621 +1,512 @@
 {
- "id": "2026-12-17-morgen",
- "label": "Morgenausgabe",
- "generatedAt": "2026-12-17T07:20:00+01:00",
- "briefing": {
-  "title": "Ex-Forscher erheben Sicherheitsvorwürfe gegen OpenAI und Anthropic, EZB entscheidet heute",
-  "text": "Frühere Forscher von OpenAI und Anthropic werfen beiden Firmen unter Eid vor, Sicherheitsstandards unter Konkurrenzdruck aufgeweicht zu haben. Heute Mittag entscheidet die EZB über die erwartete dritte Zinserhöhung, während der EU-Gipfel Pablo Hernández de Cos zum künftigen EZB-Präsidenten ernannt hat. Im Commander-Markt schießen die Preise für Griselbrand nach dem Unban in die Höhe. Und bei der Darts-WM stehen alle vier bisher angetretenen Deutschen in Runde zwei.",
-  "points": [
-   {
-    "text": "Eidesstattliche Erklärungen: Ex-Forscher sagen, OpenAI und Anthropic hätten Sicherheitsregeln dem Wettbewerb geopfert.",
-    "article": "ki-sicherheit-vorwuerfe-ex-forscher"
-   },
-   {
-    "text": "EZB: Heute wird die dritte Zinserhöhung des Jahres erwartet, der DAX schloss erneut unter 25.000.",
-    "article": "ezb-entscheidung-heute-dax"
-   },
-   {
-    "text": "Griselbrand: Nach dem Commander-Unban hat sich der Preis vervielfacht.",
-    "article": "griselbrand-preis-explodiert"
-   },
-   {
-    "text": "Darts-WM: Springer siegt in der Verlängerung, Humphries und van Barneveld sind weiter.",
-    "article": "darts-wm-springer-humphries"
-   },
-   {
-    "text": "EU-Gipfel: Hernández de Cos folgt Lagarde, beim Haushalt gibt es noch keine Einigung.",
-    "article": "eu-gipfel-de-cos-ukraine"
-   }
+  "id": "2026-12-17-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2026-12-17T19:05:00+01:00",
+  "briefing": {
+    "title": "Anthropic und Arm bauen Agenten-Standard für Hardware aus, EZB erhöht auf 2,75 Prozent",
+    "text": "Anthropic, Arm und das Forschungszentrum HHMI Janelia erweitern den Model Hardware Standard, mit dem KI-Agenten Roboter, Sensoren und Maschinen steuern sollen. Die EZB hat den Einlagensatz wie erwartet auf 2,75 Prozent angehoben und signalisiert ein mögliches Ende der Erhöhungen. Für Linux-Admins ist „Dirty Wrap“ wichtig: eine Root-Lücke in nahezu jedem Kernel seit Version 4.20. Und Wizards hat den Fahrplan für das nächste Set Nauctis festgezurrt.",
+    "points": [
+      {
+        "text": "Model Hardware Standard: Anthropic und Arm wollen Agenten direkt auf Geräte-Chips bringen.",
+        "article": "anthropic-arm-model-hardware-standard"
+      },
+      {
+        "text": "EZB: Einlagensatz steigt auf 2,75 Prozent, Inflationsrisiken nun „ausgewogener“.",
+        "article": "ezb-erhoeht-auf-275"
+      },
+      {
+        "text": "Dirty Wrap: Root-Lücke im Kernel-TLS, Exploit öffentlich, Patches da.",
+        "article": "linux-dirty-wrap-root-luecke"
+      },
+      {
+        "text": "Nauctis: Prerelease Ende Januar, Release am 5. Februar, neue Mechanik „Dive“.",
+        "article": "mtg-nauctis-fahrplan"
+      },
+      {
+        "text": "Darts-WM: Mitfavorit Clayton ist raus – gute Nachricht für Martin Schindler.",
+        "article": "darts-wm-clayton-raus-schindler"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "anthropic-arm-model-hardware-standard",
+      "topic": "ki",
+      "kicker": "Anthropic",
+      "headline": "Anthropic und Arm erweitern Standard, damit KI-Agenten Roboter und Maschinen steuern",
+      "teaser": "Der Model Hardware Standard soll Agenten direkt mit Geräten verbinden – vom Temperatursensor bis zur Fabrikanlage. Eine Open-Source-Version ist geplant.",
+      "body": [
+        "Anthropic hat gemeinsam mit Arm und dem Forschungszentrum HHMI Janelia den Model Hardware Standard (MHS) ausgeweitet. Die Spezifikation soll es KI-Agenten ermöglichen, physische Geräte zu bedienen. Anthropic hatte MHS im August als Forschungsvorschau für ausgewählte Partner vorgestellt, damals noch mit Fokus auf wissenschaftliche Labore. Nun soll der Standard auch Robotik, Industrieautomatisierung und andere Anwendungen sogenannter physischer KI abdecken.",
+        "Arm steuert dafür „Device Connect“ bei: Bausteine, mit denen Geräte ihre Fähigkeiten beschreiben, sich im Netzwerk finden und koordinieren lassen und mit denen festgelegt wird, welche Aktionen ein Agent anfordern darf. Als Beispiel nennt Anthropic einen Temperatursensor, auf dessen Chip MHS direkt läuft, sodass ein Agent Messwerte ohne zwischengeschalteten Rechner abrufen kann.",
+        "MHS bleibt vorerst in der Forschungsvorschau. Die Partner prüfen den Standard technisch und bereiten eine Open-Source-Veröffentlichung vor, einen Termin gibt es noch nicht. Arm will in der ersten Hälfte 2027 weitere Details nennen."
+      ],
+      "keyPoints": [
+        "MHS soll Agenten direkt mit Hardware verbinden.",
+        "Arm liefert „Device Connect“ für Gerätebeschreibung und Rechte.",
+        "Ausweitung auf Robotik und Industrie, Open Source geplant.",
+        "Noch Forschungsvorschau, Details von Arm in H1 2027."
+      ],
+      "whyItMatters": "Nach MCP für Software-Tools versucht Anthropic hier dasselbe für Hardware – wenn sich das durchsetzt, könnten Claude-Agenten bald auch Geräte und Sensoren bedienen.",
+      "image": null,
+      "sources": [
+        {
+          "name": "Quartz",
+          "title": "Anthropic and Arm partner on a standard for AI to control devices",
+          "url": "https://qz.com/anthropic-arm-model-hardware-standard-ai-agents-physical-devices-121626"
+        },
+        {
+          "name": "Digital Today",
+          "title": "Anthropic, Arm expand cooperation on hardware standard for AI agents",
+          "url": "https://www.digitaltoday.co.kr/en/view/140812/anthropic-arm-expand-cooperation-on-model-hardware-standard-for-ai-agents"
+        },
+        {
+          "name": "StockAnalysis",
+          "title": "Arm joins Anthropic on standard for AI agents to run robots and factory machines",
+          "url": "https://stockanalysis.com/news/anthropic-arm-ai-agents-devices-standard/"
+        }
+      ],
+      "publishedAt": "2026-12-16T18:00:00Z",
+      "relevance": 92,
+      "size": "hero"
+    },
+    {
+      "id": "ezb-erhoeht-auf-275",
+      "topic": "neues-thema-y5x",
+      "kicker": "EZB",
+      "headline": "EZB erhöht Einlagensatz auf 2,75 Prozent – und deutet ein Ende der Erhöhungen an",
+      "teaser": "Die dritte Zinserhöhung des Jahres kam wie erwartet. Der DAX hatte schon am Morgen die 25.000 Punkte zurückerobert.",
+      "body": [
+        "Die Europäische Zentralbank hat ihre Leitzinsen am Donnerstag wie erwartet um 0,25 Prozentpunkte angehoben. Der maßgebliche Einlagensatz steigt von 2,50 auf 2,75 Prozent, der Hauptrefinanzierungssatz auf 2,90 Prozent. Die neuen Sätze gelten ab dem 23. Dezember. Es ist die dritte Erhöhung in diesem Jahr.",
+        "Die Inflationsrisiken bezeichnete die EZB als nun „ausgewogener“ – Beobachter lesen das als Hinweis, dass der Zinsgipfel erreicht sein könnte. Für 2027 rechnet die Notenbank laut Berichten mit einer Inflation von 3,1 Prozent.",
+        "An der Börse war die Entscheidung eingepreist. Der DAX war mit rund einem Prozent Plus in den Tag gestartet und hatte die Marke von 25.000 Punkten zurückerobert, getragen von starken Halbleiterwerten in den USA. Gute Nachrichten kamen auch aus der Industrie mit mehr Aufträgen, und das ifo-Geschäftsklima stieg laut Tagesschau zum achten Mal in Folge auf den höchsten Stand seit Frühjahr 2023."
+      ],
+      "keyPoints": [
+        "Einlagensatz 2,75 %, Hauptrefinanzierungssatz 2,90 %, ab 23.12.",
+        "EZB: Inflationsrisiken „ausgewogener“.",
+        "DAX zurück über 25.000, ifo-Index steigt erneut."
+      ],
+      "whyItMatters": "Die wichtigste Finanznachricht der Woche: Höhere Zinsen für Tagesgeld, teurere Kredite – und womöglich das Ende des Zinsanstiegs.",
+      "image": {
+        "url": "https://images.tagesschau.de/image/a762ddb2-69f9-4ba8-8f9f-a2949cee9c1f/AAABocRzZwk/AAABnSSvrFg/16x9-big/boerse-550.jpg?width=1920",
+        "alt": "Kurstafel an der Frankfurter Börse",
+        "credit": "tagesschau"
+      },
+      "sources": [
+        {
+          "name": "cash-online",
+          "title": "EZB erhöht Leitzins zum dritten Mal: Einlagenzins steigt auf 2,75 Prozent",
+          "url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"
+        },
+        {
+          "name": "tagesschau",
+          "title": "Marktbericht: DAX startet über 25.000 Punkten",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html"
+        },
+        {
+          "name": "tagesschau",
+          "title": "Ifo-Index: Stimmung in der Wirtschaft steigt erneut leicht",
+          "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html"
+        }
+      ],
+      "publishedAt": "2026-12-17T13:15:00Z",
+      "relevance": 86,
+      "size": "large"
+    },
+    {
+      "id": "linux-dirty-wrap-root-luecke",
+      "topic": "tech",
+      "kicker": "Linux",
+      "headline": "„Dirty Wrap“: Root-Lücke steckt in fast acht Jahren Linux-Kerneln",
+      "teaser": "Ein Fehler im Kernel-TLS erlaubt lokalen Nutzern, sich Root-Rechte zu verschaffen. Ein Exploit ist öffentlich, Patches sind verfügbar.",
+      "body": [
+        "Unter dem Namen „Dirty Wrap“ (CVE-2026-145930) ist eine Lücke im Kernel-TLS-Code (kTLS) von Linux öffentlich geworden. Sie steckt seit Version 4.20 im Kernel, also seit fast acht Jahren. Ein lokaler Nutzer, der eine Datei nur lesen darf, kann deren zwischengespeicherte Kopie im Arbeitsspeicher überschreiben und sich so Root-Rechte verschaffen. Berichten zufolge funktionierte der veröffentlichte Exploit auf Standardinstallationen von Ubuntu, Debian, RHEL, Fedora, SUSE und Amazon Linux; auch Container-Ausbrüche sind möglich.",
+        "Korrigierte Kernel gibt es laut Berichten in den stabilen Zweigen, etwa 6.1.195, 6.6.165, 6.12.122 und 6.18.68. Bei Distributionen ist der Stand unterschiedlich, einige hatten zuletzt noch keinen fertigen Kernel. Auch ältere Distributionskernel können betroffen sein, wenn der Code zurückportiert wurde, etwa bei RHEL 8.10.",
+        "Bis zum Update empfehlen Fachleute, das Kernelmodul tls per modprobe-Regel zu blockieren. Ein einfacher Blacklist-Eintrag reicht nicht, weil andere Module tls als Abhängigkeit nachladen. Normales HTTPS ist davon nicht betroffen, nur die TLS-Auslagerung in den Kernel."
+      ],
+      "keyPoints": [
+        "CVE-2026-145930: lokale Rechteausweitung über kTLS.",
+        "Betroffen: Kernel ab 4.20, öffentlicher Exploit.",
+        "Fixes in stabilen Zweigen, Distributionen ziehen nach.",
+        "Notlösung: Modul tls blockieren."
+      ],
+      "whyItMatters": "Wenn du Linux-Server, CI-Runner oder Container betreibst, ist das ein Patch-Thema für heute – mehrere Nutzer auf einem System reichen als Angriffsfläche.",
+      "image": {
+        "url": "https://seclists.org/images/oss-sec-img.png",
+        "alt": "Logo der Mailingliste oss-security",
+        "credit": "oss-security"
+      },
+      "sources": [
+        {
+          "name": "oss-security",
+          "title": "Linux privilege escalation on every kernel from v4.20",
+          "url": "https://seclists.org/oss-sec/2026/q4/1214"
+        },
+        {
+          "name": "CUHK ITSC",
+          "title": "Linux Kernel TLS Local Privilege Escalation „Dirty Wrap“",
+          "url": "https://www.itsc.cuhk.edu.hk/all-it/information-security/information-security-alerts/linux-kernel-tls-ktls-local-privilege-escalation-vulnerability-dirty-wrapcve-2026-145930/"
+        },
+        {
+          "name": "Threat Landscape",
+          "title": "CVE-2026-145930: Dirty Wrap Linux kTLS Root Exploit",
+          "url": "https://threatlandscape.io/blog/dirty-wrap-cve-2026-145930-linux-ktls-privilege-escalation"
+        }
+      ],
+      "publishedAt": "2026-12-17T00:04:32Z",
+      "relevance": 84,
+      "size": "large"
+    },
+    {
+      "id": "mtg-nauctis-fahrplan",
+      "topic": "mtg",
+      "kicker": "Nauctis",
+      "headline": "Nauctis: The Sunken Realm – Termine, Set-Codes und die neue Mechanik „Dive“",
+      "teaser": "Das erste Set 2027 führt in die Tiefsee. Der Fahrplan steht, bei den Mechaniken ist vieles noch Spekulation.",
+      "body": [
+        "Mit Nauctis: The Sunken Realm startet Magic ins Jahr 2027. Laut Wizards beginnt die Geschichte am 4. Januar, die Standard-Rotation folgt am 29. Januar. Prerelease-Events laufen vom 29. Januar bis 4. Februar, auf MTG Arena erscheint das Set am 2. Februar, im Laden am 5. Februar. Die Set-Codes lauten NAU für das Hauptset und NAC für die Commander-Decks.",
+        "Offiziell vorgestellt sind die Mechaniken noch nicht. Bestätigt ist bislang vor allem eine neue Mechanik namens „Dive“, zu der Wizards noch keine Details genannt hat. Draftsim hat auf Basis früher Commander-Leaks sieben mögliche Mechaniken zusammengetragen; genannt werden unter anderem Descend, Fathomless Descent und Exhaust. Wann die vollständige Vorstellung kommt, ist noch offen."
+      ],
+      "keyPoints": [
+        "Prerelease 29.1.–4.2., Arena 2.2., Release 5.2.2027.",
+        "Set-Codes: NAU (Hauptset), NAC (Commander).",
+        "Neue Mechanik „Dive“, Details folgen."
+      ],
+      "whyItMatters": "Das nächste große Set mit Commander-Decks – die Termine kannst du dir jetzt schon für die Prerelease eintragen.",
+      "image": {
+        "url": "https://draftsim.com/wp-content/uploads/2026/12/Nauctis-Art-Illustration-by-Julie-Dillon-1.png",
+        "alt": "Illustration aus Nauctis: The Sunken Realm",
+        "credit": "Draftsim"
+      },
+      "sources": [
+        {
+          "name": "Draftsim",
+          "title": "All 7 Mechanics in Nauctis: The Sunken Realm Explained",
+          "url": "https://draftsim.com/mtg-nauctis-mechanics/"
+        },
+        {
+          "name": "Wizards of the Coast",
+          "title": "Collecting Nauctis: The Sunken Realm",
+          "url": "https://magic.wizards.com/en/news/feature/collecting-nauctis-the-sunken-realm"
+        },
+        {
+          "name": "The Managrove",
+          "title": "Nauctis MTG Set Guide",
+          "url": "https://themanagrove.com/articles/nauctis-the-sunken-realm"
+        }
+      ],
+      "publishedAt": "2026-12-16T15:28:43Z",
+      "relevance": 82,
+      "size": "large"
+    },
+    {
+      "id": "darts-wm-clayton-raus-schindler",
+      "topic": "darts",
+      "kicker": "Darts-WM",
+      "headline": "Mitfavorit Clayton scheitert an Debütant Hunt – Schindler könnte profitieren",
+      "teaser": "Die Nummer fünf der Setzliste ist schon in Runde eins raus. Für Martin Schindler öffnet sich damit sein Turnierast.",
+      "body": [
+        "Jonny Clayton ist bei der Darts-WM bereits in der ersten Runde ausgeschieden. Der an Position fünf gesetzte Waliser verlor 2:3 gegen den Debütanten Joe Hunt, der den Sieg mit seinem zweiten Matchdart auf die Doppel-16 perfekt machte. Dabei spielte Clayton mit 93,82 einen deutlich höheren Average als Hunt mit 87,45. Für Clayton war es das zweite WM-Aus in Runde eins seiner Karriere.",
+        "Martin Schindler, der am Freitag gegen Mario Vandenbogaerde ins Turnier startet, könnte davon laut WELT und Sport1 gleich doppelt profitieren: Mit Clayton fällt ein Favorit aus seinem Teil des Turnierbaums weg. Am Donnerstagabend steht zudem das WM-Debüt von Paul Krohne an, Sport1 zeigt die Abendsession im Free-TV."
+      ],
+      "keyPoints": [
+        "Hunt – Clayton 3:2, Nummer 5 raus.",
+        "Clayton mit höherem Average (93,82 zu 87,45).",
+        "Schindler startet am Freitag."
+      ],
+      "whyItMatters": "Schindlers Weg in der WM wird leichter – genau die Konstellation, die für die deutschen Spieler zählt.",
+      "image": null,
+      "sources": [
+        {
+          "name": "dartn.de",
+          "title": "Clayton scheitert an Hunt, Heta müht sich weiter",
+          "url": "https://www.dartn.de/news/dart-wm-2027-clayton-scheitert-an-hunt-heta-mueht-sich-weiter/"
+        },
+        {
+          "name": "SPORT1",
+          "title": "Darts-WM: Favoritensturz könnte Folgen für Martin Schindler haben",
+          "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-krachendes-aus-fuer-mitfavorit-clayton"
+        },
+        {
+          "name": "SPOX",
+          "title": "Sensation bei der Darts-WM! Mitfavorit Jonny Clayton erlebt Albtraum",
+          "url": "https://www.spox.com/darts/news/sensation-bei-der-darts-wm-mitfavorit-jonny-clayton-erlebt-albtraum/blta306dc43ae812f76"
+        }
+      ],
+      "publishedAt": "2026-12-15T23:38:22Z",
+      "relevance": 76,
+      "size": "normal"
+    },
+    {
+      "id": "gmail-gmailify-pop-ende",
+      "topic": "tech",
+      "kicker": "Gmail",
+      "headline": "Gmail streicht im Januar Gmailify und den POP-Abruf fremder Postfächer",
+      "teaser": "Wer externe Mailkonten über Gmail abruft, muss umstellen. „Senden als“ bleibt erhalten.",
+      "body": [
+        "Google entfernt zum Januar 2027 zwei Funktionen aus Gmail: Gmailify und den automatischen POP-Abruf externer Postfächer in der Webversion. Neue Nutzer können beide Funktionen schon jetzt nicht mehr aktivieren, für Bestandsnutzer enden sie im Januar. Die Option „Senden als“ für andere Adressen bleibt laut heise bestehen.",
+        "Wichtig: Betroffen ist nur der Abruf fremder Konten in Gmail. Das eigene Gmail-Postfach lässt sich weiterhin per POP oder IMAP mit Programmen wie Outlook oder Apple Mail abrufen. Als Ersatz empfehlen sich eine automatische Weiterleitung beim anderen Anbieter oder der IMAP-Zugang in der Gmail-App. Google hatte das Aus ursprünglich früher geplant und die Übergangsfrist verlängert."
+      ],
+      "keyPoints": [
+        "Gmailify und POP-Abruf enden im Januar 2027.",
+        "„Senden als“ bleibt.",
+        "Alternative: Weiterleitung oder IMAP."
+      ],
+      "whyItMatters": "Falls du alte Postfächer über Gmail einsammelst, solltest du die Weiterleitung jetzt einrichten statt im Januar.",
+      "image": {
+        "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/4/3/gmail-web-ed060fd9ac153204.jpeg",
+        "alt": "Gmail-Weboberfläche",
+        "credit": "heise online"
+      },
+      "sources": [
+        {
+          "name": "heise online",
+          "title": "Gmail: Google streicht Gmailify und POP-Abruf, „Senden als“ bleibt",
+          "url": "https://www.heise.de/news/Gmail-Google-streicht-Gmailify-und-POP-Abruf-Senden-als-bleibt-11563928.html"
+        },
+        {
+          "name": "BornCity",
+          "title": "Gmail: POP-Abruf und Gmailify im Web enden im Januar 2027",
+          "url": "https://borncity.com/news/gmail-pop-abruf-und-gmailify-im-web-enden-fuer-bestandsnutzer-im-januar-2027/"
+        }
+      ],
+      "publishedAt": "2026-12-17T08:42:00Z",
+      "relevance": 64,
+      "size": "normal"
+    },
+    {
+      "id": "kanada-c22-windscribe",
+      "topic": "tech",
+      "kicker": "Überwachung",
+      "headline": "Nach Überwachungsgesetz C-22: VPN-Anbieter Windscribe verlässt Kanada",
+      "teaser": "Das „Lawful Access“-Gesetz erlaubt Behörden weitreichende Anordnungen an Digitaldienste. Mehrere Anbieter hatten mit Wegzug gedroht.",
+      "body": [
+        "Der VPN-Anbieter Windscribe hat angekündigt, Kanada zu verlassen. Hintergrund ist das Gesetz C-22, der „Lawful Access Act“. Laut der Bürgerrechtsorganisation CCLA erlaubt es der Regierung, Digitaldiensten – von Messengern über Smart-Home-Geräte bis zu Laptops und Smartphones – anzuordnen, Überwachungsfunktionen in ihre Produkte einzubauen. Windscribe-Gründer hatten bereits vor dem Senat erklärt, das Unternehmen werde gehen, falls das Gesetz ohne grundlegende Änderungen verabschiedet wird.",
+        "Windscribe hat seinen rechtlichen Sitz in Kanada, ein Abschied bedeutet also den Umzug der Firma. Auch der Zensur-Umgehungsdienst Psiphon plant laut Berichten den Wegzug, Signal und andere VPN-Anbieter hatten ebenfalls gedroht. Windscribe betonte, an seinen Logging- und Datenschutzregeln ändere sich nichts."
+      ],
+      "keyPoints": [
+        "C-22 erlaubt Anordnungen zum Einbau von Überwachungsfunktionen.",
+        "Windscribe verlegt seinen Sitz aus Kanada.",
+        "Psiphon plant ebenfalls den Wegzug."
+      ],
+      "whyItMatters": "Ein Lehrstück, wie Überwachungsgesetze Entwickler und Dienste zum Standortwechsel zwingen – eine Debatte, die auch in der EU läuft.",
+      "image": {
+        "url": "https://windscribe.com/blog/content/images/size/w1200/2026/12/Thumbs-Up-Robot-with-Toronto-Skyline.png",
+        "alt": "Roboter-Maskottchen vor der Skyline von Toronto",
+        "credit": "Windscribe"
+      },
+      "sources": [
+        {
+          "name": "Windscribe",
+          "title": "Windscribe Is Leaving Canada",
+          "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/"
+        },
+        {
+          "name": "Global News",
+          "title": "Lawful access bill C-22: companies and services in Canada",
+          "url": "https://globalnews.ca/news/11886905/lawful-access-bill-c-22-companies-services-canada/"
+        },
+        {
+          "name": "Cybernews",
+          "title": "Canadian VPN joins Signal, NordVPN and Windscribe in threat to leave Canada",
+          "url": "https://cybernews.com/privacy/toronto-human-rights-vpn-psiphon-bill-c-22-quit-canada/"
+        }
+      ],
+      "publishedAt": "2026-12-16T22:05:48Z",
+      "relevance": 58,
+      "size": "normal"
+    },
+    {
+      "id": "trump-veto-epstein-gesetz",
+      "topic": "welt",
+      "kicker": "USA",
+      "headline": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+      "teaser": "Das Gesetz hatte beide Kammern mit überwältigender Mehrheit passiert. Der Kongress könnte das Veto mit Zweidrittelmehrheit kippen.",
+      "body": [
+        "US-Präsident Donald Trump hat sein Veto gegen ein Gesetz eingelegt, das die Aufarbeitung des Epstein-Skandals voranbringen sollte, berichtet die Tagesschau. Er stellt sich damit gegen den Kongress. Ein Veto ist ein seltener Vorgang und könnte den Druck auf Trump im Fall Epstein weiter erhöhen.",
+        "Das zweite Epstein-Transparenzgesetz hatte das Repräsentantenhaus mit 419 zu 4 Stimmen passiert, der Senat stimmte einstimmig zu. Es sollte Betroffenen, Generalstaatsanwälten der Bundesstaaten und Abgeordneten zusätzliche Wege eröffnen, gegen zurückgehaltene oder geschwärzte Akten des Justizministeriums vorzugehen. Trump hatte vorab gesagt, der Kongress habe „Besseres zu tun“. Beide Kammern können das Veto mit einer Zweidrittelmehrheit überstimmen."
+      ],
+      "keyPoints": [
+        "Veto gegen das zweite Epstein-Transparenzgesetz.",
+        "Repräsentantenhaus 419:4, Senat einstimmig.",
+        "Überstimmung mit Zweidrittelmehrheit möglich."
+      ],
+      "whyItMatters": "Angesichts der klaren Mehrheiten ist eine Überstimmung realistisch – das wäre eine seltene Niederlage für den Präsidenten.",
+      "image": {
+        "url": "https://images.tagesschau.de/image/a3c49117-8dea-4cab-a7b2-9b19befe60da/AAABoeoVFew/AAABnSSvrFg/16x9-big/trump-5448.jpg?width=1920",
+        "alt": "US-Präsident Donald Trump",
+        "credit": "tagesschau"
+      },
+      "sources": [
+        {
+          "name": "tagesschau",
+          "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+          "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html"
+        },
+        {
+          "name": "Spectrum News",
+          "title": "Trump and the Epstein Files Transparency Act II",
+          "url": "https://spectrumnews1.com/ky/louisville/politics/2026/12/04/trump-epstein-files-transparency-act-ii"
+        }
+      ],
+      "publishedAt": "2026-12-17T09:55:24Z",
+      "relevance": 66,
+      "size": "normal"
+    },
+    {
+      "id": "scheuer-urteil-falschaussage",
+      "topic": "welt",
+      "kicker": "Pkw-Maut",
+      "headline": "Ex-Minister Scheuer wegen Falschaussage zu Bewährungsstrafe verurteilt",
+      "teaser": "Das Landgericht Berlin sieht es als erwiesen an, dass Scheuer vor dem Maut-Untersuchungsausschuss die Unwahrheit gesagt hat.",
+      "body": [
+        "Das Landgericht Berlin hat den früheren Bundesverkehrsminister Andreas Scheuer wegen Falschaussage zu einer Bewährungsstrafe verurteilt. Nach Überzeugung des Gerichts machte er vor dem Untersuchungsausschuss zur gescheiterten Pkw-Maut unwahre Angaben. Die Staatsanwaltschaft hatte eine Geldstrafe von 54.000 Euro gefordert, die Verteidigung einen Freispruch. Scheuer hatte die Vorwürfe zurückgewiesen.",
+        "Hintergrund ist das Maut-Debakel: Der Europäische Gerichtshof hatte die Pkw-Maut 2019 gekippt, nachdem Scheuer die Betreiberverträge bereits unterschrieben hatte. Im Ausschuss ging es um seine Aussagen aus den Jahren 2020 und 2021 zu den Abläufen rund um die Mauteinführung. Ob das Urteil rechtskräftig wird, ist offen."
+      ],
+      "keyPoints": [
+        "Bewährungsstrafe wegen Falschaussage.",
+        "Anklage hatte 54.000 Euro Geldstrafe gefordert.",
+        "Urteil noch nicht rechtskräftig."
+      ],
+      "whyItMatters": "Ein seltener Fall, in dem ein Ex-Bundesminister für Aussagen vor einem Untersuchungsausschuss verurteilt wird.",
+      "image": {
+        "url": "https://images.tagesschau.de/image/b24bab9e-795f-4f01-8160-a17c2b74f501/AAABooNNsPQ/AAABnSSvrFg/16x9-big/scheuer-294.jpg?width=1920",
+        "alt": "Andreas Scheuer",
+        "credit": "tagesschau"
+      },
+      "sources": [
+        {
+          "name": "tagesschau",
+          "title": "Ex-Verkehrsminister Scheuer wegen Falschaussage verurteilt",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html"
+        },
+        {
+          "name": "Berliner Zeitung",
+          "title": "Staatsanwaltschaft fordert Geldstrafen im Scheuer-Maut-Prozess",
+          "url": "https://www.berliner-zeitung.de/article/staatsanwaltschaft-fordert-geldstrafen-im-scheuer-maut-prozess-10686773"
+        }
+      ],
+      "publishedAt": "2026-12-17T10:07:42Z",
+      "relevance": 62,
+      "size": "normal"
+    },
+    {
+      "id": "bundestag-mietrecht-reform",
+      "topic": "welt",
+      "kicker": "Mietrecht",
+      "headline": "Bundestag beschließt strengere Regeln für Indexmieten und möblierte Wohnungen",
+      "teaser": "Das Reformpaket soll Mieter besser schützen – auch bei Kurzzeitverträgen.",
+      "body": [
+        "Der Bundestag hat ein Reformpaket für mehr Mieterschutz beschlossen. Vorgesehen sind laut Tagesschau strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möblierter Wohnungen.",
+        "Nach dem Regierungsentwurf sollen Erhöhungen bei Indexmieten in Phasen hoher Inflation teilweise begrenzt werden, eine feste Obergrenze war zuvor fallen gelassen worden. Für möblierte Wohnungen soll es erstmals eine klare Berechnungsgrundlage für Möblierungszuschläge geben, damit die Mietpreisbremse nicht umgangen wird. Kurzzeitverträge sollen auf sechs Monate begrenzt werden, in Ausnahmen auf acht. Ob der Bundestag am Entwurf noch Details geändert hat, geht aus den bisherigen Berichten nicht hervor."
+      ],
+      "keyPoints": [
+        "Indexmieten: Begrenzung bei hoher Inflation.",
+        "Möblierungszuschläge mit fester Berechnungsgrundlage.",
+        "Kurzzeitverträge laut Entwurf maximal sechs Monate."
+      ],
+      "whyItMatters": "Betrifft fast jeden Mieter mit Index- oder möbliertem Vertrag – und damit einen großen Teil der Großstadtmieten.",
+      "image": {
+        "url": "https://images.tagesschau.de/image/23532157-00ca-4295-bdf0-aae2046a9571/AAABooLG8kQ/AAABnSSvrFg/16x9-big/miethaeuser-neubauten-100.jpg?width=1920",
+        "alt": "Neubauten mit Mietwohnungen",
+        "credit": "tagesschau"
+      },
+      "sources": [
+        {
+          "name": "tagesschau",
+          "title": "Bundestag verschärft Mietrecht",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html"
+        },
+        {
+          "name": "Bundesregierung",
+          "title": "Besserer Schutz für Mieterinnen und Mieter",
+          "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/besserer-schutz-im-mietrecht-2426570"
+        }
+      ],
+      "publishedAt": "2026-12-17T09:37:40Z",
+      "relevance": 58,
+      "size": "normal"
+    },
+    {
+      "id": "mtg-hexproof-erklaert",
+      "topic": "mtg",
+      "kicker": "Regelwissen",
+      "headline": "Hexproof erklärt: Regeln, Geschichte und die besten Karten",
+      "teaser": "Draftsim widmet einem der bekanntesten Schlüsselwörter einen ausführlichen Überblick.",
+      "body": [
+        "Hexproof gehört zu den bekanntesten Schlüsselwörtern in Magic: Ein bleibendes Objekt mit Hexproof kann nicht zum Ziel von Zaubersprüchen oder Fähigkeiten gegnerischer Spieler werden. Draftsim erklärt in einem neuen Überblick die Regeln, die Entstehungsgeschichte des Begriffs und stellt die stärksten Karten mit dem Schlüsselwort vor.",
+        "Für Commander ist das Thema besonders relevant: In Voltron-Strategien schützt Hexproof den eigenen Commander vor gezielter Entfernung, während Gegner auf Massenvernichtung oder Opferzwang ausweichen müssen. Wer Decks für die neuen Brackets umbaut, findet dort Anregungen für Schutzoptionen."
+      ],
+      "keyPoints": [
+        "Hexproof: kein Ziel für gegnerische Sprüche und Fähigkeiten.",
+        "Überblick zu Regeln, Geschichte und Top-Karten.",
+        "Wichtig für Voltron-Commander."
+      ],
+      "whyItMatters": "Praktisches Regelwissen für deinen Deckbau – vor allem, wenn du Commander mit Ausrüstung oder Auren spielst.",
+      "image": {
+        "url": "https://draftsim.com/wp-content/uploads/2024/09/Tamiyos-Safekeeping-Illustration-by-Aurore-Folny.png",
+        "alt": "Kartenillustration von Tamiyo's Safekeeping",
+        "credit": "Draftsim"
+      },
+      "sources": [
+        {
+          "name": "Draftsim",
+          "title": "Hexproof in MTG: Rules, History, and Best Cards",
+          "url": "https://draftsim.com/mtg-hexproof/"
+        }
+      ],
+      "publishedAt": "2026-12-16T09:28:00Z",
+      "relevance": 52,
+      "size": "normal"
+    }
+  ],
+  "quickHits": [
+    {
+      "topic": "ki",
+      "text": "Google muss laut Tagesschau eine Milliarde Dollar zahlen, weil es KI-Funktionen in seine Suche für US-Schulen integriert hat.",
+      "source": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/google-milliardenstrafe-ki-schulcomputer-100.html"
+    },
+    {
+      "topic": "tech",
+      "text": "Redis bestätigt einen Sicherheitsvorfall: Angreifer erbeuteten 8,4 MB Backups aus 26 Kundendatenbanken.",
+      "source": "Redis",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+    },
+    {
+      "topic": "tech",
+      "text": "Das PHP-Team kündigt ein kritisches Sicherheitsupdate an – Admins sollten sich auf einen schnellen Patch einstellen.",
+      "source": "php.net",
+      "url": "https://www.php.net/archive/2026.php"
+    },
+    {
+      "topic": "mtg",
+      "text": "Regel-Auffrischung: Draftsim erklärt die Mechanik Madness samt den besten Karten.",
+      "source": "Draftsim",
+      "url": "https://draftsim.com/madness-mtg/"
+    },
+    {
+      "topic": "games",
+      "text": "Microsoft verdoppelt den Abopreis, um Solitär werbefrei zu spielen – mit mehreren Geräten wird es besonders teuer.",
+      "source": "t3n",
+      "url": "https://t3n.de/news/solitaer-teurer-microsoft-verdoppelt-abopreis-1779048/"
+    },
+    {
+      "topic": "welt",
+      "text": "Manuela Schwesig stellt sich als voraussichtliche SPD-Chefin hinter Koalition und Kanzler Merz und kritisiert öffentlich ausgetragene Debatten.",
+      "source": "tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html"
+    },
+    {
+      "topic": "welt",
+      "text": "Ende 2025 waren in Deutschland rund 6,4 Millionen Menschen pflegebedürftig – mehr als doppelt so viele wie 2015.",
+      "source": "tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/pflegebeduerftige-anzahl-gestiegen-100.html"
+    },
+    {
+      "topic": "sport",
+      "text": "Am Freitag empfängt der FC Bayern im letzten Heimspiel des Jahres Werder Bremen – mit neuen Personalsorgen.",
+      "source": "kicker",
+      "url": "https://www.kicker.de/neue-bayern-sorgen-vor-bremen-es-gibt-wieder-ein-paar-fragezeichen-1281890/artikel"
+    }
   ]
- },
- "articles": [
-  {
-   "id": "ki-sicherheit-vorwuerfe-ex-forscher",
-   "topic": "ki",
-   "kicker": "KI-Sicherheit",
-   "headline": "Ex-Forscher: OpenAI und Anthropic haben Sicherheitsstandards dem Wettbewerb geopfert",
-   "teaser": "In eidesstattlichen Erklärungen für eine Klage mehrerer US-Bundesstaaten schildern frühere Mitarbeiter, wie Konkurrenzdruck und Aktienanteile Sicherheitsprozesse beeinflusst haben sollen.",
-   "body": [
-    "Mehrere frühere Forscher von OpenAI und Anthropic erheben in eidesstattlichen Erklärungen schwere Vorwürfe gegen ihre ehemaligen Arbeitgeber. Die Aussagen wurden in einem Verfahren mehrerer US-Bundesstaaten eingereicht und laut TechCrunch bekannt. Der Kern: Kommerzieller Druck, finanzielle Anreize der Beschäftigten und der harte Wettbewerb hätten die Fähigkeit der Firmen untergraben, ihre eigenen Sicherheitsregeln durchzusetzen. Es handelt sich um Vorwürfe, nicht um gerichtliche Feststellungen.",
-    "Zu Anthropic sagt Mrinank Sharma, früher Leiter eines Teams für Sicherheitsforschung, das Unternehmen habe seine Sicherheitsvorgaben rund eine Woche vor dem Start von Claude Opus 4 im Mai 2025 geändert. Zudem schreibt er, viele Beschäftigte hielten Aktienanteile, deren Wert davon abhänge, dass Anthropic an der Spitze bleibe. Berichte erinnern auch daran, dass Anthropic seine Responsible Scaling Policy im Februar überarbeitet und dabei das Verhalten der Konkurrenz stärker berücksichtigt hat.",
-    "Zu OpenAI sagt Jasmine Wang, die im Oktober entlassen wurde, Teams hätten die Sicherheitsnachweise für eigene Modellstarts selbst abgesegnet. Tomek Korbak schildert, Sicherheitsforscher hätten teils bereits gefallene Startentscheidungen nachträglich begründen sollen. Eine Stellungnahme der Unternehmen zu den einzelnen Aussagen lag den Berichten zufolge nicht vor."
-   ],
-   "keyPoints": [
-    "Eidesstattliche Erklärungen früherer Forscher in einer Klage mehrerer US-Bundesstaaten.",
-    "Anthropic: Sicherheitsvorgaben angeblich kurz vor dem Start von Claude Opus 4 geändert.",
-    "OpenAI: Startteams sollen eigene Sicherheitsnachweise genehmigt haben.",
-    "Es sind Vorwürfe, keine Feststellungen eines Gerichts."
-   ],
-   "whyItMatters": "Du nutzt Claude täglich und verfolgst Anthropic genau – die Aussagen zielen auf den Kern dessen, womit Anthropic sich von der Konkurrenz abheben will: verlässliche Sicherheit.",
-   "image": {
-    "url": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
-    "alt": "Sam Altman und Dario Amodei im geteilten Bild",
-    "credit": "TechCrunch"
-   },
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-    },
-    {
-     "name": "Digital Today",
-     "title": "OpenAI, Anthropic accused by former researchers of lowering safety standards",
-     "url": "https://www.digitaltoday.co.kr/en/view/140754/openai-anthropic-accused-by-former-researchers-of-lowering-safety-standards-to-race-model-releases"
-    }
-   ],
-   "publishedAt": "2026-12-17T00:21:58Z",
-   "relevance": 95,
-   "size": "hero"
-  },
-  {
-   "id": "ezb-entscheidung-heute-dax",
-   "topic": "neues-thema-y5x",
-   "kicker": "Börse",
-   "headline": "EZB entscheidet heute über dritte Zinserhöhung – DAX-Jahresplus schmilzt auf 1,4 Prozent",
-   "teaser": "Ökonomen erwarten einen Einlagensatz von 2,75 Prozent. Der DAX schloss erneut unter 25.000 Punkten, die Wall Street drehte dagegen ins Plus.",
-   "body": [
-    "Am Donnerstag gibt die Europäische Zentralbank ihre letzte Zinsentscheidung des Jahres bekannt. In einer Reuters-Umfrage rechnen alle befragten Ökonomen mit einer Anhebung des Einlagensatzes auf 2,75 Prozent, es wäre die dritte Erhöhung 2026. Die Pressekonferenz ist für 14:15 Uhr angesetzt. Spannend wird vor allem, ob die Notenbank weitere Schritte andeutet; eine Mehrheit der Ökonomen sieht bei 2,75 Prozent den Gipfel.",
-    "Der DAX schloss am Mittwoch erneut unter der Marke von 25.000 Punkten, belastet von schwächeren Einkaufsmanagerindizes. Laut WirtschaftsWoche ist das Jahresplus des Leitindex damit auf 1,4 Prozent zusammengeschmolzen. Größter Verlierer war laut Handelsblatt ein Rüstungswert.",
-    "In New York schlossen die Börsen dagegen im Plus, angeführt von Tech-Aktien. Micron legte nach einer erweiterten Partnerschaft mit Apple für in den USA gefertigte Speicherchips zu. Die Sorge vor steigenden Zinsen bleibt aber auch dort präsent."
-   ],
-   "keyPoints": [
-    "EZB-Entscheidung heute, erwartet: Einlagensatz 2,75 Prozent.",
-    "DAX schließt erneut unter 25.000, Jahresplus nur noch 1,4 Prozent.",
-    "Wall Street im Plus, Micron steigt nach Apple-Deal."
-   ],
-   "whyItMatters": "Der wichtigste Termin für dein Finanzen-Thema heute – die Zinsentscheidung prägt die Stimmung bis zum Jahresende.",
-   "image": {
-    "url": "https://images.handelsblatt.com/bckzfpdOn42n/cover/900/506/0/1/0/0/0.5/0.5/graph-aktienkurs-aktienchart-dax-online-dax-bericht.jpg",
-    "alt": "DAX-Kurschart",
-    "credit": "Handelsblatt"
-   },
-   "sources": [
-    {
-     "name": "Handelsblatt",
-     "title": "Dax schließt erneut unter 25.000 Punkten",
-     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100278181.html"
-    },
-    {
-     "name": "Handelsblatt",
-     "title": "US-Börsen schließen im Plus – Apple-Deal lässt Micron-Aktien steigen",
-     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-apple-deal-laesst-micron-aktien-steigen/100278287.html"
-    },
-    {
-     "name": "cash-online",
-     "title": "Warum die EZB trotz sinkender Inflation die Zinsen weiter anheben dürfte",
-     "url": "https://www.cash-online.de/a/warum-die-ezb-trotz-sinkender-inflation-die-zinsen-weiter-anheben-duerfte-733277/"
-    }
-   ],
-   "publishedAt": "2026-12-16T17:09:51Z",
-   "relevance": 82,
-   "size": "large"
-  },
-  {
-   "id": "griselbrand-preis-explodiert",
-   "topic": "mtg",
-   "kicker": "Kartenpreise",
-   "headline": "Nach dem Unban: Griselbrand-Preis schießt um mehr als 500 Prozent nach oben",
-   "teaser": "Griselbrand und Sylvan Primordial sind seit Montag wieder im Commander erlaubt. Der Markt hat sofort reagiert.",
-   "body": [
-    "Seit dem Commander-Update vom 14. Dezember sind Griselbrand und Sylvan Primordial wieder legal – und ihre Preise sind laut Draftsim regelrecht explodiert. Griselbrand legte demnach um 557 Prozent zu. Andere Berichte nennen für die Karte Preise von rund 54 bis 65 Dollar, je nach Händler und Zeitpunkt. Sylvan Primordial, das zuvor für ein bis zwei Dollar zu haben war, wird inzwischen ab etwa 20 Dollar gehandelt.",
-    "Günstige Exemplare sind laut Händlern schwer zu finden. Wie sich der Preis langfristig entwickelt, hängt nach Einschätzung von Kommentatoren davon ab, wie gut Griselbrand in Commander tatsächlich abschneidet. Da beide Karten direkt auf der Game-Changer-Liste gelandet sind, dürften sie vor allem in höheren Brackets auftauchen. Wizards selbst nannte Griselbrand laut Berichten den bisher riskantesten Unban."
-   ],
-   "keyPoints": [
-    "Griselbrand: Preisplus von 557 Prozent laut Draftsim.",
-    "Sylvan Primordial: von 1–2 Dollar auf rund 20 Dollar.",
-    "Beide Karten sind Game Changer."
-   ],
-   "whyItMatters": "Falls du Griselbrand für ein Deck brauchst oder alte Exemplare besitzt: Der Markt ist gerade überhitzt – Kaufen oder Verkaufen will gut überlegt sein.",
-   "image": {
-    "url": "https://draftsim.com/wp-content/uploads/2026/12/Griselbrand-Illustration-by-ZIUK.png",
-    "alt": "Kartenillustration von Griselbrand",
-    "credit": "Draftsim"
-   },
-   "sources": [
-    {
-     "name": "Draftsim",
-     "title": "Griselbrand Spikes 557% in Wake of Commander Unbanning",
-     "url": "https://draftsim.com/mtg-griselbrand-unban-price-spike/"
-    },
-    {
-     "name": "MTG Rocks",
-     "title": "MTG Griselbrand price spike",
-     "url": "https://mtgrocks.com/mtg-griselbrand-price-spike/"
-    },
-    {
-     "name": "MTG Rocks",
-     "title": "Sylvan Primordial price spike",
-     "url": "https://mtgrocks.com/sylvan-primordial-price-spike/"
-    }
-   ],
-   "publishedAt": "2026-12-16T15:22:58Z",
-   "relevance": 86,
-   "size": "large"
-  },
-  {
-   "id": "darts-wm-springer-humphries",
-   "topic": "darts",
-   "kicker": "Darts-WM",
-   "headline": "Springer gewinnt in der Verlängerung – vier Deutsche, vier Siege",
-   "teaser": "Niko Springer holt im dritten WM-Anlauf seinen ersten Sieg. Luke Humphries und Raymond van Barneveld sind ebenfalls weiter.",
-   "body": [
-    "Niko Springer hat bei seiner dritten WM-Teilnahme endlich das erste Spiel gewonnen. Gegen den Engländer Tom Bissell tat sich die deutsche Nummer zwei lange schwer, erzwang nach dem 2:2 mit mehreren 180ern die Entscheidung und gewann in der Verlängerung mit einem Wurf auf die Doppel-20 mit 3:2. Damit haben alle vier Deutschen, die bisher angetreten sind, ihr Auftaktspiel gewonnen.",
-    "Luke Humphries ließ beim 3:0 gegen seinen Landsmann Owen Bates nichts anbrennen. Sein Gegner in Runde zwei wird der Sieger aus Bradley Brooks gegen den Deutschen Paul Krohne. Auch Raymond van Barneveld steht in Runde zwei; der Niederländer ist inzwischen alleiniger Rekordhalter für die meisten WM-Teilnahmen. Ausgeschieden ist dagegen der Kenianer David Munyua."
-   ],
-   "keyPoints": [
-    "Springer – Bissell 3:2 nach Verlängerung.",
-    "Bisher vier deutsche Siege in vier Spielen.",
-    "Humphries – Bates 3:0, van Barneveld weiter."
-   ],
-   "whyItMatters": "Für die deutschen Spieler läuft die WM bisher makellos – genau die Geschichte, die du verfolgst.",
-   "image": {
-    "url": "https://bmg-images.forward-publishing.io/2026/12/17/d4712da1-69bf-4245-b8c1-d5131d4e0437.jpeg?rect=0%2C107%2C2048%2C1152&w=1024",
-    "alt": "Springer gewinnt in der Verlängerung – vier Deutsche, vier Siege",
-    "credit": "Volksstimme (dpa)"
-   },
-   "sources": [
-    {
-     "name": "Volksstimme (dpa)",
-     "title": "Im dritten Anlauf: Springer bei Darts-WM eine Runde weiter",
-     "url": "https://www.volksstimme.de/sport/im-dritten-anlauf-springer-bei-darts-wm-eine-runde-weiter-4375342"
-    },
-    {
-     "name": "kicker",
-     "title": "Humphries und van Barneveld weiter – Munyua raus",
-     "url": "https://www.kicker.at/humphries-und-van-barneveld-weiter-munyua-raus-1281837/artikel"
-    },
-    {
-     "name": "ran",
-     "title": "Mit Mühe! Springer erreicht zweite Runde",
-     "url": "https://ran.joyn.de/sports/darts/darts-wm/darts-wm2027-mit-muehe-niko-springer-erreicht-die-zweite-runde-sensations-aus-von-josh-rock-233440"
-    }
-   ],
-   "publishedAt": "2026-12-16T23:30:00Z",
-   "relevance": 84,
-   "size": "large"
-  },
-  {
-   "id": "darts-krohne-brooks-heute",
-   "topic": "darts",
-   "kicker": "Darts-WM",
-   "headline": "WM-Debüt für Paul Krohne: Heute wartet Bradley Brooks, danach womöglich Humphries",
-   "teaser": "Der Münsteraner geht als klarer Außenseiter in sein erstes WM-Spiel. Am Freitag steigt dann Martin Schindler ein.",
-   "body": [
-    "Paul Krohne bestreitet am Donnerstagabend sein erstes Spiel bei einer PDC-Weltmeisterschaft. Der Münsteraner hatte sich über die Europe Super League qualifiziert und trifft in Runde eins auf den Engländer Bradley Brooks. Sport1 zeigt das Spiel im Free-TV; ein Vorbericht nennt rund 20:15 Uhr als Beginn, eine andere Übersicht führt die Partie erst am Freitag – den genauen Termin sollte man kurz vorher prüfen.",
-    "Auf dem Papier ist Krohne Außenseiter: Brooks, Jugend-Weltmeister von 2020, steht auf Rang 52 der Weltrangliste, Krohne auf Rang 145. Der Sieger trifft in Runde zwei auf Luke Humphries. Am Freitag folgt Martin Schindler gegen Mario Vandenbogaerde, am Samstag das deutsche Duell zwischen Ricardo Pietreczko und Daniel Klose."
-   ],
-   "keyPoints": [
-    "Krohne – Brooks, Sport1 im Free-TV.",
-    "Weltrangliste: Brooks 52, Krohne 145.",
-    "Sieger trifft auf Luke Humphries."
-   ],
-   "whyItMatters": "Der nächste deutsche Auftritt im Ally Pally – und bei einem Sieg gleich ein Duell mit einem Ex-Weltmeister.",
-   "image": {
-    "url": "https://reshape.sport1.de/c/t/a26e560d-6e70-471e-834d-afcef8e7c6f5/1290x726",
-    "alt": "WM-Debüt für Paul Krohne: Heute wartet Bradley Brooks, danach womöglich Humphries",
-    "credit": "SPORT1"
-   },
-   "sources": [
-    {
-     "name": "MS-Aktuell",
-     "title": "Münsteraner Paul Krohne vor dem größten Auftritt seiner Darts-Karriere",
-     "url": "https://ms-aktuell.de/muenster/paul-krohne-darts-wm-muenster/"
-    },
-    {
-     "name": "SPORT1",
-     "title": "Darts-WM: Humphries gnadenlos – deutscher Gegner möglich",
-     "url": "https://wp.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-humphries-und-van-barneveld-weiter-munyua-raus"
-    }
-   ],
-   "publishedAt": "2026-12-16T23:00:00Z",
-   "relevance": 72,
-   "size": "normal"
-  },
-  {
-   "id": "openai-agenten-einfacher",
-   "topic": "ki",
-   "kicker": "OpenAI",
-   "headline": "OpenAI will 2027 vor allem eines: Agenten einfacher machen",
-   "teaser": "Produktchef Thibault Sottiaux will möglichst viele ChatGPT-Funktionen in einer Oberfläche bündeln.",
-   "body": [
-    "Nach Jahren, in denen die Branche Agenten erst erdacht, dann erprobt und schließlich ausgerollt hat, soll 2027 bei OpenAI im Zeichen der Vereinfachung stehen. Das sagte Thibault Sottiaux, bei OpenAI für Kernprodukte und Plattformen zuständig, im Interview mit The Verge. Ziel sei, Agenten für möglichst viele Menschen so einfach wie möglich nutzbar zu machen.",
-    "Dafür sollen möglichst viele ChatGPT-Funktionen in einer einzigen Oberfläche aufgehen; zuletzt wurden ChatGPT und ChatGPT Work zusammengeführt. Als typische Aufgaben nennt OpenAI E-Mails bearbeiten, Essen bestellen, Reisen buchen und einkaufen. Sottiaux vergleicht das mit der KI-Suche, die anfangs ein eigenes Feature war und später Teil des Hauptprodukts wurde. „Man muss Arbeit nicht übermäßig kompliziert machen, um viel Nutzen zu stiften“, wird er zitiert."
-   ],
-   "keyPoints": [
-    "OpenAI erklärt 2027 zum Jahr der einfacheren Agenten.",
-    "ChatGPT-Funktionen sollen in einer Oberfläche aufgehen.",
-    "ChatGPT und ChatGPT Work wurden bereits zusammengeführt."
-   ],
-   "whyItMatters": "Die Richtung des wichtigsten Claude-Konkurrenten: weniger Einzelprodukte, mehr ein Agent für alles.",
-   "image": {
-    "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "alt": "OpenAI-Logo",
-    "credit": "The Verge"
-   },
-   "sources": [
-    {
-     "name": "The Verge",
-     "title": "OpenAI thinks AI agents need to get simpler",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
-    },
-    {
-     "name": "Digital Today",
-     "title": "OpenAI sets simplification as core of 2027 AI agent strategy",
-     "url": "https://www.digitaltoday.co.kr/en/view/140644/openai-sets-simplification-as-core-of-2027-ai-agent-strategy-with-chatgpt-for-everyday-tasks"
-    }
-   ],
-   "publishedAt": "2026-12-16T16:33:19Z",
-   "relevance": 78,
-   "size": "normal"
-  },
-  {
-   "id": "eu-gipfel-de-cos-ukraine",
-   "topic": "welt",
-   "kicker": "EU-Gipfel",
-   "headline": "EU-Gipfel ernennt Hernández de Cos zum EZB-Chef – beim Haushalt keine Einigung",
-   "teaser": "Der Spanier folgt im Februar auf Christine Lagarde. Die Beitrittsgespräche mit der Ukraine sollen vorankommen, Geldfragen bleiben offen.",
-   "body": [
-    "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos endgültig zum nächsten Präsidenten der Europäischen Zentralbank ernannt. Der 55-jährige Spanier, bisher Chef der Bank für Internationalen Zahlungsausgleich in Basel und von 2018 bis 2024 Gouverneur der spanischen Notenbank, wird der erste Spanier an der EZB-Spitze. Christine Lagarde verlässt die Notenbank laut Berichten am 7. Februar 2027, deutlich vor dem regulären Ende ihrer Amtszeit.",
-    "Inhaltlich sprach sich der Gipfel trotz Kritik an schleppenden Reformen dafür aus, die Beitrittsverhandlungen mit der Ukraine voranzutreiben. Beim Haushalt gibt es dagegen noch keine Einigung. Bereits vorab war berichtet worden, dass Entscheidungen über den langfristigen EU-Haushalt und die Ukraine-Finanzierung für 2027 auf Januar vertagt werden."
-   ],
-   "keyPoints": [
-    "Hernández de Cos wird EZB-Präsident, Lagarde geht im Februar.",
-    "Ukraine-Beitrittsgespräche sollen vorankommen.",
-    "Haushalt und Ukraine-Finanzierung 2027: keine Einigung."
-   ],
-   "whyItMatters": "Der neue EZB-Chef prägt ab 2027 die Zinspolitik – relevant für dein Finanzen-Thema weit über die heutige Entscheidung hinaus.",
-   "image": {
-    "url": "https://images.tagesschau.de/image/73caf244-5f2a-458f-9fd0-9be76a3603d5/AAABohxA2Y0/AAABnSSvrFg/16x9-big/de-cos-106.jpg?width=1920",
-    "alt": "Pablo Hernández de Cos",
-    "credit": "tagesschau"
-   },
-   "sources": [
-    {
-     "name": "tagesschau",
-     "title": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html"
-    },
-    {
-     "name": "Handelsblatt",
-     "title": "EU-Gipfel will Beitrittsverhandlung mit Ukraine voranbringen",
-     "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-eu-gipfel-will-beitrittsverhandlung-mit-ukraine-voranbringen/100278456.html"
-    },
-    {
-     "name": "ZDFheute",
-     "title": "Spanier Hernández de Cos wird Nachfolger von EZB-Chefin Lagarde",
-     "url": "https://zdfheute.de/wirtschaft/ezb-chef-lagarde-nachfolge-de-cos-100.html"
-    }
-   ],
-   "publishedAt": "2026-12-16T23:29:23Z",
-   "relevance": 74,
-   "size": "normal"
-  },
-  {
-   "id": "guterres-abschied-kritik",
-   "topic": "welt",
-   "kicker": "Vereinte Nationen",
-   "headline": "Guterres verabschiedet sich mit Kritik an USA und Russland – Nachfolge weiter offen",
-   "teaser": "Nach zehn Jahren an der UN-Spitze zeigt sich der Generalsekretär „zutiefst besorgt“. Der Sicherheitsrat findet keinen Nachfolger.",
-   "body": [
-    "Zum Ende seiner zehnjährigen Amtszeit hat UN-Generalsekretär António Guterres Kritik an den USA und Russland geübt und sich „zutiefst besorgt“ über den Zustand der Welt geäußert. Zugleich verteidigte er sich gegen Kritiker, die ihm vorwerfen, die UN seien in den großen Kriegen machtlos geblieben. In einem Interview mit AP nannte er die wachsende Spaltung der Großmächte das größte Hindernis für Frieden.",
-    "Seine Amtszeit endet am 31. Dezember, doch der Sicherheitsrat ist sich über die Nachfolge weiter uneinig. Jedes der fünf ständigen Mitglieder kann Kandidaten per Veto blockieren. Schon in seiner Abschiedsrede vor der Generalversammlung hatte Guterres zu Regeln für Künstliche Intelligenz und zu Reformen der Vereinten Nationen aufgerufen."
-   ],
-   "keyPoints": [
-    "Guterres kritisiert zum Abschied USA und Russland.",
-    "Amtszeit endet am 31. Dezember.",
-    "Sicherheitsrat uneinig über die Nachfolge."
-   ],
-   "whyItMatters": "Wer die UN ab Januar führt, ist ungeklärt – ein Zeichen dafür, wie blockiert die internationale Diplomatie gerade ist.",
-   "image": {
-    "url": "https://images.tagesschau.de/image/5d0436ff-432f-49cc-91e6-5fea85ce10f1/AAABooFj0Pg/AAABnSSvrFg/16x9-big/guterres-372.jpg?width=1920",
-    "alt": "UN-Generalsekretär António Guterres",
-    "credit": "tagesschau"
-   },
-   "sources": [
-    {
-     "name": "tagesschau",
-     "title": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
-     "url": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html"
-    },
-    {
-     "name": "tagesschau",
-     "title": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
-     "url": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html"
-    },
-    {
-     "name": "CTV News (AP)",
-     "title": "Deepening division of major powers is the greatest obstacle to peace",
-     "url": "https://www.ctvnews.ca/world/article/deepening-division-of-major-powers-is-the-greatest-obstacle-to-peace-departing-un-chief/"
-    }
-   ],
-   "publishedAt": "2026-12-17T00:40:22Z",
-   "relevance": 62,
-   "size": "normal"
-  },
-  {
-   "id": "copilot-evals-skills-testen",
-   "topic": "tech",
-   "kicker": "GitHub",
-   "headline": "Copilot Evals: GitHub zeigt, wie man eigene Skills und Agenten systematisch testet",
-   "teaser": "Mit Evals lässt sich prüfen, ob Anpassungen an Prompts, Skills oder MCP-Tools Copilot wirklich besser machen.",
-   "body": [
-    "GitHub hat eine Schritt-für-Schritt-Anleitung veröffentlicht, wie Entwickler mit Evals ihre Copilot-Skills verbessern. Das Werkzeug Copilot Evals ist seit November in einer öffentlichen Vorschau und beantwortet eine Frage, die mit jedem neuen Modell wiederkommt: Funktionieren meine Skills, Agenten und MCP-Tools noch so gut wie gedacht?",
-    "Das Prinzip: Man legt eine Eval an, führt sie aus und vergleicht die Ergebnisse vor und nach einer Änderung. Als Engine dient das lokale Eval-Werkzeug Vally. Copilot Evals gibt es als Erweiterung für VS Code, als Plugin für die Copilot CLI und in der Copilot-App, für die Pläne Individual, Business und Enterprise. Laut Drittanleitungen schlägt Copilot passende Testfälle vor, indem es den jeweiligen Skill liest."
-   ],
-   "keyPoints": [
-    "Copilot Evals in öffentlicher Vorschau seit November.",
-    "Vergleich vor und nach Änderungen an Skills, Agenten, MCP-Tools.",
-    "Verfügbar in VS Code, Copilot CLI und Copilot-App."
-   ],
-   "whyItMatters": "Das gleiche Problem kennst du von Claude Code: Skills und Prompts systematisch zu testen statt nach Gefühl – der Ansatz lässt sich übertragen.",
-   "image": {
-    "url": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png",
-    "alt": "Titelgrafik des GitHub-Blogbeitrags",
-    "credit": "GitHub Blog"
-   },
-   "sources": [
-    {
-     "name": "GitHub Blog",
-     "title": "How to use evals to make GitHub Copilot more effective",
-     "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
-    },
-    {
-     "name": "GitHub Changelog",
-     "title": "GitHub Copilot Evals is now in public preview",
-     "url": "https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview"
-    }
-   ],
-   "publishedAt": "2026-12-16T17:31:44Z",
-   "relevance": 66,
-   "size": "normal"
-  },
-  {
-   "id": "s3ns-souveraene-google-cloud",
-   "topic": "tech",
-   "kicker": "Cloud",
-   "headline": "S3NS: Wie Thales die souveräne Google-Cloud gegen US-Zugriffe abschirmen will",
-   "teaser": "Eigene Betreibergesellschaft, abgeschottete Update-Schleuse, Notfallpuffer: So soll der Start der französischen Vertrauens-Cloud gelingen.",
-   "body": [
-    "S3NS ist ein Gemeinschaftsprojekt von Thales und Google Cloud. Die Firma unterliegt französischem Recht und wird von Thales kontrolliert; Google liefert Technik und Software, S3NS betreibt und sichert Infrastruktur und Rechenzentren. Das Angebot PREMI3NS hat die französische Sicherheitsqualifikation SecNumCloud 3.2 der Behörde ANSSI erhalten.",
-    "Heise beschreibt, wie das Unternehmen US-Zugriffe und Update-Risiken abfedern will: mit einer eigenen Betreibergesellschaft, einer abgeschotteten Schleuse für Updates und einem Notfallpuffer, falls die Versorgung aus den USA abreißt. Der Start fällt in eine Debatte über die hohen geopolitischen Risiken von US-Cloud-Diensten in Europa."
-   ],
-   "keyPoints": [
-    "Thales kontrolliert S3NS, Google liefert die Technik.",
-    "SecNumCloud-3.2-Qualifikation für PREMI3NS.",
-    "Update-Schleuse und Notfallpuffer gegen Abhängigkeit."
-   ],
-   "whyItMatters": "Digitale Souveränität ist für Entwickler in Europa ein Dauerthema – hier sieht man ein konkretes Modell, wie Hyperscaler-Technik unter europäischer Kontrolle laufen soll.",
-   "image": {
-    "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/7/7/4/20261216_092718-39edc46e2cd93539.jpeg",
-    "alt": "Präsentation zu S3NS",
-    "credit": "heise online"
-   },
-   "sources": [
-    {
-     "name": "heise online",
-     "title": "S3NS: So will Thales die souveräne Google-Cloud gegen US-Zugriffe absichern",
-     "url": "https://www.heise.de/news/Souveraene-Google-Cloud-Wie-Thales-US-Zugriffe-und-Update-Risiken-abfedern-will-11563006.html"
-    },
-    {
-     "name": "Thales",
-     "title": "S3NS announces SecNumCloud qualification for PREMI3NS",
-     "url": "https://www.thalesgroup.com/en/news-centre/press-releases/s3ns-announces-secnumcloud-qualification-premi3ns-its-trusted-cloud"
-    }
-   ],
-   "publishedAt": "2026-12-16T11:06:00Z",
-   "relevance": 56,
-   "size": "normal"
-  },
-  {
-   "id": "mtg-welcome-decks",
-   "topic": "mtg",
-   "kicker": "Einsteiger",
-   "headline": "Welcome Decks: So kommen neue Spieler an Gratis-Decks für Magic",
-   "teaser": "Wizards verteilt einfache Starter-Decks über Spieleläden. Draftsim erklärt, was drin ist und wo man sie bekommt.",
-   "body": [
-    "Welcome Decks sind Wizards' Werkzeug, um Neulinge an Magic heranzuführen. Draftsim fasst zusammen, was es damit auf sich hat. Zuletzt gab es zu Secrets of Strixhaven 40-Karten-Decks in jeweils einer Farbe, die ab April 2026 in teilnehmenden Läden des Wizards Play Network auslagen; ein Beileger ließ sich gegen einen Aufkleber oder Booster für MTG Arena eintauschen. Zu The Hobbit kamen im August weitere Welcome Decks.",
-    "Welcome Decks werden nicht verkauft, sondern über Läden verteilt – wie, entscheidet jeder Laden selbst. Oft gibt es sie nach einer Einführungsrunde zum Mitnehmen. Wer also jemanden ans Spiel heranführen will, fragt am besten im lokalen Spieleladen nach."
-   ],
-   "keyPoints": [
-    "Einfarbige 40-Karten-Starterdecks für Neulinge.",
-    "Verteilung über teilnehmende WPN-Läden.",
-    "Oft gratis nach einer Einführungsrunde."
-   ],
-   "whyItMatters": "Praktisch, wenn du über die Feiertage Freunde oder Familie an Magic heranführen willst.",
-   "image": {
-    "url": "https://draftsim.com/wp-content/uploads/2026/12/Helping-Hand-Background-Illustration-by-Aldo-Dominguez.png",
-    "alt": "Kartenillustration Helping Hand",
-    "credit": "Draftsim"
-   },
-   "sources": [
-    {
-     "name": "Draftsim",
-     "title": "What Are MTG Welcome Decks, and Where Can You Get Them?",
-     "url": "https://draftsim.com/mtg-welcome-decks/"
-    },
-    {
-     "name": "Wizards of the Coast",
-     "title": "New Welcome Decks arrive with Secrets of Strixhaven",
-     "url": "https://magic.wizards.com/en/news/announcements/new-welcome-decks-arrive-with-secrets-of-strixhaven"
-    }
-   ],
-   "publishedAt": "2026-12-16T15:00:00Z",
-   "relevance": 58,
-   "size": "normal"
-  },
-  {
-   "id": "bayern-frauen-barcelona-viertelfinale",
-   "topic": "sport",
-   "kicker": "Champions League",
-   "headline": "Bayern-Frauen schlagen Barcelona 4:2 und stehen direkt im Viertelfinale",
-   "teaser": "Klara Bühl trifft doppelt gegen den Titelverteidiger. Präsident Hainer sieht keinen Grund für einen Wechsel der Nationalspielerin nach Barcelona.",
-   "body": [
-    "Die Frauen des FC Bayern haben am Mittwoch Titelverteidiger FC Barcelona mit 4:2 geschlagen und sich damit direkt für das Viertelfinale der Champions League qualifiziert. Nach einem herausragenden Start war die Partie laut kicker schon zur Pause weitgehend entschieden. Überragende Spielerin war Klara Bühl mit zwei Toren.",
-    "Um Bühl ranken sich Gerüchte über einen Wechsel nach Barcelona; sie selbst will sich dazu bis zur Winterpause nicht äußern. Präsident Herbert Hainer sagte, er sehe „heute keinen Grund“, warum sie wechseln sollte. Spielerin Linda Dallmann mahnte, man könne stolz sein, solle sich aber nicht viel darauf einbilden."
-   ],
-   "keyPoints": [
-    "FC Bayern – FC Barcelona 4:2.",
-    "Bühl mit Doppelpack.",
-    "Direkter Einzug ins Viertelfinale."
-   ],
-   "whyItMatters": "Eines der wenigen wirklich großen Sportereignisse dieser Woche – ein Sieg gegen den Titelverteidiger.",
-   "image": null,
-   "sources": [
-    {
-     "name": "kicker",
-     "title": "Dallmann mahnt: „Stolz sein, aber nicht viel darauf einbilden“",
-     "url": "https://www.kicker.de/dallmann-mahnt-stolz-sein-aber-nicht-viel-darauf-einbilden-1281838/artikel"
-    },
-    {
-     "name": "kicker",
-     "title": "Hainer: „Sehe heute keinen Grund, warum Bühl nach Barcelona wechseln sollte“",
-     "url": "https://www.kicker.de/hainer-sehe-heute-keinen-grund-warum-buehl-nach-barcelona-wechseln-sollte-1281821/artikel"
-    }
-   ],
-   "publishedAt": "2026-12-16T23:22:38Z",
-   "relevance": 50,
-   "size": "normal"
-  },
-  {
-   "id": "draftsim-beste-commander-karten",
-   "topic": "mtg",
-   "kicker": "Deckbau",
-   "headline": "Draftsim rankt die 49 besten Commander-Karten",
-   "teaser": "Eine Liste der Karten, die in ihrem Bereich jeweils die beste Wahl sind – passend zur neuen Bracket-Ordnung.",
-   "body": [
-    "Draftsim hat eine Rangliste der 49 besten Commander-Karten veröffentlicht. Ausgewählt sind Karten, die für ihren Effekt die beste verfügbare Version oder schlicht in fast jedem passenden Deck gesetzt sind. Das Titelbild ziert nicht zufällig Sol Ring.",
-    "Nach der Bracket-Reform vom 14. Dezember lohnt es sich, solche Listen mit der neuen Game-Changer-Liste abzugleichen: Viele der stärksten Karten zählen als Game Changer und begrenzen damit, in welcher Bracket ein Deck landet."
-   ],
-   "keyPoints": [
-    "Rangliste mit 49 Commander-Karten.",
-    "Kriterium: beste Version ihres Effekts.",
-    "Abgleich mit der neuen Game-Changer-Liste sinnvoll."
-   ],
-   "whyItMatters": "Eine schnelle Referenz für deinen Deckbau – vor allem, wenn du Decks gerade neu einstufst.",
-   "image": {
-    "url": "https://draftsim.com/wp-content/uploads/2025/05/Sol-Ring-Illustration-by-Mike-Bierek.png",
-    "alt": "Kartenillustration von Sol Ring",
-    "credit": "Draftsim"
-   },
-   "sources": [
-    {
-     "name": "Draftsim",
-     "title": "The 49 Best Commander Cards in Magic Ranked",
-     "url": "https://draftsim.com/best-commander-cards/"
-    }
-   ],
-   "publishedAt": "2026-12-16T09:09:00Z",
-   "relevance": 54,
-   "size": "normal"
-  },
-  {
-   "id": "un-blauhelme-syrien-getoetet",
-   "topic": "welt",
-   "kicker": "Syrien",
-   "headline": "Vier UN-Soldaten in Syrien bei israelischem Beschuss getötet",
-   "teaser": "Israels Armee spricht von einem unbeabsichtigten Treffer und will den Vorfall untersuchen. Syrien wirft Israel einen Bruch des Völkerrechts vor.",
-   "body": [
-    "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden, berichtet die Tagesschau. Getroffen wurde demnach eine Einrichtung der Vereinten Nationen. Die israelische Armee sprach von einem „unbeabsichtigten Treffer“, der nun untersucht werde.",
-    "Syrien wirft Israel einen Bruch des Völkerrechts vor. Seit dem Sturz Assads hat Israel wiederholt militärische Ziele in Syrien angegriffen; die UN überwachen seit Jahrzehnten eine Pufferzone auf den Golanhöhen. Weitere Details, etwa zur Herkunft der Soldaten, standen zunächst nicht fest."
-   ],
-   "keyPoints": [
-    "Vier UN-Soldaten in Syrien getötet.",
-    "Israel: „unbeabsichtigter Treffer“, Untersuchung angekündigt.",
-    "Syrien spricht von Völkerrechtsbruch."
-   ],
-   "whyItMatters": "Einer der schwersten Angriffe auf UN-Personal in der Region seit Langem – mit möglichen Folgen für die ohnehin angespannte Lage.",
-   "image": {
-    "url": "https://images.tagesschau.de/image/1c79ce08-0812-4b7b-803c-ede9632c2b57/AAABon_3pRU/AAABnSSvrFg/16x9-big/un-golanhoehen-100.jpg?width=1920",
-    "alt": "UN-Posten auf den Golanhöhen",
-    "credit": "tagesschau"
-   },
-   "sources": [
-    {
-     "name": "tagesschau",
-     "title": "UN-Soldaten bei israelischem Beschuss getötet",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
-    }
-   ],
-   "publishedAt": "2026-12-16T23:08:28Z",
-   "relevance": 60,
-   "size": "normal"
-  }
- ],
- "quickHits": [
-  {
-   "topic": "mtg",
-   "text": "EDHREC: Die letzte Abstimmung 2026 im Deckbau-Wettbewerb läuft – alle Commander der Finalisten sind 2026 erschienen.",
-   "source": "EDHREC",
-   "url": "https://edhrec.com/articles/decembers-deckbuilding-contest-finalists-last-vote-of-2026-is-live/"
-  },
-  {
-   "topic": "mtg",
-   "text": "Regel-Auffrischung: Draftsim erklärt die Mechanik Eternalize aus Hour of Devastation samt den besten Karten.",
-   "source": "Draftsim",
-   "url": "https://draftsim.com/eternalize-mtg/"
-  },
-  {
-   "topic": "tech",
-   "text": "Apple Vision Pro ist laut Bloomberg in fast allen US-Apple-Stores nicht mehr zur Abholung verfügbar – ein mögliches Zeichen, dass Apple sich stärker auf smarte Brillen konzentriert.",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
-  },
-  {
-   "topic": "tech",
-   "text": "Apple hat die erste Beta von iOS 27.4 verteilt; t3n listet die ersten entdeckten Neuerungen.",
-   "source": "t3n",
-   "url": "https://t3n.de/news/ios-27-4-diese-funktionen-verstecken-sich-in-der-ersten-beta-1778928/"
-  },
-  {
-   "topic": "tech",
-   "text": "Micron und Apple erweitern ihre Partnerschaft für in den USA gefertigte Speicherchips.",
-   "source": "Apple Newsroom",
-   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
-  },
-  {
-   "topic": "welt",
-   "text": "SPD-Präsidium und Vorstand haben Manuela Schwesig und Hubertus Heil einstimmig für die neue Doppelspitze nominiert.",
-   "source": "tagesschau",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
-  },
-  {
-   "topic": "welt",
-   "text": "Marine Le Pen würde bei einer rechtskräftigen Verurteilung nun auch mit Fußfessel Wahlkampf machen.",
-   "source": "ZEIT ONLINE",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/marine-le-pen-fussfessel-wahlkampf-frankreich-praesidentschaft"
-  },
-  {
-   "topic": "neues-thema-y5x",
-   "text": "KI-Skepsis an der Börse: Das Handelsblatt stellt fünf Aktien vor, auf die Hedgefonds abseits von KI setzen.",
-   "source": "Handelsblatt",
-   "url": "https://www.handelsblatt.com/finanzen/maerkte/aktien/geldanlage-auf-diese-fuenf-aktien-setzen-hedgefonds-abseits-von-ki/100274084.html"
-  },
-  {
-   "topic": "games",
-   "text": "BBC: Junge Menschen in Afrika werden bezahlt, um für chinesische Spieler die eintönigen Teile des Shooters Delta Force zu spielen.",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o"
-  }
- ]
 }

@@ -1,0 +1,512 @@
+{
+ "id": "2026-12-17-abend",
+ "label": "Abendausgabe",
+ "generatedAt": "2026-12-17T19:05:00+01:00",
+ "briefing": {
+  "title": "Anthropic und Arm bauen Agenten-Standard für Hardware aus, EZB erhöht auf 2,75 Prozent",
+  "text": "Anthropic, Arm und das Forschungszentrum HHMI Janelia erweitern den Model Hardware Standard, mit dem KI-Agenten Roboter, Sensoren und Maschinen steuern sollen. Die EZB hat den Einlagensatz wie erwartet auf 2,75 Prozent angehoben und signalisiert ein mögliches Ende der Erhöhungen. Für Linux-Admins ist „Dirty Wrap“ wichtig: eine Root-Lücke in nahezu jedem Kernel seit Version 4.20. Und Wizards hat den Fahrplan für das nächste Set Nauctis festgezurrt.",
+  "points": [
+   {
+    "text": "Model Hardware Standard: Anthropic und Arm wollen Agenten direkt auf Geräte-Chips bringen.",
+    "article": "anthropic-arm-model-hardware-standard"
+   },
+   {
+    "text": "EZB: Einlagensatz steigt auf 2,75 Prozent, Inflationsrisiken nun „ausgewogener“.",
+    "article": "ezb-erhoeht-auf-275"
+   },
+   {
+    "text": "Dirty Wrap: Root-Lücke im Kernel-TLS, Exploit öffentlich, Patches da.",
+    "article": "linux-dirty-wrap-root-luecke"
+   },
+   {
+    "text": "Nauctis: Prerelease Ende Januar, Release am 5. Februar, neue Mechanik „Dive“.",
+    "article": "mtg-nauctis-fahrplan"
+   },
+   {
+    "text": "Darts-WM: Mitfavorit Clayton ist raus – gute Nachricht für Martin Schindler.",
+    "article": "darts-wm-clayton-raus-schindler"
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "anthropic-arm-model-hardware-standard",
+   "topic": "ki",
+   "kicker": "Anthropic",
+   "headline": "Anthropic und Arm erweitern Standard, damit KI-Agenten Roboter und Maschinen steuern",
+   "teaser": "Der Model Hardware Standard soll Agenten direkt mit Geräten verbinden – vom Temperatursensor bis zur Fabrikanlage. Eine Open-Source-Version ist geplant.",
+   "body": [
+    "Anthropic hat gemeinsam mit Arm und dem Forschungszentrum HHMI Janelia den Model Hardware Standard (MHS) ausgeweitet. Die Spezifikation soll es KI-Agenten ermöglichen, physische Geräte zu bedienen. Anthropic hatte MHS im August als Forschungsvorschau für ausgewählte Partner vorgestellt, damals noch mit Fokus auf wissenschaftliche Labore. Nun soll der Standard auch Robotik, Industrieautomatisierung und andere Anwendungen sogenannter physischer KI abdecken.",
+    "Arm steuert dafür „Device Connect“ bei: Bausteine, mit denen Geräte ihre Fähigkeiten beschreiben, sich im Netzwerk finden und koordinieren lassen und mit denen festgelegt wird, welche Aktionen ein Agent anfordern darf. Als Beispiel nennt Anthropic einen Temperatursensor, auf dessen Chip MHS direkt läuft, sodass ein Agent Messwerte ohne zwischengeschalteten Rechner abrufen kann.",
+    "MHS bleibt vorerst in der Forschungsvorschau. Die Partner prüfen den Standard technisch und bereiten eine Open-Source-Veröffentlichung vor, einen Termin gibt es noch nicht. Arm will in der ersten Hälfte 2027 weitere Details nennen."
+   ],
+   "keyPoints": [
+    "MHS soll Agenten direkt mit Hardware verbinden.",
+    "Arm liefert „Device Connect“ für Gerätebeschreibung und Rechte.",
+    "Ausweitung auf Robotik und Industrie, Open Source geplant.",
+    "Noch Forschungsvorschau, Details von Arm in H1 2027."
+   ],
+   "whyItMatters": "Nach MCP für Software-Tools versucht Anthropic hier dasselbe für Hardware – wenn sich das durchsetzt, könnten Claude-Agenten bald auch Geräte und Sensoren bedienen.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Quartz",
+     "title": "Anthropic and Arm partner on a standard for AI to control devices",
+     "url": "https://qz.com/anthropic-arm-model-hardware-standard-ai-agents-physical-devices-121626"
+    },
+    {
+     "name": "Digital Today",
+     "title": "Anthropic, Arm expand cooperation on hardware standard for AI agents",
+     "url": "https://www.digitaltoday.co.kr/en/view/140812/anthropic-arm-expand-cooperation-on-model-hardware-standard-for-ai-agents"
+    },
+    {
+     "name": "StockAnalysis",
+     "title": "Arm joins Anthropic on standard for AI agents to run robots and factory machines",
+     "url": "https://stockanalysis.com/news/anthropic-arm-ai-agents-devices-standard/"
+    }
+   ],
+   "publishedAt": "2026-12-16T18:00:00Z",
+   "relevance": 92,
+   "size": "hero"
+  },
+  {
+   "id": "ezb-erhoeht-auf-275",
+   "topic": "neues-thema-y5x",
+   "kicker": "EZB",
+   "headline": "EZB erhöht Einlagensatz auf 2,75 Prozent – und deutet ein Ende der Erhöhungen an",
+   "teaser": "Die dritte Zinserhöhung des Jahres kam wie erwartet. Der DAX hatte schon am Morgen die 25.000 Punkte zurückerobert.",
+   "body": [
+    "Die Europäische Zentralbank hat ihre Leitzinsen am Donnerstag wie erwartet um 0,25 Prozentpunkte angehoben. Der maßgebliche Einlagensatz steigt von 2,50 auf 2,75 Prozent, der Hauptrefinanzierungssatz auf 2,90 Prozent. Die neuen Sätze gelten ab dem 23. Dezember. Es ist die dritte Erhöhung in diesem Jahr.",
+    "Die Inflationsrisiken bezeichnete die EZB als nun „ausgewogener“ – Beobachter lesen das als Hinweis, dass der Zinsgipfel erreicht sein könnte. Für 2027 rechnet die Notenbank laut Berichten mit einer Inflation von 3,1 Prozent.",
+    "An der Börse war die Entscheidung eingepreist. Der DAX war mit rund einem Prozent Plus in den Tag gestartet und hatte die Marke von 25.000 Punkten zurückerobert, getragen von starken Halbleiterwerten in den USA. Gute Nachrichten kamen auch aus der Industrie mit mehr Aufträgen, und das ifo-Geschäftsklima stieg laut Tagesschau zum achten Mal in Folge auf den höchsten Stand seit Frühjahr 2023."
+   ],
+   "keyPoints": [
+    "Einlagensatz 2,75 %, Hauptrefinanzierungssatz 2,90 %, ab 23.12.",
+    "EZB: Inflationsrisiken „ausgewogener“.",
+    "DAX zurück über 25.000, ifo-Index steigt erneut."
+   ],
+   "whyItMatters": "Die wichtigste Finanznachricht der Woche: Höhere Zinsen für Tagesgeld, teurere Kredite – und womöglich das Ende des Zinsanstiegs.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/a762ddb2-69f9-4ba8-8f9f-a2949cee9c1f/AAABocRzZwk/AAABnSSvrFg/16x9-big/boerse-550.jpg?width=1920",
+    "alt": "Kurstafel an der Frankfurter Börse",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "cash-online",
+     "title": "EZB erhöht Leitzins zum dritten Mal: Einlagenzins steigt auf 2,75 Prozent",
+     "url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"
+    },
+    {
+     "name": "tagesschau",
+     "title": "Marktbericht: DAX startet über 25.000 Punkten",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html"
+    },
+    {
+     "name": "tagesschau",
+     "title": "Ifo-Index: Stimmung in der Wirtschaft steigt erneut leicht",
+     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-17T13:15:00Z",
+   "relevance": 86,
+   "size": "large"
+  },
+  {
+   "id": "linux-dirty-wrap-root-luecke",
+   "topic": "tech",
+   "kicker": "Linux",
+   "headline": "„Dirty Wrap“: Root-Lücke steckt in fast acht Jahren Linux-Kerneln",
+   "teaser": "Ein Fehler im Kernel-TLS erlaubt lokalen Nutzern, sich Root-Rechte zu verschaffen. Ein Exploit ist öffentlich, Patches sind verfügbar.",
+   "body": [
+    "Unter dem Namen „Dirty Wrap“ (CVE-2026-145930) ist eine Lücke im Kernel-TLS-Code (kTLS) von Linux öffentlich geworden. Sie steckt seit Version 4.20 im Kernel, also seit fast acht Jahren. Ein lokaler Nutzer, der eine Datei nur lesen darf, kann deren zwischengespeicherte Kopie im Arbeitsspeicher überschreiben und sich so Root-Rechte verschaffen. Berichten zufolge funktionierte der veröffentlichte Exploit auf Standardinstallationen von Ubuntu, Debian, RHEL, Fedora, SUSE und Amazon Linux; auch Container-Ausbrüche sind möglich.",
+    "Korrigierte Kernel gibt es laut Berichten in den stabilen Zweigen, etwa 6.1.195, 6.6.165, 6.12.122 und 6.18.68. Bei Distributionen ist der Stand unterschiedlich, einige hatten zuletzt noch keinen fertigen Kernel. Auch ältere Distributionskernel können betroffen sein, wenn der Code zurückportiert wurde, etwa bei RHEL 8.10.",
+    "Bis zum Update empfehlen Fachleute, das Kernelmodul tls per modprobe-Regel zu blockieren. Ein einfacher Blacklist-Eintrag reicht nicht, weil andere Module tls als Abhängigkeit nachladen. Normales HTTPS ist davon nicht betroffen, nur die TLS-Auslagerung in den Kernel."
+   ],
+   "keyPoints": [
+    "CVE-2026-145930: lokale Rechteausweitung über kTLS.",
+    "Betroffen: Kernel ab 4.20, öffentlicher Exploit.",
+    "Fixes in stabilen Zweigen, Distributionen ziehen nach.",
+    "Notlösung: Modul tls blockieren."
+   ],
+   "whyItMatters": "Wenn du Linux-Server, CI-Runner oder Container betreibst, ist das ein Patch-Thema für heute – mehrere Nutzer auf einem System reichen als Angriffsfläche.",
+   "image": {
+    "url": "https://seclists.org/images/oss-sec-img.png",
+    "alt": "Logo der Mailingliste oss-security",
+    "credit": "oss-security"
+   },
+   "sources": [
+    {
+     "name": "oss-security",
+     "title": "Linux privilege escalation on every kernel from v4.20",
+     "url": "https://seclists.org/oss-sec/2026/q4/1214"
+    },
+    {
+     "name": "CUHK ITSC",
+     "title": "Linux Kernel TLS Local Privilege Escalation „Dirty Wrap“",
+     "url": "https://www.itsc.cuhk.edu.hk/all-it/information-security/information-security-alerts/linux-kernel-tls-ktls-local-privilege-escalation-vulnerability-dirty-wrapcve-2026-145930/"
+    },
+    {
+     "name": "Threat Landscape",
+     "title": "CVE-2026-145930: Dirty Wrap Linux kTLS Root Exploit",
+     "url": "https://threatlandscape.io/blog/dirty-wrap-cve-2026-145930-linux-ktls-privilege-escalation"
+    }
+   ],
+   "publishedAt": "2026-12-17T00:04:32Z",
+   "relevance": 84,
+   "size": "large"
+  },
+  {
+   "id": "mtg-nauctis-fahrplan",
+   "topic": "mtg",
+   "kicker": "Nauctis",
+   "headline": "Nauctis: The Sunken Realm – Termine, Set-Codes und die neue Mechanik „Dive“",
+   "teaser": "Das erste Set 2027 führt in die Tiefsee. Der Fahrplan steht, bei den Mechaniken ist vieles noch Spekulation.",
+   "body": [
+    "Mit Nauctis: The Sunken Realm startet Magic ins Jahr 2027. Laut Wizards beginnt die Geschichte am 4. Januar, die Standard-Rotation folgt am 29. Januar. Prerelease-Events laufen vom 29. Januar bis 4. Februar, auf MTG Arena erscheint das Set am 2. Februar, im Laden am 5. Februar. Die Set-Codes lauten NAU für das Hauptset und NAC für die Commander-Decks.",
+    "Offiziell vorgestellt sind die Mechaniken noch nicht. Bestätigt ist bislang vor allem eine neue Mechanik namens „Dive“, zu der Wizards noch keine Details genannt hat. Draftsim hat auf Basis früher Commander-Leaks sieben mögliche Mechaniken zusammengetragen; genannt werden unter anderem Descend, Fathomless Descent und Exhaust. Wann die vollständige Vorstellung kommt, ist noch offen."
+   ],
+   "keyPoints": [
+    "Prerelease 29.1.–4.2., Arena 2.2., Release 5.2.2027.",
+    "Set-Codes: NAU (Hauptset), NAC (Commander).",
+    "Neue Mechanik „Dive“, Details folgen."
+   ],
+   "whyItMatters": "Das nächste große Set mit Commander-Decks – die Termine kannst du dir jetzt schon für die Prerelease eintragen.",
+   "image": {
+    "url": "https://draftsim.com/wp-content/uploads/2026/12/Nauctis-Art-Illustration-by-Julie-Dillon-1.png",
+    "alt": "Illustration aus Nauctis: The Sunken Realm",
+    "credit": "Draftsim"
+   },
+   "sources": [
+    {
+     "name": "Draftsim",
+     "title": "All 7 Mechanics in Nauctis: The Sunken Realm Explained",
+     "url": "https://draftsim.com/mtg-nauctis-mechanics/"
+    },
+    {
+     "name": "Wizards of the Coast",
+     "title": "Collecting Nauctis: The Sunken Realm",
+     "url": "https://magic.wizards.com/en/news/feature/collecting-nauctis-the-sunken-realm"
+    },
+    {
+     "name": "The Managrove",
+     "title": "Nauctis MTG Set Guide",
+     "url": "https://themanagrove.com/articles/nauctis-the-sunken-realm"
+    }
+   ],
+   "publishedAt": "2026-12-16T15:28:43Z",
+   "relevance": 82,
+   "size": "large"
+  },
+  {
+   "id": "darts-wm-clayton-raus-schindler",
+   "topic": "darts",
+   "kicker": "Darts-WM",
+   "headline": "Mitfavorit Clayton scheitert an Debütant Hunt – Schindler könnte profitieren",
+   "teaser": "Die Nummer fünf der Setzliste ist schon in Runde eins raus. Für Martin Schindler öffnet sich damit sein Turnierast.",
+   "body": [
+    "Jonny Clayton ist bei der Darts-WM bereits in der ersten Runde ausgeschieden. Der an Position fünf gesetzte Waliser verlor 2:3 gegen den Debütanten Joe Hunt, der den Sieg mit seinem zweiten Matchdart auf die Doppel-16 perfekt machte. Dabei spielte Clayton mit 93,82 einen deutlich höheren Average als Hunt mit 87,45. Für Clayton war es das zweite WM-Aus in Runde eins seiner Karriere.",
+    "Martin Schindler, der am Freitag gegen Mario Vandenbogaerde ins Turnier startet, könnte davon laut WELT und Sport1 gleich doppelt profitieren: Mit Clayton fällt ein Favorit aus seinem Teil des Turnierbaums weg. Am Donnerstagabend steht zudem das WM-Debüt von Paul Krohne an, Sport1 zeigt die Abendsession im Free-TV."
+   ],
+   "keyPoints": [
+    "Hunt – Clayton 3:2, Nummer 5 raus.",
+    "Clayton mit höherem Average (93,82 zu 87,45).",
+    "Schindler startet am Freitag."
+   ],
+   "whyItMatters": "Schindlers Weg in der WM wird leichter – genau die Konstellation, die für die deutschen Spieler zählt.",
+   "image": null,
+   "sources": [
+    {
+     "name": "dartn.de",
+     "title": "Clayton scheitert an Hunt, Heta müht sich weiter",
+     "url": "https://www.dartn.de/news/dart-wm-2027-clayton-scheitert-an-hunt-heta-mueht-sich-weiter/"
+    },
+    {
+     "name": "SPORT1",
+     "title": "Darts-WM: Favoritensturz könnte Folgen für Martin Schindler haben",
+     "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-krachendes-aus-fuer-mitfavorit-clayton"
+    },
+    {
+     "name": "SPOX",
+     "title": "Sensation bei der Darts-WM! Mitfavorit Jonny Clayton erlebt Albtraum",
+     "url": "https://www.spox.com/darts/news/sensation-bei-der-darts-wm-mitfavorit-jonny-clayton-erlebt-albtraum/blta306dc43ae812f76"
+    }
+   ],
+   "publishedAt": "2026-12-15T23:38:22Z",
+   "relevance": 76,
+   "size": "normal"
+  },
+  {
+   "id": "gmail-gmailify-pop-ende",
+   "topic": "tech",
+   "kicker": "Gmail",
+   "headline": "Gmail streicht im Januar Gmailify und den POP-Abruf fremder Postfächer",
+   "teaser": "Wer externe Mailkonten über Gmail abruft, muss umstellen. „Senden als“ bleibt erhalten.",
+   "body": [
+    "Google entfernt zum Januar 2027 zwei Funktionen aus Gmail: Gmailify und den automatischen POP-Abruf externer Postfächer in der Webversion. Neue Nutzer können beide Funktionen schon jetzt nicht mehr aktivieren, für Bestandsnutzer enden sie im Januar. Die Option „Senden als“ für andere Adressen bleibt laut heise bestehen.",
+    "Wichtig: Betroffen ist nur der Abruf fremder Konten in Gmail. Das eigene Gmail-Postfach lässt sich weiterhin per POP oder IMAP mit Programmen wie Outlook oder Apple Mail abrufen. Als Ersatz empfehlen sich eine automatische Weiterleitung beim anderen Anbieter oder der IMAP-Zugang in der Gmail-App. Google hatte das Aus ursprünglich früher geplant und die Übergangsfrist verlängert."
+   ],
+   "keyPoints": [
+    "Gmailify und POP-Abruf enden im Januar 2027.",
+    "„Senden als“ bleibt.",
+    "Alternative: Weiterleitung oder IMAP."
+   ],
+   "whyItMatters": "Falls du alte Postfächer über Gmail einsammelst, solltest du die Weiterleitung jetzt einrichten statt im Januar.",
+   "image": {
+    "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/4/3/gmail-web-ed060fd9ac153204.jpeg",
+    "alt": "Gmail-Weboberfläche",
+    "credit": "heise online"
+   },
+   "sources": [
+    {
+     "name": "heise online",
+     "title": "Gmail: Google streicht Gmailify und POP-Abruf, „Senden als“ bleibt",
+     "url": "https://www.heise.de/news/Gmail-Google-streicht-Gmailify-und-POP-Abruf-Senden-als-bleibt-11563928.html"
+    },
+    {
+     "name": "BornCity",
+     "title": "Gmail: POP-Abruf und Gmailify im Web enden im Januar 2027",
+     "url": "https://borncity.com/news/gmail-pop-abruf-und-gmailify-im-web-enden-fuer-bestandsnutzer-im-januar-2027/"
+    }
+   ],
+   "publishedAt": "2026-12-17T08:42:00Z",
+   "relevance": 64,
+   "size": "normal"
+  },
+  {
+   "id": "kanada-c22-windscribe",
+   "topic": "tech",
+   "kicker": "Überwachung",
+   "headline": "Nach Überwachungsgesetz C-22: VPN-Anbieter Windscribe verlässt Kanada",
+   "teaser": "Das „Lawful Access“-Gesetz erlaubt Behörden weitreichende Anordnungen an Digitaldienste. Mehrere Anbieter hatten mit Wegzug gedroht.",
+   "body": [
+    "Der VPN-Anbieter Windscribe hat angekündigt, Kanada zu verlassen. Hintergrund ist das Gesetz C-22, der „Lawful Access Act“. Laut der Bürgerrechtsorganisation CCLA erlaubt es der Regierung, Digitaldiensten – von Messengern über Smart-Home-Geräte bis zu Laptops und Smartphones – anzuordnen, Überwachungsfunktionen in ihre Produkte einzubauen. Windscribe-Gründer hatten bereits vor dem Senat erklärt, das Unternehmen werde gehen, falls das Gesetz ohne grundlegende Änderungen verabschiedet wird.",
+    "Windscribe hat seinen rechtlichen Sitz in Kanada, ein Abschied bedeutet also den Umzug der Firma. Auch der Zensur-Umgehungsdienst Psiphon plant laut Berichten den Wegzug, Signal und andere VPN-Anbieter hatten ebenfalls gedroht. Windscribe betonte, an seinen Logging- und Datenschutzregeln ändere sich nichts."
+   ],
+   "keyPoints": [
+    "C-22 erlaubt Anordnungen zum Einbau von Überwachungsfunktionen.",
+    "Windscribe verlegt seinen Sitz aus Kanada.",
+    "Psiphon plant ebenfalls den Wegzug."
+   ],
+   "whyItMatters": "Ein Lehrstück, wie Überwachungsgesetze Entwickler und Dienste zum Standortwechsel zwingen – eine Debatte, die auch in der EU läuft.",
+   "image": {
+    "url": "https://windscribe.com/blog/content/images/size/w1200/2026/12/Thumbs-Up-Robot-with-Toronto-Skyline.png",
+    "alt": "Roboter-Maskottchen vor der Skyline von Toronto",
+    "credit": "Windscribe"
+   },
+   "sources": [
+    {
+     "name": "Windscribe",
+     "title": "Windscribe Is Leaving Canada",
+     "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/"
+    },
+    {
+     "name": "Global News",
+     "title": "Lawful access bill C-22: companies and services in Canada",
+     "url": "https://globalnews.ca/news/11886905/lawful-access-bill-c-22-companies-services-canada/"
+    },
+    {
+     "name": "Cybernews",
+     "title": "Canadian VPN joins Signal, NordVPN and Windscribe in threat to leave Canada",
+     "url": "https://cybernews.com/privacy/toronto-human-rights-vpn-psiphon-bill-c-22-quit-canada/"
+    }
+   ],
+   "publishedAt": "2026-12-16T22:05:48Z",
+   "relevance": 58,
+   "size": "normal"
+  },
+  {
+   "id": "trump-veto-epstein-gesetz",
+   "topic": "welt",
+   "kicker": "USA",
+   "headline": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+   "teaser": "Das Gesetz hatte beide Kammern mit überwältigender Mehrheit passiert. Der Kongress könnte das Veto mit Zweidrittelmehrheit kippen.",
+   "body": [
+    "US-Präsident Donald Trump hat sein Veto gegen ein Gesetz eingelegt, das die Aufarbeitung des Epstein-Skandals voranbringen sollte, berichtet die Tagesschau. Er stellt sich damit gegen den Kongress. Ein Veto ist ein seltener Vorgang und könnte den Druck auf Trump im Fall Epstein weiter erhöhen.",
+    "Das zweite Epstein-Transparenzgesetz hatte das Repräsentantenhaus mit 419 zu 4 Stimmen passiert, der Senat stimmte einstimmig zu. Es sollte Betroffenen, Generalstaatsanwälten der Bundesstaaten und Abgeordneten zusätzliche Wege eröffnen, gegen zurückgehaltene oder geschwärzte Akten des Justizministeriums vorzugehen. Trump hatte vorab gesagt, der Kongress habe „Besseres zu tun“. Beide Kammern können das Veto mit einer Zweidrittelmehrheit überstimmen."
+   ],
+   "keyPoints": [
+    "Veto gegen das zweite Epstein-Transparenzgesetz.",
+    "Repräsentantenhaus 419:4, Senat einstimmig.",
+    "Überstimmung mit Zweidrittelmehrheit möglich."
+   ],
+   "whyItMatters": "Angesichts der klaren Mehrheiten ist eine Überstimmung realistisch – das wäre eine seltene Niederlage für den Präsidenten.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/a3c49117-8dea-4cab-a7b2-9b19befe60da/AAABoeoVFew/AAABnSSvrFg/16x9-big/trump-5448.jpg?width=1920",
+    "alt": "US-Präsident Donald Trump",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html"
+    },
+    {
+     "name": "Spectrum News",
+     "title": "Trump and the Epstein Files Transparency Act II",
+     "url": "https://spectrumnews1.com/ky/louisville/politics/2026/12/04/trump-epstein-files-transparency-act-ii"
+    }
+   ],
+   "publishedAt": "2026-12-17T09:55:24Z",
+   "relevance": 66,
+   "size": "normal"
+  },
+  {
+   "id": "scheuer-urteil-falschaussage",
+   "topic": "welt",
+   "kicker": "Pkw-Maut",
+   "headline": "Ex-Minister Scheuer wegen Falschaussage zu Bewährungsstrafe verurteilt",
+   "teaser": "Das Landgericht Berlin sieht es als erwiesen an, dass Scheuer vor dem Maut-Untersuchungsausschuss die Unwahrheit gesagt hat.",
+   "body": [
+    "Das Landgericht Berlin hat den früheren Bundesverkehrsminister Andreas Scheuer wegen Falschaussage zu einer Bewährungsstrafe verurteilt. Nach Überzeugung des Gerichts machte er vor dem Untersuchungsausschuss zur gescheiterten Pkw-Maut unwahre Angaben. Die Staatsanwaltschaft hatte eine Geldstrafe von 54.000 Euro gefordert, die Verteidigung einen Freispruch. Scheuer hatte die Vorwürfe zurückgewiesen.",
+    "Hintergrund ist das Maut-Debakel: Der Europäische Gerichtshof hatte die Pkw-Maut 2019 gekippt, nachdem Scheuer die Betreiberverträge bereits unterschrieben hatte. Im Ausschuss ging es um seine Aussagen aus den Jahren 2020 und 2021 zu den Abläufen rund um die Mauteinführung. Ob das Urteil rechtskräftig wird, ist offen."
+   ],
+   "keyPoints": [
+    "Bewährungsstrafe wegen Falschaussage.",
+    "Anklage hatte 54.000 Euro Geldstrafe gefordert.",
+    "Urteil noch nicht rechtskräftig."
+   ],
+   "whyItMatters": "Ein seltener Fall, in dem ein Ex-Bundesminister für Aussagen vor einem Untersuchungsausschuss verurteilt wird.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/b24bab9e-795f-4f01-8160-a17c2b74f501/AAABooNNsPQ/AAABnSSvrFg/16x9-big/scheuer-294.jpg?width=1920",
+    "alt": "Andreas Scheuer",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Ex-Verkehrsminister Scheuer wegen Falschaussage verurteilt",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html"
+    },
+    {
+     "name": "Berliner Zeitung",
+     "title": "Staatsanwaltschaft fordert Geldstrafen im Scheuer-Maut-Prozess",
+     "url": "https://www.berliner-zeitung.de/article/staatsanwaltschaft-fordert-geldstrafen-im-scheuer-maut-prozess-10686773"
+    }
+   ],
+   "publishedAt": "2026-12-17T10:07:42Z",
+   "relevance": 62,
+   "size": "normal"
+  },
+  {
+   "id": "bundestag-mietrecht-reform",
+   "topic": "welt",
+   "kicker": "Mietrecht",
+   "headline": "Bundestag beschließt strengere Regeln für Indexmieten und möblierte Wohnungen",
+   "teaser": "Das Reformpaket soll Mieter besser schützen – auch bei Kurzzeitverträgen.",
+   "body": [
+    "Der Bundestag hat ein Reformpaket für mehr Mieterschutz beschlossen. Vorgesehen sind laut Tagesschau strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möblierter Wohnungen.",
+    "Nach dem Regierungsentwurf sollen Erhöhungen bei Indexmieten in Phasen hoher Inflation teilweise begrenzt werden, eine feste Obergrenze war zuvor fallen gelassen worden. Für möblierte Wohnungen soll es erstmals eine klare Berechnungsgrundlage für Möblierungszuschläge geben, damit die Mietpreisbremse nicht umgangen wird. Kurzzeitverträge sollen auf sechs Monate begrenzt werden, in Ausnahmen auf acht. Ob der Bundestag am Entwurf noch Details geändert hat, geht aus den bisherigen Berichten nicht hervor."
+   ],
+   "keyPoints": [
+    "Indexmieten: Begrenzung bei hoher Inflation.",
+    "Möblierungszuschläge mit fester Berechnungsgrundlage.",
+    "Kurzzeitverträge laut Entwurf maximal sechs Monate."
+   ],
+   "whyItMatters": "Betrifft fast jeden Mieter mit Index- oder möbliertem Vertrag – und damit einen großen Teil der Großstadtmieten.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/23532157-00ca-4295-bdf0-aae2046a9571/AAABooLG8kQ/AAABnSSvrFg/16x9-big/miethaeuser-neubauten-100.jpg?width=1920",
+    "alt": "Neubauten mit Mietwohnungen",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Bundestag verschärft Mietrecht",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html"
+    },
+    {
+     "name": "Bundesregierung",
+     "title": "Besserer Schutz für Mieterinnen und Mieter",
+     "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/besserer-schutz-im-mietrecht-2426570"
+    }
+   ],
+   "publishedAt": "2026-12-17T09:37:40Z",
+   "relevance": 58,
+   "size": "normal"
+  },
+  {
+   "id": "mtg-hexproof-erklaert",
+   "topic": "mtg",
+   "kicker": "Regelwissen",
+   "headline": "Hexproof erklärt: Regeln, Geschichte und die besten Karten",
+   "teaser": "Draftsim widmet einem der bekanntesten Schlüsselwörter einen ausführlichen Überblick.",
+   "body": [
+    "Hexproof gehört zu den bekanntesten Schlüsselwörtern in Magic: Ein bleibendes Objekt mit Hexproof kann nicht zum Ziel von Zaubersprüchen oder Fähigkeiten gegnerischer Spieler werden. Draftsim erklärt in einem neuen Überblick die Regeln, die Entstehungsgeschichte des Begriffs und stellt die stärksten Karten mit dem Schlüsselwort vor.",
+    "Für Commander ist das Thema besonders relevant: In Voltron-Strategien schützt Hexproof den eigenen Commander vor gezielter Entfernung, während Gegner auf Massenvernichtung oder Opferzwang ausweichen müssen. Wer Decks für die neuen Brackets umbaut, findet dort Anregungen für Schutzoptionen."
+   ],
+   "keyPoints": [
+    "Hexproof: kein Ziel für gegnerische Sprüche und Fähigkeiten.",
+    "Überblick zu Regeln, Geschichte und Top-Karten.",
+    "Wichtig für Voltron-Commander."
+   ],
+   "whyItMatters": "Praktisches Regelwissen für deinen Deckbau – vor allem, wenn du Commander mit Ausrüstung oder Auren spielst.",
+   "image": {
+    "url": "https://draftsim.com/wp-content/uploads/2024/09/Tamiyos-Safekeeping-Illustration-by-Aurore-Folny.png",
+    "alt": "Kartenillustration von Tamiyo's Safekeeping",
+    "credit": "Draftsim"
+   },
+   "sources": [
+    {
+     "name": "Draftsim",
+     "title": "Hexproof in MTG: Rules, History, and Best Cards",
+     "url": "https://draftsim.com/mtg-hexproof/"
+    }
+   ],
+   "publishedAt": "2026-12-16T09:28:00Z",
+   "relevance": 52,
+   "size": "normal"
+  }
+ ],
+ "quickHits": [
+  {
+   "topic": "ki",
+   "text": "Google muss laut Tagesschau eine Milliarde Dollar zahlen, weil es KI-Funktionen in seine Suche für US-Schulen integriert hat.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/wirtschaft/unternehmen/google-milliardenstrafe-ki-schulcomputer-100.html"
+  },
+  {
+   "topic": "tech",
+   "text": "Redis bestätigt einen Sicherheitsvorfall: Angreifer erbeuteten 8,4 MB Backups aus 26 Kundendatenbanken.",
+   "source": "Redis",
+   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+  },
+  {
+   "topic": "tech",
+   "text": "Das PHP-Team kündigt ein kritisches Sicherheitsupdate an – Admins sollten sich auf einen schnellen Patch einstellen.",
+   "source": "php.net",
+   "url": "https://www.php.net/archive/2026.php"
+  },
+  {
+   "topic": "mtg",
+   "text": "Regel-Auffrischung: Draftsim erklärt die Mechanik Madness samt den besten Karten.",
+   "source": "Draftsim",
+   "url": "https://draftsim.com/madness-mtg/"
+  },
+  {
+   "topic": "games",
+   "text": "Microsoft verdoppelt den Abopreis, um Solitär werbefrei zu spielen – mit mehreren Geräten wird es besonders teuer.",
+   "source": "t3n",
+   "url": "https://t3n.de/news/solitaer-teurer-microsoft-verdoppelt-abopreis-1779048/"
+  },
+  {
+   "topic": "welt",
+   "text": "Manuela Schwesig stellt sich als voraussichtliche SPD-Chefin hinter Koalition und Kanzler Merz und kritisiert öffentlich ausgetragene Debatten.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html"
+  },
+  {
+   "topic": "welt",
+   "text": "Ende 2025 waren in Deutschland rund 6,4 Millionen Menschen pflegebedürftig – mehr als doppelt so viele wie 2015.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/inland/gesellschaft/pflegebeduerftige-anzahl-gestiegen-100.html"
+  },
+  {
+   "topic": "sport",
+   "text": "Am Freitag empfängt der FC Bayern im letzten Heimspiel des Jahres Werder Bremen – mit neuen Personalsorgen.",
+   "source": "kicker",
+   "url": "https://www.kicker.de/neue-bayern-sorgen-vor-bremen-es-gibt-wieder-ein-paar-fragezeichen-1281890/artikel"
+  }
+ ]
+}
