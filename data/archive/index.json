@@ -1,5 +1,12 @@
 [
  {
+  "id": "2026-12-17-morgen",
+  "label": "Morgenausgabe",
+  "generatedAt": "2026-12-17T07:20:00+01:00",
+  "count": 14,
+  "headline": "Ex-Forscher: OpenAI und Anthropic haben Sicherheitsstandards dem Wettbewerb geopfert"
+ },
+ {
   "id": "2026-12-16-abend",
   "label": "Abendausgabe",
   "generatedAt": "2026-12-16T18:55:00+01:00",
