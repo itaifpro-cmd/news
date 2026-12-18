@@ -1,306 +1,461 @@
 {
-  "id": "2026-12-18-abend",
-  "label": "Abendausgabe",
-  "generatedAt": "2026-12-18T19:05:00+01:00",
-  "briefing": {
-    "title": "Google zwingt KI-Agenten auf MCP, Schindler übersteht Fehlstart",
-    "text": "Ab Februar 2027 müssen KI-Agenten für den Zugriff auf Google Workspace MCP-Server oder die Workspace-CLI nutzen, sonst drohen enge Kontingente. Broadcom warnt vor 13 teils kritischen VMware-Lücken, über die Angreifer aus virtuellen Maschinen ausbrechen können. Martin Schindler steht nach einem 3:1 in Runde zwei der Darts-WM. Und der Bundesrat hat den Spritpreisdeckel zum neuen Jahr gebilligt.",
-    "points": [
-      { "text": "Google Workspace: Ab 1. Februar 2027 sollen KI-Agenten MCP oder gwscli nutzen.", "article": "google-workspace-agenten-mcp-pflicht" },
-      { "text": "VMware: 13 Lücken, darunter Ausbrüche aus virtuellen Maschinen – Patches sind da.", "article": "vmware-luecken-vm-ausbruch" },
-      { "text": "Darts-WM: Schindler dreht Rückstand gegen Vandenbogaerde, nächster Gegner Sedlacek.", "article": "darts-wm-schindler-runde-zwei" },
-      { "text": "Bundesrat stimmt Spritpreisdeckel zu, die 12-Uhr-Regel fällt.", "article": "bundesrat-spritpreisdeckel" },
-      { "text": "Micron sackt trotz Rekordzahlen ab, der Ausblick enttäuscht.", "article": "micron-kurssturz-ausblick" }
-    ]
-  },
-  "articles": [
-    {
-      "id": "google-workspace-agenten-mcp-pflicht",
-      "topic": "ki",
-      "kicker": "MCP",
-      "headline": "Google Workspace: KI-Agenten müssen ab Februar über MCP oder gwscli zugreifen",
-      "teaser": "Wer mit eigenen Agenten direkt die Workspace-REST-APIs anspricht, landet ab dem 1. Februar 2027 in engen Kontingenten.",
-      "body": [
-        "Google ändert die Regeln für KI-Agenten in Workspace. Ab dem 1. Februar 2027 sollen Agenten und ähnliche Werkzeuge auf Gmail, Drive und Co. nur noch über Googles Workspace-MCP-Server oder die Kommandozeile gwscli zugreifen, nicht mehr direkt über die REST-APIs. Grundlage ist laut Berichten ein Zusatz zu den Workspace-Nutzungsbedingungen vom 24. November.",
-        "Wer sich nicht umstellt, wird nicht ausgesperrt, aber auf die Standard-Kontingente begrenzt – unabhängig davon, welche Stufe gebucht ist. Für die MCP-Nutzung gelten eigene Grenzen, etwa 5.000 Anfragen pro Tag, Projekt und Produkt; eine nutzungsabhängige Abrechnung soll ab dem 1. April 2027 folgen. Klassische Integrationen ohne KI sind nicht betroffen.",
-        "Unklar ist die Abgrenzung im Detail: Fachleute streiten, ob schon ein Workflow, der ein Sprachmodell nur zum Klassifizieren nutzt, als Agent gilt. Die Bedingungen verbieten ausdrücklich, Werkzeuge zu verschleiern, um der Einstufung zu entgehen. Betroffene sollten die genaue Formulierung bei Google prüfen."
-      ],
-      "keyPoints": [
-        "Ab 1. Februar 2027: Agenten über MCP-Server oder gwscli.",
-        "Direkte REST-Zugriffe von Agenten nur noch mit Standard-Kontingent.",
-        "MCP-Limit: 5.000 Anfragen pro Tag, Projekt und Produkt.",
-        "Abrechnung für MCP ab 1. April 2027."
-      ],
-      "whyItMatters": "Wenn du Claude Code oder eigene Agenten mit Gmail, Kalender oder Drive verbindest, solltest du deine Integrationen vor Februar auf MCP umstellen.",
-      "image": null,
-      "sources": [
-        { "name": "PPC Land", "title": "Google forces outside AI agents onto its Workspace servers from February 1", "url": "https://ppc.land/google-forces-outside-ai-agents-onto-its-workspace-servers-from-february-1/" },
-        { "name": "Permit.io", "title": "Google Workspace MCP: Feb 1, 2027 Agent Requirement", "url": "https://www.permit.io/blog/google-workspace-mcp-oauth-client" },
-        { "name": "DEV Community", "title": "Google will require AI agents to use Workspace MCP servers or CLI from February 1", "url": "https://dev.to/axrisi/google-will-require-ai-agents-to-use-workspace-mcp-servers-or-cli-from-february-1-what-gmails-och" }
-      ],
-      "publishedAt": "2026-12-18T10:12:10Z",
-      "relevance": 90,
-      "size": "hero"
-    },
-    {
-      "id": "vmware-luecken-vm-ausbruch",
-      "topic": "tech",
-      "kicker": "Sicherheit",
-      "headline": "13 VMware-Lücken: Angreifer können aus virtuellen Maschinen ausbrechen",
-      "teaser": "Broadcom warnt vor teils kritischen Schwachstellen in mehreren VMware-Produkten. Updates stehen bereit.",
-      "body": [
-        "Broadcom hat 13 teils kritische Sicherheitslücken in mehreren VMware-Produkten geschlossen. Betroffen sind laut heise unter anderem VMware Cloud Foundation und VMware Workstation. Über einige der Lücken können Angreifer aus einer virtuellen Maschine ausbrechen und Schadcode auf dem Host ausführen – das ist bei Virtualisierung der schwerwiegendste Fall, weil die Trennung zwischen Gastsystemen fällt.",
-        "Sicherheitspatches sind verfügbar. VMware stand in diesem Jahr allerdings immer wieder im Visier von Angreifern, zuletzt mit ausgenutzten Lücken in vCenter. Administratoren sollten die Updates zügig einspielen."
-      ],
-      "keyPoints": [
-        "13 Lücken, teils kritisch.",
-        "VM-Ausbruch und Codeausführung möglich.",
-        "Betroffen u. a. Cloud Foundation und Workstation, Patches verfügbar."
-      ],
-      "whyItMatters": "Wenn du VMware Workstation lokal oder VMware-Infrastruktur im Job nutzt: heute aktualisieren.",
-      "image": {
-        "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/7/9/shutterstock_2033447216-fc9dc3875fd6870b.jpeg",
-        "alt": "Symbolbild Sicherheitslücke",
-        "credit": "heise online"
-      },
-      "sources": [
-        { "name": "heise online", "title": "VMware: Angreifer können aus virtuellen Maschinen ausbrechen", "url": "https://www.heise.de/news/VMware-Angreifer-koennen-aus-virtuellen-Maschinen-ausbrechen-11565586.html" },
-        { "name": "Golem", "title": "Broadcom warnt vor kritischen VMware-Lücken", "url": "https://www.golem.de/news/vm-ausbruch-moeglich-broadcom-warnt-vor-kritischen-vmware-luecken-2612-216536.html" }
-      ],
-      "publishedAt": "2026-12-18T08:49:00Z",
-      "relevance": 80,
-      "size": "large"
-    },
-    {
-      "id": "darts-wm-schindler-runde-zwei",
-      "topic": "darts",
-      "kicker": "Darts-WM",
-      "headline": "Nach Fehlstart: Schindler schlägt Vandenbogaerde und steht in Runde zwei",
-      "teaser": "Die deutsche Nummer eins verliert den ersten Satz und gewinnt dann drei in Folge. Nächster Gegner ist Karel Sedlacek.",
-      "body": [
-        "Martin Schindler hat seine Auftakthürde bei der Darts-WM genommen. Gegen den Belgier Mario Vandenbogaerde gab der 30-Jährige zunächst den ersten Satz ab, drehte das Spiel dann aber und gewann mit 3:1. In der zweiten Runde trifft Schindler auf den Tschechen Karel Sedlacek.",
-        "Schindlers Weg im Turnier hat sich durch die Pleiten der Favoriten zuletzt geöffnet: Mit Jonny Clayton ist bereits ein Mitfavorit aus seinem Teil des Turnierbaums ausgeschieden. Am Samstag folgt das deutsche Duell zwischen Ricardo Pietreczko und Daniel Klose."
-      ],
-      "keyPoints": [
-        "Schindler – Vandenbogaerde 3:1.",
-        "Nächster Gegner: Karel Sedlacek.",
-        "Samstag: Pietreczko gegen Klose."
-      ],
-      "whyItMatters": "Die deutsche Nummer eins ist im Turnier – und der Turnierbaum ist offener als erwartet.",
-      "image": null,
-      "sources": [
-        { "name": "sport.de", "title": "Liveticker Martin Schindler – Mario Vandenbogaerde 3:1", "url": "https://www.sport.de/darts/pdc-weltmeisterschaft/ma12664781/martin-schindler_mario-vandenbogaerde/liveticker/" },
-        { "name": "ad-hoc-news (dpa)", "title": "Darts-WM: Martin Schindler schlägt Vandenbogaerde nach Fehlstart", "url": "https://www.ad-hoc-news.de/politik/darts-wm-martin-schindler-schlaegt-vandenbogaerde-nach-fehlstart/70687169" }
-      ],
-      "publishedAt": "2026-12-18T16:30:00Z",
-      "relevance": 84,
-      "size": "large"
-    },
-    {
-      "id": "bundesrat-spritpreisdeckel",
-      "topic": "welt",
-      "kicker": "Spritpreise",
-      "headline": "Bundesrat billigt Spritpreisdeckel – die 12-Uhr-Regel fällt",
-      "teaser": "Nach Zugeständnissen des Bundes stimmen die Länder zu. Ab Januar berechnet das Kartellamt tägliche Höchstpreise.",
-      "body": [
-        "Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt. Die Bundesregierung hatte den Ländern zuvor noch Zugeständnisse gemacht und so einen Vermittlungsausschuss verhindert, berichtet die Tagesschau. Beschlossen ist damit auch das Aus der 12-Uhr-Regel, die seit April galt und Tankstellen Preiserhöhungen nur einmal täglich erlaubte.",
-        "Nach dem vom Bundestag beschlossenen Gesetz soll die Markttransparenzstelle beim Bundeskartellamt ab Januar werktäglich Höchstpreise berechnen; greifen könnte der Deckel erstmals am 6. Januar. Ende Dezember läuft zugleich der Tankrabatt von knapp 17 Cent pro Liter aus. Fachleute erwarten nicht, dass der Preisdeckel dessen Wirkung annähernd ausgleicht."
-      ],
-      "keyPoints": [
-        "Bundesrat stimmt Spritpreisdeckel zu.",
-        "12-Uhr-Regel wird abgeschafft.",
-        "Tankrabatt läuft Ende Dezember aus."
-      ],
-      "whyItMatters": "Ab Januar ändert sich das Tanken: Der Rabatt fällt weg, der Deckel soll Ausreißer verhindern.",
-      "image": {
-        "url": "https://images.tagesschau.de/image/a9f242ca-84fb-4473-bb09-f42760583ba8/AAABooitSrI/AAABnSSvrFg/16x9-big/spritpreise-354.jpg?width=1920",
-        "alt": "Preistafel an einer Tankstelle",
-        "credit": "tagesschau"
-      },
-      "sources": [
-        { "name": "tagesschau", "title": "Bundesrat beschließt Spritpreisdeckel", "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html" },
-        { "name": "beck-aktuell", "title": "Bundestag beschließt Spritpreisdeckel", "url": "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/spritpreisdeckel-12-uhr-regel-tanken-preisdeckel-bundestag-gesetz-2026-12-11" },
-        { "name": "mobiflip", "title": "Spritpreisdeckel beschlossen: Was sich 2027 beim Tanken ändert", "url": "https://www.mobiflip.de/spritpreisdeckel-beschlossen-was-sich-2027-beim-tanken-aendert/" }
-      ],
-      "publishedAt": "2026-12-18T10:23:08Z",
-      "relevance": 72,
-      "size": "large"
-    },
-    {
-      "id": "micron-kurssturz-ausblick",
-      "topic": "neues-thema-y5x",
-      "kicker": "Micron",
-      "headline": "Rekordquartal reicht nicht: Micron-Aktie sackt ab und bremst Chipwerte",
-      "teaser": "Der KI-Boom treibt Microns Zahlen, doch der Ausblick enttäuscht vor allem beim NAND-Speicher.",
-      "body": [
-        "Micron hat dank des KI-Booms Rekordumsatz und Rekordgewinn gemeldet und für das laufende Quartal rund 68 Milliarden Dollar Umsatz in Aussicht gestellt. Trotzdem brach die Aktie ein: Im frühen New Yorker Handel verlor sie laut dpa-AFX gut zehn Prozent. Der Ausblick sei solide, habe aber den großen Optimisten am Markt nicht gereicht.",
-        "Belastend wirkte vor allem, dass Micron beim NAND-Speicher nun weniger zusätzliche Verknappung erwartet als bisher. Die Aktie war in diesem Jahr stark gestiegen und wird laut Berichten etwa dreimal so hoch gehandelt wie zum Jahreswechsel – entsprechend hoch waren die Erwartungen. Die Schwäche zog auch andere Speicherwerte wie Sandisk, Western Digital und Seagate mit. Der DAX war zuvor am großen Verfallstag ruhig in den Tag gestartet."
-      ],
-      "keyPoints": [
-        "Rekordzahlen, Umsatzprognose rund 68 Mrd. Dollar.",
-        "Aktie zeitweise mehr als zehn Prozent im Minus.",
-        "NAND-Ausblick schwächer als erhofft."
-      ],
-      "whyItMatters": "Micron gilt als Gradmesser für den KI-Hardware-Boom – die Reaktion zeigt, wie hoch die Erwartungen inzwischen sind.",
-      "image": null,
-      "sources": [
-        { "name": "finanzen.net (dpa-AFX)", "title": "Micron sacken ab – 'Solider Ausblick reicht Anlegern nicht'", "url": "https://www.finanzen.net/nachricht/aktien/aktie-im-fokus-2-micron-sacken-ab-solider-ausblick-reicht-anlegern-nicht-00-16125317" },
-        { "name": "boerse.de", "title": "Chiphersteller Micron verdient dank KI-Boom glänzend – Aktie sackt ab", "url": "https://www.boerse.de/nachrichten/ROUNDUP-2-Chiphersteller-Micron-verdient-dank-KI-Boom-glaenzend-Aktie-sackt-ab/38777070" },
-        { "name": "tagesschau", "title": "Marktbericht: DAX startet gemächlich in den Tag", "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html" }
-      ],
-      "publishedAt": "2026-12-18T15:00:00Z",
-      "relevance": 70,
-      "size": "normal"
-    },
-    {
-      "id": "virtualbox-fork-plaene",
-      "topic": "tech",
-      "kicker": "VirtualBox",
-      "headline": "VirtualBox vor dem Aus? Ehemalige Entwickler planen einen Fork",
-      "teaser": "Nach dem Abgang wichtiger Entwickler ist die Aktivität bei Oracle eingebrochen. Frühere Teammitglieder wollen das Projekt retten.",
-      "body": [
-        "Um Oracles Virtualisierer VirtualBox steht es schlecht: Im November gab es laut Berichten nur noch vier Commits, alle von einem einzigen Oracle-Entwickler. Langjährige Köpfe des Projekts haben das Unternehmen verlassen, darunter der Entwickler Knut St. Osmundsen. Eine offizielle Aussage von Oracle zur Zukunft gibt es nicht; zuletzt erschien am 15. Dezember Version 7.2.24 mit reinen Sicherheitskorrekturen.",
-        "Laut heise planen ehemalige Teammitglieder nun einen Fork. Da der Kern unter der GPL steht, ist das rechtlich möglich. Das Extension Pack und den Namen VirtualBox könnte ein Fork allerdings nicht in gleicher Form übernehmen."
-      ],
-      "keyPoints": [
-        "Nur vier Commits im November, wichtige Entwickler weg.",
-        "Oracle schweigt zur Zukunft.",
-        "Ex-Entwickler planen einen Fork unter GPL."
-      ],
-      "whyItMatters": "Wenn du VirtualBox für Testumgebungen nutzt, lohnt es sich, Alternativen oder den möglichen Fork im Blick zu behalten.",
-      "image": {
-        "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/8/9/virtualbox-a7a8a7cad0b32ed5.png",
-        "alt": "VirtualBox-Logo",
-        "credit": "heise online"
-      },
-      "sources": [
-        { "name": "heise online", "title": "VirtualBox vor dem Aus? Ehemalige Entwickler planen die Rettung", "url": "https://www.heise.de/news/VirtualBox-vor-dem-Aus-Ehemalige-Entwickler-planen-die-Rettung-11565606.html" },
-        { "name": "Phoronix", "title": "The Apparent End Of The Road For Oracle VirtualBox", "url": "https://phoronix.com/news/Oracle-VirtualBox-Apparent-End" },
-        { "name": "It's FOSS", "title": "Oracle's VirtualBox Has Gone Quiet", "url": "https://itsfoss.com/news/virtualbox-development-slowdown/" }
-      ],
-      "publishedAt": "2026-12-18T09:33:00Z",
-      "relevance": 66,
-      "size": "normal"
-    },
-    {
-      "id": "bundesrat-afd-dobrindt",
-      "topic": "welt",
-      "kicker": "AfD",
-      "headline": "Zehn Länder wollen AfD-Arbeitsgruppe – Dobrindt schlägt Richtergremium vor",
-      "teaser": "Im Bundesrat geht es um die Vorbereitung eines möglichen AfD-Verbotsverfahrens. Der Innenminister hat einen umstrittenen Gegenvorschlag.",
-      "body": [
-        "Zehn Bundesländer wollen im Bundesrat eine Bund-Länder-Arbeitsgruppe zum Umgang mit der AfD einsetzen. Sie soll ergebnisoffen prüfen, ob ein Verbotsverfahren Aussicht auf Erfolg hätte; ein Bericht ist laut Berichten bis November 2027 vorgesehen. Bundesinnenminister Alexander Dobrindt schlägt stattdessen ein unabhängiges Richtergremium vor – ein Ansatz, der laut Tagesschau auf deutliche Kritik stößt.",
-        "Dobrindt hatte sich wiederholt skeptisch zu einem Verbotsverfahren geäußert und wollte zunächst die Entscheidung des Verwaltungsgerichts zur Einstufung der AfD abwarten. Die Tagesschau erklärt in einem FAQ, wie ein Verbotsverfahren ablaufen würde und welche rechtlichen Hürden gelten."
-      ],
-      "keyPoints": [
-        "Zehn Länder für Bund-Länder-Arbeitsgruppe.",
-        "Dobrindt schlägt Richtergremium vor.",
-        "Bericht bis November 2027 geplant."
-      ],
-      "whyItMatters": "Eine der großen innenpolitischen Debatten des Jahres erreicht die nächste Stufe.",
-      "image": {
-        "url": "https://images.tagesschau.de/image/84d3f0fe-050f-45ad-976e-cf0e59fb0d84/AAABm_7gEkw/AAABnSSvrFg/16x9-big/dobrindt-400.jpg?width=1920",
-        "alt": "Bundesinnenminister Alexander Dobrindt",
-        "credit": "tagesschau"
-      },
-      "sources": [
-        { "name": "tagesschau", "title": "Länder-Antrag im Bundesrat zur AfD: Dobrindt legt Gegenvorschlag vor", "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html" },
-        { "name": "tagesschau", "title": "Hätte ein AfD-Verbotsantrag eine Chance?", "url": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html" },
-        { "name": "ZDFheute", "title": "AfD-Prüfverfahren: Mehrere Länder fordern Arbeitsgruppe", "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-pruefverfahren-vorstoss-bundesrat-100.html" }
-      ],
-      "publishedAt": "2026-12-18T09:49:53Z",
-      "relevance": 62,
-      "size": "normal"
-    },
-    {
-      "id": "windows-11-update-panne",
-      "topic": "tech",
-      "kicker": "Windows",
-      "headline": "Dezember-Update für Windows 11 scheitert oft – Microsoft rät notfalls zur Neuinstallation",
-      "teaser": "Der Fehler 0x800f081f bricht viele Installationen ab. Ein Fix hilft nicht immer.",
-      "body": [
-        "Das Dezember-Update für Windows 11 bricht laut Golem häufig mit dem Fehlercode 0x800f081f ab. Microsoft verteilt inzwischen eine Korrektur, die allerdings nicht in allen Fällen hilft.",
-        "Für hartnäckige Fälle rät Microsoft zu einer Neuinstallation von Windows 11."
-      ],
-      "keyPoints": [
-        "Fehler 0x800f081f beim Dezember-Update.",
-        "Microsoft-Fix hilft nicht immer.",
-        "Letzter Ausweg: Neuinstallation."
-      ],
-      "whyItMatters": "Falls dein Windows-Rechner das Update verweigert, weißt du jetzt, woran es liegt.",
-      "image": null,
-      "sources": [
-        { "name": "Golem", "title": "Nach Update-Panne: Microsoft rät zur Neuinstallation von Windows 11", "url": "https://www.golem.de/news/nach-update-panne-microsoft-raet-zur-neuinstallation-von-windows-11-2612-216532.html" }
-      ],
-      "publishedAt": "2026-12-18T07:35:03Z",
-      "relevance": 48,
-      "size": "normal"
-    },
-    {
-      "id": "mtg-beste-echsen",
-      "topic": "mtg",
-      "kicker": "Deckbau",
-      "headline": "Die 41 besten Echsen in Magic – ein Ranking für Tribal-Fans",
-      "teaser": "Seit Bloomburrow sind Echsen ein ernstzunehmender Kreaturentyp. Draftsim sortiert die stärksten.",
-      "body": [
-        "Bloomburrow hat Echsen erstmals zu einem relevanten Kreaturentyp in einem Hauptset gemacht – vergleichbar mit den Minotauren in Theros. Draftsim hat daraus eine Rangliste der 41 besten Echsen in Magic erstellt.",
-        "Für Commander-Spieler ist das eine Grundlage für ein Echsen-Tribal-Deck. Wer ein solches Deck für die neue Bracket-Ordnung baut, findet hier die Kernkarten."
-      ],
-      "keyPoints": [
-        "Ranking der 41 besten Echsen.",
-        "Bloomburrow machte Echsen zum relevanten Typ.",
-        "Basis für Echsen-Tribal im Commander."
-      ],
-      "whyItMatters": "Deckbau-Futter für ein Tribal-Deck – passend zum Bloomburrow-Holiday-Promo dieser Woche.",
-      "image": {
-        "url": "https://draftsim.com/wp-content/uploads/2025/08/Hired-Claw-Illustration-by-Ellie-Livingston.png",
-        "alt": "Kartenillustration von Hired Claw",
-        "credit": "Draftsim"
-      },
-      "sources": [
-        { "name": "Draftsim", "title": "The 41 Best Lizards in Magic Ranked", "url": "https://draftsim.com/mtg-lizards/" }
-      ],
-      "publishedAt": "2026-12-17T20:15:59Z",
-      "relevance": 56,
-      "size": "normal"
-    },
-    {
-      "id": "mtg-marvel-crossovers",
-      "topic": "mtg",
-      "kicker": "Universes Beyond",
-      "headline": "Alle Marvel-Crossover von Magic im Überblick",
-      "teaser": "Passend zu „Avengers: Doomsday“ listet Draftsim sämtliche Marvel-Sets und -Produkte auf.",
-      "body": [
-        "Marvel ist zu einem der größten Partner von Magic geworden. Draftsim hat eine Übersicht aller Marvel-Crossover zusammengestellt – von Secret-Lair-Drops bis zu den größeren Universes-Beyond-Sets.",
-        "Der Zeitpunkt passt: „Avengers: Doomsday“ ist gerade im Kino, und erst kürzlich brachte der „Doomsdrop“ Doctor Doom in den Secret-Lair-Shop. Wer Marvel-Karten für Commander-Decks sucht, bekommt hier einen schnellen Überblick."
-      ],
-      "keyPoints": [
-        "Übersicht aller Marvel-Produkte für Magic.",
-        "Von Secret Lair bis Universes Beyond.",
-        "Passend zum Doomsday-Kinostart."
-      ],
-      "whyItMatters": "Ein Nachschlagewerk, falls du Marvel-Karten für Decks oder Sammlung suchst.",
-      "image": {
-        "url": "https://draftsim.com/wp-content/uploads/2025/09/marvel-magic-sets-main-image.png",
-        "alt": "Marvel-Magic-Sets im Überblick",
-        "credit": "Draftsim"
-      },
-      "sources": [
-        { "name": "Draftsim", "title": "Here's a List of Every Marvel and Magic: the Gathering Crossover Set", "url": "https://draftsim.com/mtg-marvel/" }
-      ],
-      "publishedAt": "2026-12-17T09:17:00Z",
-      "relevance": 50,
-      "size": "normal"
-    }
-  ],
-  "quickHits": [
-    { "topic": "ki", "text": "heise+ zeigt, wie man mit Claude Code und Android Studio eine eigene Abnehm-App mit KI-Agent baut.", "source": "heise online", "url": "https://www.heise.de/ratgeber/Eigene-Abnehm-App-mit-KI-Agent-bauen-11532503.html" },
-    { "topic": "ki", "text": "Simon Willison hat sein LLM-Plugin aktualisiert, das eine bestehende Codex-/ChatGPT-Sitzung für Modellzugriffe nutzt.", "source": "Simon Willison", "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/" },
-    { "topic": "tech", "text": "Angreifer nehmen derzeit Lücken in Barracuda ESG, Drupal, PingAM und SonicWall ins Visier – Updates helfen.", "source": "heise online", "url": "https://www.heise.de/news/Angriffe-auf-Barracuda-ESG-Drupal-PingAM-und-SonicWall-11565434.html" },
-    { "topic": "games", "text": "WoW: Forever testet einen Permadeath-Modus, Spieler fürchten einen zu frühen Start im kommenden Jahr.", "source": "PC Gamer", "url": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/" },
-    { "topic": "welt", "text": "Die Ukraine hat nach russischen Angaben erneut die Krim-Brücke angegriffen, der Verkehr wurde eingestellt.", "source": "tagesschau", "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html" },
-    { "topic": "welt", "text": "Die Linke nominiert NSU-Opfer-Anwältin Seda Başay-Yıldız als Kandidatin für das Amt der Bundespräsidentin.", "source": "tagesschau", "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-nachfolge-nsu-anwaeltin-linkspartei-100.html" },
-    { "topic": "welt", "text": "Bei einem Erdrutsch in Peru sind nach heftigen Regenfällen mindestens 19 Menschen gestorben, darunter viele Kinder.", "source": "tagesschau", "url": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html" },
-    { "topic": "sport", "text": "Der DFB-Bundestag hat die Regionalliga-Reform beschlossen: Ab 2028/29 gibt es nur noch vier Staffeln.", "source": "kicker", "url": "https://www.kicker.de/regionalliga-reform-dfb-bundestag-beschliesst-kompass-modell-1282206/artikel" }
+ "id": "2026-12-18-abend",
+ "label": "Abendausgabe",
+ "generatedAt": "2026-12-18T19:05:00+01:00",
+ "briefing": {
+  "title": "Google zwingt KI-Agenten auf MCP, Schindler übersteht Fehlstart",
+  "text": "Ab Februar 2027 müssen KI-Agenten für den Zugriff auf Google Workspace MCP-Server oder die Workspace-CLI nutzen, sonst drohen enge Kontingente. Broadcom warnt vor 13 teils kritischen VMware-Lücken, über die Angreifer aus virtuellen Maschinen ausbrechen können. Martin Schindler steht nach einem 3:1 in Runde zwei der Darts-WM. Und der Bundesrat hat den Spritpreisdeckel zum neuen Jahr gebilligt.",
+  "points": [
+   {
+    "text": "Google Workspace: Ab 1. Februar 2027 sollen KI-Agenten MCP oder gwscli nutzen.",
+    "article": "google-workspace-agenten-mcp-pflicht"
+   },
+   {
+    "text": "VMware: 13 Lücken, darunter Ausbrüche aus virtuellen Maschinen – Patches sind da.",
+    "article": "vmware-luecken-vm-ausbruch"
+   },
+   {
+    "text": "Darts-WM: Schindler dreht Rückstand gegen Vandenbogaerde, nächster Gegner Sedlacek.",
+    "article": "darts-wm-schindler-runde-zwei"
+   },
+   {
+    "text": "Bundesrat stimmt Spritpreisdeckel zu, die 12-Uhr-Regel fällt.",
+    "article": "bundesrat-spritpreisdeckel"
+   },
+   {
+    "text": "Micron sackt trotz Rekordzahlen ab, der Ausblick enttäuscht.",
+    "article": "micron-kurssturz-ausblick"
+   }
   ]
+ },
+ "articles": [
+  {
+   "id": "google-workspace-agenten-mcp-pflicht",
+   "topic": "ki",
+   "kicker": "MCP",
+   "headline": "Google Workspace: KI-Agenten müssen ab Februar über MCP oder gwscli zugreifen",
+   "teaser": "Wer mit eigenen Agenten direkt die Workspace-REST-APIs anspricht, landet ab dem 1. Februar 2027 in engen Kontingenten.",
+   "body": [
+    "Google ändert die Regeln für KI-Agenten in Workspace. Ab dem 1. Februar 2027 sollen Agenten und ähnliche Werkzeuge auf Gmail, Drive und Co. nur noch über Googles Workspace-MCP-Server oder die Kommandozeile gwscli zugreifen, nicht mehr direkt über die REST-APIs. Grundlage ist laut Berichten ein Zusatz zu den Workspace-Nutzungsbedingungen vom 24. November.",
+    "Wer sich nicht umstellt, wird nicht ausgesperrt, aber auf die Standard-Kontingente begrenzt – unabhängig davon, welche Stufe gebucht ist. Für die MCP-Nutzung gelten eigene Grenzen, etwa 5.000 Anfragen pro Tag, Projekt und Produkt; eine nutzungsabhängige Abrechnung soll ab dem 1. April 2027 folgen. Klassische Integrationen ohne KI sind nicht betroffen.",
+    "Unklar ist die Abgrenzung im Detail: Fachleute streiten, ob schon ein Workflow, der ein Sprachmodell nur zum Klassifizieren nutzt, als Agent gilt. Die Bedingungen verbieten ausdrücklich, Werkzeuge zu verschleiern, um der Einstufung zu entgehen. Betroffene sollten die genaue Formulierung bei Google prüfen."
+   ],
+   "keyPoints": [
+    "Ab 1. Februar 2027: Agenten über MCP-Server oder gwscli.",
+    "Direkte REST-Zugriffe von Agenten nur noch mit Standard-Kontingent.",
+    "MCP-Limit: 5.000 Anfragen pro Tag, Projekt und Produkt.",
+    "Abrechnung für MCP ab 1. April 2027."
+   ],
+   "whyItMatters": "Wenn du Claude Code oder eigene Agenten mit Gmail, Kalender oder Drive verbindest, solltest du deine Integrationen vor Februar auf MCP umstellen.",
+   "image": {
+    "url": "https://ppc.land/content/images/size/w1200/2026/12/google-workspace-mcp-servers-ai-agents-usage-tiers-file-room-service-hatch.jpg",
+    "alt": "Google Workspace: KI-Agenten müssen ab Februar über MCP oder gwscli zugreifen",
+    "credit": "PPC Land"
+   },
+   "sources": [
+    {
+     "name": "PPC Land",
+     "title": "Google forces outside AI agents onto its Workspace servers from February 1",
+     "url": "https://ppc.land/google-forces-outside-ai-agents-onto-its-workspace-servers-from-february-1/"
+    },
+    {
+     "name": "Permit.io",
+     "title": "Google Workspace MCP: Feb 1, 2027 Agent Requirement",
+     "url": "https://www.permit.io/blog/google-workspace-mcp-oauth-client"
+    },
+    {
+     "name": "DEV Community",
+     "title": "Google will require AI agents to use Workspace MCP servers or CLI from February 1",
+     "url": "https://dev.to/axrisi/google-will-require-ai-agents-to-use-workspace-mcp-servers-or-cli-from-february-1-what-gmails-och"
+    }
+   ],
+   "publishedAt": "2026-12-18T10:12:10Z",
+   "relevance": 90,
+   "size": "hero"
+  },
+  {
+   "id": "vmware-luecken-vm-ausbruch",
+   "topic": "tech",
+   "kicker": "Sicherheit",
+   "headline": "13 VMware-Lücken: Angreifer können aus virtuellen Maschinen ausbrechen",
+   "teaser": "Broadcom warnt vor teils kritischen Schwachstellen in mehreren VMware-Produkten. Updates stehen bereit.",
+   "body": [
+    "Broadcom hat 13 teils kritische Sicherheitslücken in mehreren VMware-Produkten geschlossen. Betroffen sind laut heise unter anderem VMware Cloud Foundation und VMware Workstation. Über einige der Lücken können Angreifer aus einer virtuellen Maschine ausbrechen und Schadcode auf dem Host ausführen – das ist bei Virtualisierung der schwerwiegendste Fall, weil die Trennung zwischen Gastsystemen fällt.",
+    "Sicherheitspatches sind verfügbar. VMware stand in diesem Jahr allerdings immer wieder im Visier von Angreifern, zuletzt mit ausgenutzten Lücken in vCenter. Administratoren sollten die Updates zügig einspielen."
+   ],
+   "keyPoints": [
+    "13 Lücken, teils kritisch.",
+    "VM-Ausbruch und Codeausführung möglich.",
+    "Betroffen u. a. Cloud Foundation und Workstation, Patches verfügbar."
+   ],
+   "whyItMatters": "Wenn du VMware Workstation lokal oder VMware-Infrastruktur im Job nutzt: heute aktualisieren.",
+   "image": {
+    "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/7/9/shutterstock_2033447216-fc9dc3875fd6870b.jpeg",
+    "alt": "Symbolbild Sicherheitslücke",
+    "credit": "heise online"
+   },
+   "sources": [
+    {
+     "name": "heise online",
+     "title": "VMware: Angreifer können aus virtuellen Maschinen ausbrechen",
+     "url": "https://www.heise.de/news/VMware-Angreifer-koennen-aus-virtuellen-Maschinen-ausbrechen-11565586.html"
+    },
+    {
+     "name": "Golem",
+     "title": "Broadcom warnt vor kritischen VMware-Lücken",
+     "url": "https://www.golem.de/news/vm-ausbruch-moeglich-broadcom-warnt-vor-kritischen-vmware-luecken-2612-216536.html"
+    }
+   ],
+   "publishedAt": "2026-12-18T08:49:00Z",
+   "relevance": 80,
+   "size": "large"
+  },
+  {
+   "id": "darts-wm-schindler-runde-zwei",
+   "topic": "darts",
+   "kicker": "Darts-WM",
+   "headline": "Nach Fehlstart: Schindler schlägt Vandenbogaerde und steht in Runde zwei",
+   "teaser": "Die deutsche Nummer eins verliert den ersten Satz und gewinnt dann drei in Folge. Nächster Gegner ist Karel Sedlacek.",
+   "body": [
+    "Martin Schindler hat seine Auftakthürde bei der Darts-WM genommen. Gegen den Belgier Mario Vandenbogaerde gab der 30-Jährige zunächst den ersten Satz ab, drehte das Spiel dann aber und gewann mit 3:1. In der zweiten Runde trifft Schindler auf den Tschechen Karel Sedlacek.",
+    "Schindlers Weg im Turnier hat sich durch die Pleiten der Favoriten zuletzt geöffnet: Mit Jonny Clayton ist bereits ein Mitfavorit aus seinem Teil des Turnierbaums ausgeschieden. Am Samstag folgt das deutsche Duell zwischen Ricardo Pietreczko und Daniel Klose."
+   ],
+   "keyPoints": [
+    "Schindler – Vandenbogaerde 3:1.",
+    "Nächster Gegner: Karel Sedlacek.",
+    "Samstag: Pietreczko gegen Klose."
+   ],
+   "whyItMatters": "Die deutsche Nummer eins ist im Turnier – und der Turnierbaum ist offener als erwartet.",
+   "image": {
+    "url": "https://mdb.ad-hoc-news.de/bild/bild-2936016_1200_675.webp",
+    "alt": "Nach Fehlstart: Schindler schlägt Vandenbogaerde und steht in Runde zwei",
+    "credit": "ad-hoc-news (dpa)"
+   },
+   "sources": [
+    {
+     "name": "sport.de",
+     "title": "Liveticker Martin Schindler – Mario Vandenbogaerde 3:1",
+     "url": "https://www.sport.de/darts/pdc-weltmeisterschaft/ma12664781/martin-schindler_mario-vandenbogaerde/liveticker/"
+    },
+    {
+     "name": "ad-hoc-news (dpa)",
+     "title": "Darts-WM: Martin Schindler schlägt Vandenbogaerde nach Fehlstart",
+     "url": "https://www.ad-hoc-news.de/politik/darts-wm-martin-schindler-schlaegt-vandenbogaerde-nach-fehlstart/70687169"
+    }
+   ],
+   "publishedAt": "2026-12-18T16:30:00Z",
+   "relevance": 84,
+   "size": "large"
+  },
+  {
+   "id": "bundesrat-spritpreisdeckel",
+   "topic": "welt",
+   "kicker": "Spritpreise",
+   "headline": "Bundesrat billigt Spritpreisdeckel – die 12-Uhr-Regel fällt",
+   "teaser": "Nach Zugeständnissen des Bundes stimmen die Länder zu. Ab Januar berechnet das Kartellamt tägliche Höchstpreise.",
+   "body": [
+    "Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt. Die Bundesregierung hatte den Ländern zuvor noch Zugeständnisse gemacht und so einen Vermittlungsausschuss verhindert, berichtet die Tagesschau. Beschlossen ist damit auch das Aus der 12-Uhr-Regel, die seit April galt und Tankstellen Preiserhöhungen nur einmal täglich erlaubte.",
+    "Nach dem vom Bundestag beschlossenen Gesetz soll die Markttransparenzstelle beim Bundeskartellamt ab Januar werktäglich Höchstpreise berechnen; greifen könnte der Deckel erstmals am 6. Januar. Ende Dezember läuft zugleich der Tankrabatt von knapp 17 Cent pro Liter aus. Fachleute erwarten nicht, dass der Preisdeckel dessen Wirkung annähernd ausgleicht."
+   ],
+   "keyPoints": [
+    "Bundesrat stimmt Spritpreisdeckel zu.",
+    "12-Uhr-Regel wird abgeschafft.",
+    "Tankrabatt läuft Ende Dezember aus."
+   ],
+   "whyItMatters": "Ab Januar ändert sich das Tanken: Der Rabatt fällt weg, der Deckel soll Ausreißer verhindern.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/a9f242ca-84fb-4473-bb09-f42760583ba8/AAABooitSrI/AAABnSSvrFg/16x9-big/spritpreise-354.jpg?width=1920",
+    "alt": "Preistafel an einer Tankstelle",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Bundesrat beschließt Spritpreisdeckel",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html"
+    },
+    {
+     "name": "beck-aktuell",
+     "title": "Bundestag beschließt Spritpreisdeckel",
+     "url": "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/spritpreisdeckel-12-uhr-regel-tanken-preisdeckel-bundestag-gesetz-2026-12-11"
+    },
+    {
+     "name": "mobiflip",
+     "title": "Spritpreisdeckel beschlossen: Was sich 2027 beim Tanken ändert",
+     "url": "https://www.mobiflip.de/spritpreisdeckel-beschlossen-was-sich-2027-beim-tanken-aendert/"
+    }
+   ],
+   "publishedAt": "2026-12-18T10:23:08Z",
+   "relevance": 72,
+   "size": "large"
+  },
+  {
+   "id": "micron-kurssturz-ausblick",
+   "topic": "neues-thema-y5x",
+   "kicker": "Micron",
+   "headline": "Rekordquartal reicht nicht: Micron-Aktie sackt ab und bremst Chipwerte",
+   "teaser": "Der KI-Boom treibt Microns Zahlen, doch der Ausblick enttäuscht vor allem beim NAND-Speicher.",
+   "body": [
+    "Micron hat dank des KI-Booms Rekordumsatz und Rekordgewinn gemeldet und für das laufende Quartal rund 68 Milliarden Dollar Umsatz in Aussicht gestellt. Trotzdem brach die Aktie ein: Im frühen New Yorker Handel verlor sie laut dpa-AFX gut zehn Prozent. Der Ausblick sei solide, habe aber den großen Optimisten am Markt nicht gereicht.",
+    "Belastend wirkte vor allem, dass Micron beim NAND-Speicher nun weniger zusätzliche Verknappung erwartet als bisher. Die Aktie war in diesem Jahr stark gestiegen und wird laut Berichten etwa dreimal so hoch gehandelt wie zum Jahreswechsel – entsprechend hoch waren die Erwartungen. Die Schwäche zog auch andere Speicherwerte wie Sandisk, Western Digital und Seagate mit. Der DAX war zuvor am großen Verfallstag ruhig in den Tag gestartet."
+   ],
+   "keyPoints": [
+    "Rekordzahlen, Umsatzprognose rund 68 Mrd. Dollar.",
+    "Aktie zeitweise mehr als zehn Prozent im Minus.",
+    "NAND-Ausblick schwächer als erhofft."
+   ],
+   "whyItMatters": "Micron gilt als Gradmesser für den KI-Hardware-Boom – die Reaktion zeigt, wie hoch die Erwartungen inzwischen sind.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/ba8e04f7-e0cb-4620-90a0-7b9be5cafc20/AAABk92lzqA/AAABnSSvrFg/16x9-big/boerse-weihnachten-106.jpg?width=1920",
+    "alt": "Rekordquartal reicht nicht: Micron-Aktie sackt ab und bremst Chipwerte",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "finanzen.net (dpa-AFX)",
+     "title": "Micron sacken ab – 'Solider Ausblick reicht Anlegern nicht'",
+     "url": "https://www.finanzen.net/nachricht/aktien/aktie-im-fokus-2-micron-sacken-ab-solider-ausblick-reicht-anlegern-nicht-00-16125317"
+    },
+    {
+     "name": "boerse.de",
+     "title": "Chiphersteller Micron verdient dank KI-Boom glänzend – Aktie sackt ab",
+     "url": "https://www.boerse.de/nachrichten/ROUNDUP-2-Chiphersteller-Micron-verdient-dank-KI-Boom-glaenzend-Aktie-sackt-ab/38777070"
+    },
+    {
+     "name": "tagesschau",
+     "title": "Marktbericht: DAX startet gemächlich in den Tag",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-18T15:00:00Z",
+   "relevance": 70,
+   "size": "normal"
+  },
+  {
+   "id": "virtualbox-fork-plaene",
+   "topic": "tech",
+   "kicker": "VirtualBox",
+   "headline": "VirtualBox vor dem Aus? Ehemalige Entwickler planen einen Fork",
+   "teaser": "Nach dem Abgang wichtiger Entwickler ist die Aktivität bei Oracle eingebrochen. Frühere Teammitglieder wollen das Projekt retten.",
+   "body": [
+    "Um Oracles Virtualisierer VirtualBox steht es schlecht: Im November gab es laut Berichten nur noch vier Commits, alle von einem einzigen Oracle-Entwickler. Langjährige Köpfe des Projekts haben das Unternehmen verlassen, darunter der Entwickler Knut St. Osmundsen. Eine offizielle Aussage von Oracle zur Zukunft gibt es nicht; zuletzt erschien am 15. Dezember Version 7.2.24 mit reinen Sicherheitskorrekturen.",
+    "Laut heise planen ehemalige Teammitglieder nun einen Fork. Da der Kern unter der GPL steht, ist das rechtlich möglich. Das Extension Pack und den Namen VirtualBox könnte ein Fork allerdings nicht in gleicher Form übernehmen."
+   ],
+   "keyPoints": [
+    "Nur vier Commits im November, wichtige Entwickler weg.",
+    "Oracle schweigt zur Zukunft.",
+    "Ex-Entwickler planen einen Fork unter GPL."
+   ],
+   "whyItMatters": "Wenn du VirtualBox für Testumgebungen nutzt, lohnt es sich, Alternativen oder den möglichen Fork im Blick zu behalten.",
+   "image": {
+    "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/8/9/virtualbox-a7a8a7cad0b32ed5.png",
+    "alt": "VirtualBox-Logo",
+    "credit": "heise online"
+   },
+   "sources": [
+    {
+     "name": "heise online",
+     "title": "VirtualBox vor dem Aus? Ehemalige Entwickler planen die Rettung",
+     "url": "https://www.heise.de/news/VirtualBox-vor-dem-Aus-Ehemalige-Entwickler-planen-die-Rettung-11565606.html"
+    },
+    {
+     "name": "Phoronix",
+     "title": "The Apparent End Of The Road For Oracle VirtualBox",
+     "url": "https://phoronix.com/news/Oracle-VirtualBox-Apparent-End"
+    },
+    {
+     "name": "It's FOSS",
+     "title": "Oracle's VirtualBox Has Gone Quiet",
+     "url": "https://itsfoss.com/news/virtualbox-development-slowdown/"
+    }
+   ],
+   "publishedAt": "2026-12-18T09:33:00Z",
+   "relevance": 66,
+   "size": "normal"
+  },
+  {
+   "id": "bundesrat-afd-dobrindt",
+   "topic": "welt",
+   "kicker": "AfD",
+   "headline": "Zehn Länder wollen AfD-Arbeitsgruppe – Dobrindt schlägt Richtergremium vor",
+   "teaser": "Im Bundesrat geht es um die Vorbereitung eines möglichen AfD-Verbotsverfahrens. Der Innenminister hat einen umstrittenen Gegenvorschlag.",
+   "body": [
+    "Zehn Bundesländer wollen im Bundesrat eine Bund-Länder-Arbeitsgruppe zum Umgang mit der AfD einsetzen. Sie soll ergebnisoffen prüfen, ob ein Verbotsverfahren Aussicht auf Erfolg hätte; ein Bericht ist laut Berichten bis November 2027 vorgesehen. Bundesinnenminister Alexander Dobrindt schlägt stattdessen ein unabhängiges Richtergremium vor – ein Ansatz, der laut Tagesschau auf deutliche Kritik stößt.",
+    "Dobrindt hatte sich wiederholt skeptisch zu einem Verbotsverfahren geäußert und wollte zunächst die Entscheidung des Verwaltungsgerichts zur Einstufung der AfD abwarten. Die Tagesschau erklärt in einem FAQ, wie ein Verbotsverfahren ablaufen würde und welche rechtlichen Hürden gelten."
+   ],
+   "keyPoints": [
+    "Zehn Länder für Bund-Länder-Arbeitsgruppe.",
+    "Dobrindt schlägt Richtergremium vor.",
+    "Bericht bis November 2027 geplant."
+   ],
+   "whyItMatters": "Eine der großen innenpolitischen Debatten des Jahres erreicht die nächste Stufe.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/84d3f0fe-050f-45ad-976e-cf0e59fb0d84/AAABm_7gEkw/AAABnSSvrFg/16x9-big/dobrindt-400.jpg?width=1920",
+    "alt": "Bundesinnenminister Alexander Dobrindt",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Länder-Antrag im Bundesrat zur AfD: Dobrindt legt Gegenvorschlag vor",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html"
+    },
+    {
+     "name": "tagesschau",
+     "title": "Hätte ein AfD-Verbotsantrag eine Chance?",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html"
+    },
+    {
+     "name": "ZDFheute",
+     "title": "AfD-Prüfverfahren: Mehrere Länder fordern Arbeitsgruppe",
+     "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-pruefverfahren-vorstoss-bundesrat-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-18T09:49:53Z",
+   "relevance": 62,
+   "size": "normal"
+  },
+  {
+   "id": "windows-11-update-panne",
+   "topic": "tech",
+   "kicker": "Windows",
+   "headline": "Dezember-Update für Windows 11 scheitert oft – Microsoft rät notfalls zur Neuinstallation",
+   "teaser": "Der Fehler 0x800f081f bricht viele Installationen ab. Ein Fix hilft nicht immer.",
+   "body": [
+    "Das Dezember-Update für Windows 11 bricht laut Golem häufig mit dem Fehlercode 0x800f081f ab. Microsoft verteilt inzwischen eine Korrektur, die allerdings nicht in allen Fällen hilft.",
+    "Für hartnäckige Fälle rät Microsoft zu einer Neuinstallation von Windows 11."
+   ],
+   "keyPoints": [
+    "Fehler 0x800f081f beim Dezember-Update.",
+    "Microsoft-Fix hilft nicht immer.",
+    "Letzter Ausweg: Neuinstallation."
+   ],
+   "whyItMatters": "Falls dein Windows-Rechner das Update verweigert, weißt du jetzt, woran es liegt.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Golem",
+     "title": "Nach Update-Panne: Microsoft rät zur Neuinstallation von Windows 11",
+     "url": "https://www.golem.de/news/nach-update-panne-microsoft-raet-zur-neuinstallation-von-windows-11-2612-216532.html"
+    }
+   ],
+   "publishedAt": "2026-12-18T07:35:03Z",
+   "relevance": 48,
+   "size": "normal"
+  },
+  {
+   "id": "mtg-beste-echsen",
+   "topic": "mtg",
+   "kicker": "Deckbau",
+   "headline": "Die 41 besten Echsen in Magic – ein Ranking für Tribal-Fans",
+   "teaser": "Seit Bloomburrow sind Echsen ein ernstzunehmender Kreaturentyp. Draftsim sortiert die stärksten.",
+   "body": [
+    "Bloomburrow hat Echsen erstmals zu einem relevanten Kreaturentyp in einem Hauptset gemacht – vergleichbar mit den Minotauren in Theros. Draftsim hat daraus eine Rangliste der 41 besten Echsen in Magic erstellt.",
+    "Für Commander-Spieler ist das eine Grundlage für ein Echsen-Tribal-Deck. Wer ein solches Deck für die neue Bracket-Ordnung baut, findet hier die Kernkarten."
+   ],
+   "keyPoints": [
+    "Ranking der 41 besten Echsen.",
+    "Bloomburrow machte Echsen zum relevanten Typ.",
+    "Basis für Echsen-Tribal im Commander."
+   ],
+   "whyItMatters": "Deckbau-Futter für ein Tribal-Deck – passend zum Bloomburrow-Holiday-Promo dieser Woche.",
+   "image": {
+    "url": "https://draftsim.com/wp-content/uploads/2025/08/Hired-Claw-Illustration-by-Ellie-Livingston.png",
+    "alt": "Kartenillustration von Hired Claw",
+    "credit": "Draftsim"
+   },
+   "sources": [
+    {
+     "name": "Draftsim",
+     "title": "The 41 Best Lizards in Magic Ranked",
+     "url": "https://draftsim.com/mtg-lizards/"
+    }
+   ],
+   "publishedAt": "2026-12-17T20:15:59Z",
+   "relevance": 56,
+   "size": "normal"
+  },
+  {
+   "id": "mtg-marvel-crossovers",
+   "topic": "mtg",
+   "kicker": "Universes Beyond",
+   "headline": "Alle Marvel-Crossover von Magic im Überblick",
+   "teaser": "Passend zu „Avengers: Doomsday“ listet Draftsim sämtliche Marvel-Sets und -Produkte auf.",
+   "body": [
+    "Marvel ist zu einem der größten Partner von Magic geworden. Draftsim hat eine Übersicht aller Marvel-Crossover zusammengestellt – von Secret-Lair-Drops bis zu den größeren Universes-Beyond-Sets.",
+    "Der Zeitpunkt passt: „Avengers: Doomsday“ ist gerade im Kino, und erst kürzlich brachte der „Doomsdrop“ Doctor Doom in den Secret-Lair-Shop. Wer Marvel-Karten für Commander-Decks sucht, bekommt hier einen schnellen Überblick."
+   ],
+   "keyPoints": [
+    "Übersicht aller Marvel-Produkte für Magic.",
+    "Von Secret Lair bis Universes Beyond.",
+    "Passend zum Doomsday-Kinostart."
+   ],
+   "whyItMatters": "Ein Nachschlagewerk, falls du Marvel-Karten für Decks oder Sammlung suchst.",
+   "image": {
+    "url": "https://draftsim.com/wp-content/uploads/2025/09/marvel-magic-sets-main-image.png",
+    "alt": "Marvel-Magic-Sets im Überblick",
+    "credit": "Draftsim"
+   },
+   "sources": [
+    {
+     "name": "Draftsim",
+     "title": "Here's a List of Every Marvel and Magic: the Gathering Crossover Set",
+     "url": "https://draftsim.com/mtg-marvel/"
+    }
+   ],
+   "publishedAt": "2026-12-17T09:17:00Z",
+   "relevance": 50,
+   "size": "normal"
+  }
+ ],
+ "quickHits": [
+  {
+   "topic": "ki",
+   "text": "heise+ zeigt, wie man mit Claude Code und Android Studio eine eigene Abnehm-App mit KI-Agent baut.",
+   "source": "heise online",
+   "url": "https://www.heise.de/ratgeber/Eigene-Abnehm-App-mit-KI-Agent-bauen-11532503.html"
+  },
+  {
+   "topic": "ki",
+   "text": "Simon Willison hat sein LLM-Plugin aktualisiert, das eine bestehende Codex-/ChatGPT-Sitzung für Modellzugriffe nutzt.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+  },
+  {
+   "topic": "tech",
+   "text": "Angreifer nehmen derzeit Lücken in Barracuda ESG, Drupal, PingAM und SonicWall ins Visier – Updates helfen.",
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Angriffe-auf-Barracuda-ESG-Drupal-PingAM-und-SonicWall-11565434.html"
+  },
+  {
+   "topic": "games",
+   "text": "WoW: Forever testet einen Permadeath-Modus, Spieler fürchten einen zu frühen Start im kommenden Jahr.",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/"
+  },
+  {
+   "topic": "welt",
+   "text": "Die Ukraine hat nach russischen Angaben erneut die Krim-Brücke angegriffen, der Verkehr wurde eingestellt.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html"
+  },
+  {
+   "topic": "welt",
+   "text": "Die Linke nominiert NSU-Opfer-Anwältin Seda Başay-Yıldız als Kandidatin für das Amt der Bundespräsidentin.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-nachfolge-nsu-anwaeltin-linkspartei-100.html"
+  },
+  {
+   "topic": "welt",
+   "text": "Bei einem Erdrutsch in Peru sind nach heftigen Regenfällen mindestens 19 Menschen gestorben, darunter viele Kinder.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html"
+  },
+  {
+   "topic": "sport",
+   "text": "Der DFB-Bundestag hat die Regionalliga-Reform beschlossen: Ab 2028/29 gibt es nur noch vier Staffeln.",
+   "source": "kicker",
+   "url": "https://www.kicker.de/regionalliga-reform-dfb-bundestag-beschliesst-kompass-modell-1282206/artikel"
+  }
+ ]
 }

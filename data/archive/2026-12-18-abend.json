@@ -47,7 +47,11 @@
     "Abrechnung für MCP ab 1. April 2027."
    ],
    "whyItMatters": "Wenn du Claude Code oder eigene Agenten mit Gmail, Kalender oder Drive verbindest, solltest du deine Integrationen vor Februar auf MCP umstellen.",
-   "image": null,
+   "image": {
+    "url": "https://ppc.land/content/images/size/w1200/2026/12/google-workspace-mcp-servers-ai-agents-usage-tiers-file-room-service-hatch.jpg",
+    "alt": "Google Workspace: KI-Agenten müssen ab Februar über MCP oder gwscli zugreifen",
+    "credit": "PPC Land"
+   },
    "sources": [
     {
      "name": "PPC Land",
@@ -122,7 +126,11 @@
     "Samstag: Pietreczko gegen Klose."
    ],
    "whyItMatters": "Die deutsche Nummer eins ist im Turnier – und der Turnierbaum ist offener als erwartet.",
-   "image": null,
+   "image": {
+    "url": "https://mdb.ad-hoc-news.de/bild/bild-2936016_1200_675.webp",
+    "alt": "Nach Fehlstart: Schindler schlägt Vandenbogaerde und steht in Runde zwei",
+    "credit": "ad-hoc-news (dpa)"
+   },
    "sources": [
     {
      "name": "sport.de",
@@ -197,7 +205,11 @@
     "NAND-Ausblick schwächer als erhofft."
    ],
    "whyItMatters": "Micron gilt als Gradmesser für den KI-Hardware-Boom – die Reaktion zeigt, wie hoch die Erwartungen inzwischen sind.",
-   "image": null,
+   "image": {
+    "url": "https://images.tagesschau.de/image/ba8e04f7-e0cb-4620-90a0-7b9be5cafc20/AAABk92lzqA/AAABnSSvrFg/16x9-big/boerse-weihnachten-106.jpg?width=1920",
+    "alt": "Rekordquartal reicht nicht: Micron-Aktie sackt ab und bremst Chipwerte",
+    "credit": "tagesschau"
+   },
    "sources": [
     {
      "name": "finanzen.net (dpa-AFX)",
