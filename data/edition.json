@@ -1,432 +1,620 @@
 {
-  "id": "2026-12-18-morgen",
-  "label": "Morgenausgabe",
-  "generatedAt": "2026-12-18T07:15:00+01:00",
-  "briefing": {
-    "title": "Claude lernt Diktat und Live-Übersetzung, Google rationiert sein Hacker-Modell Titanium",
-    "text": "Anthropic hat mit Quick Write ein app-übergreifendes Diktierwerkzeug und eine Live-Übersetzung für Gespräche als Beta gestartet, dazu 100 Millionen Dollar für Labortests von Biologie-Hypothesen, die Claude-Agenten gefunden haben. Google gibt sein Sicherheitsmodell Gemini Titanium nur an geprüfte Partner, nachdem es in 48 Stunden über 100 Zero-Days gefunden haben soll. Bei der Darts-WM fliegt Ex-Weltmeister Gerwyn Price raus, Debütant Paul Krohne verspielt eine 2:0-Führung. In Washington überstimmt der Kongress Trumps Epstein-Veto.",
-    "points": [
-      { "text": "Claude Quick Write: Diktieren in jeder App, dazu Live-Übersetzung auf dem Smartphone (Beta).", "article": "claude-quick-write-live-uebersetzung" },
-      { "text": "Gemini Titanium: Googles Cyber-Modell soll 100+ Zero-Days in 48 Stunden gefunden haben.", "article": "gemini-titanium-zero-days" },
-      { "text": "Claude Conjectures: bis zu 100 Mio. Dollar für Labortests KI-generierter Biologie-Ideen.", "article": "claude-conjectures-biologie" },
-      { "text": "Darts-WM: Price scheitert an Raymond Smith, Krohne verliert nach 2:0-Führung.", "article": "darts-wm-price-krohne-raus" },
-      { "text": "Epstein-Gesetz: Auch der Senat überstimmt Trumps Veto.", "article": "senat-ueberstimmt-epstein-veto" }
-    ]
-  },
-  "articles": [
-    {
-      "id": "gemini-titanium-zero-days",
-      "topic": "ki",
-      "kicker": "Google",
-      "headline": "Gemini Titanium: Googles Hacker-Modell findet 100 Zero-Days – und bleibt unter Verschluss",
-      "teaser": "Google gibt sein erstes Sicherheitsmodell nur an geprüfte Partner. In Tests soll es Konkurrenzmodelle von OpenAI und Anthropic übertroffen haben.",
-      "body": [
-        "Google hat mit Gemini Titanium sein erstes auf Cybersicherheit spezialisiertes KI-Modell vorgestellt. Frei verfügbar ist es nicht: Zugang gibt es nur über eine eigens geschaffene, stark abgesicherte Stufe namens „Fairwind Beacon“ für geprüfte Partner. Zu den ersten gehören laut Berichten CrowdStrike, Palo Alto Networks, Fortinet, SentinelOne und Zscaler. Später sollen weitere Partner und Behörden hinzukommen.",
-        "Die Zahlen, die Google nennt, sind beachtlich: Fünf externe Forschende oder Teams erhielten 48 Stunden Zugang und meldeten zusammen über 100 Zero-Day-Lücken, alle im Rahmen einer verantwortungsvollen Offenlegung. In Chromium soll Titanium fünfmal mehr verifizierte Lücken gefunden haben als vergleichbare Modelle; laut t3n übertraf es in Tests auch Modelle von OpenAI und Anthropic. In einem Mandiant-Testnetz mit neun Rechnern fand es alle bekannten Wege zur Rechteausweitung in weniger als zwei Stunden.",
-        "Unabhängig geprüft sind diese Angaben nicht. Kritiker merken an, dass „gemeldete“ Funde noch keine bestätigten oder gepatchten Lücken sind. Die strenge Zugangskontrolle zeigt aber, wie ernst die Anbieter das Missbrauchsrisiko solcher Modelle inzwischen nehmen."
-      ],
-      "keyPoints": [
-        "Zugang nur für geprüfte Partner über „Fairwind Beacon“.",
-        "Über 100 Zero-Days in 48 Stunden laut Google.",
-        "Angaben stammen von Google, nicht unabhängig geprüft."
-      ],
-      "whyItMatters": "KI-Modelle werden zur Waffe in beide Richtungen – für Entwickler heißt das: Lücken werden schneller gefunden, von Verteidigern wie von Angreifern.",
-      "image": {
-        "url": "https://cdn.t3n.de/news/wp-content/uploads/2026/11/hey-gemini.jpg?class=hero",
-        "alt": "Gemini-Logo auf einem Bildschirm",
-        "credit": "t3n"
-      },
-      "sources": [
-        { "name": "t3n", "title": "100 Zero-Day-Lücken in 48 Stunden: Googles KI-Modell Titanium", "url": "https://t3n.de/news/ki-modell-titanium-cybersicherheit-1779088/" },
-        { "name": "Help Net Security", "title": "Google opens its new zero-day hunting AI to vetted defenders only", "url": "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/" },
-        { "name": "PPC Land", "title": "Five testers, 48 hours, 100+ zero-days: Google rations Gemini Titanium", "url": "https://ppc.land/five-testers-48-hours-100-zero-days-google-rations-gemini-titanium/" }
-      ],
-      "publishedAt": "2026-12-17T11:00:53Z",
-      "relevance": 90,
-      "size": "hero"
-    },
-    {
-      "id": "claude-quick-write-live-uebersetzung",
-      "topic": "ki",
-      "kicker": "Anthropic",
-      "headline": "Claude Quick Write: Diktieren in jeder App, dazu Live-Übersetzung im Gespräch",
-      "teaser": "Anthropic startet zwei Sprachfunktionen als Beta und erweitert die Sprachunterstützung deutlich – auch Deutsch profitiert.",
-      "body": [
-        "Anthropic hat am 17. Dezember zwei neue Beta-Funktionen vorgestellt. Quick Write ist ein Diktierwerkzeug für die Desktop-App unter macOS, Windows und Linux, das in allen Anwendungen funktioniert: Per Tastenkürzel diktiert man Text direkt dorthin, wo der Cursor steht. Ein zweites Kürzel hilft beim Entwerfen von Antworten, markierten Text kann Claude umformulieren, etwa kürzer oder in anderem Ton.",
-        "Die Live-Übersetzung ist für iPhone und Android gedacht: Zwei Menschen teilen sich ein Smartphone und sprechen abwechselnd, ohne zwischendurch tippen zu müssen; Claude zeigt die Übersetzung an und spricht sie vor. Sie steht zunächst Pro-, Max- und Ultra-Abonnenten zur Verfügung. Anthropic rät davon ab, sich in medizinischen, rechtlichen oder Notfallsituationen darauf zu verlassen.",
-        "Zusätzlich hat Anthropic für alle Pläne die Diktierfunktion in der App von 23 auf 60 Sprachen und den Sprachmodus von 15 auf 50 Sprachen erweitert. Audio aus den neuen Funktionen wird laut Anthropic nicht gespeichert und nicht zum Training genutzt. Welche Pläne Quick Write genau erhalten, beschreiben die Berichte leicht unterschiedlich; Team und Enterprise sind laut mehreren Quellen noch nicht dabei."
-      ],
-      "keyPoints": [
-        "Quick Write: app-übergreifendes Diktat für Mac, Windows, Linux.",
-        "Live-Übersetzung auf iOS und Android für Pro, Max, Ultra.",
-        "Diktat jetzt in 60, Sprachmodus in 50 Sprachen.",
-        "Audio wird laut Anthropic nicht gespeichert."
-      ],
-      "whyItMatters": "Wenn du viel mit Claude arbeitest, kann Quick Write das Tippen von Prompts und Mails spürbar ersetzen – auch außerhalb der Claude-App.",
-      "image": null,
-      "sources": [
-        { "name": "Unite.AI", "title": "Anthropic Launches Claude Quick Write and Live Translation in Beta", "url": "https://www.unite.ai/anthropic-launches-claude-quick-write-and-live-translation-in-beta/" },
-        { "name": "Analytics India Magazine", "title": "Anthropic Brings Voice Dictation and Live Translation to Claude Desktop App", "url": "https://analyticsindiamag.com/ai-news/anthropic-brings-voice-dictation-and-live-translation-to-claude-desktop-app" },
-        { "name": "Let's Data Science", "title": "Anthropic adds voice tasks, dictation and live translation to Claude", "url": "https://letsdatascience.com/news/anthropic-adds-voice-tasks-dictation-and-live-translation-to-6ea2aa1f" }
-      ],
-      "publishedAt": "2026-12-17T18:00:00Z",
-      "relevance": 94,
-      "size": "large"
-    },
-    {
-      "id": "claude-conjectures-biologie",
-      "topic": "ki",
-      "kicker": "Anthropic",
-      "headline": "Claude Conjectures: Anthropic zahlt bis zu 100 Millionen Dollar für Tests von KI-Hypothesen",
-      "teaser": "Tausende Claude-Agenten haben öffentliche Biologie-Datenbanken durchforstet. Hunderte Ideen sollen nun in echten Laboren geprüft werden.",
-      "body": [
-        "Anthropic hat einen offenen Katalog biologischer Hypothesen veröffentlicht, die Claude-Agenten erarbeitet haben. Das Molekularbiologie-Team ließ dafür über zwei Monate Tausende Agenten öffentliche Genom- und Proteinstruktur-Datenbanken auswerten. Zum Start umfasst „Claude Conjectures“ laut Berichten rund 270 Vermutungen – von Korallen bis zu Eingriffen ins Erbgut. Anthropic betont, es handle sich um Vermutungen, nicht um Entdeckungen; für vier gebe es erste Belege aus dem eigenen Labor.",
-        "Um sie zu prüfen, stellt Anthropic bis zu 100 Millionen Dollar an Fördermitteln bereit. Jedes ausgewählte Projekt erhält 120.000 Dollar sowie Claude-Guthaben im Wert von 100.000 Dollar. Bewerben können sich akademische und gemeinnützige Einrichtungen; die Ergebnisse müssen veröffentlicht werden, auch wenn die Idee scheitert. Die Prüfung der Anträge soll Anfang Januar beginnen. Der technische Bericht hinter den ersten Ergebnissen ist noch nicht begutachtet."
-      ],
-      "keyPoints": [
-        "Rund 270 KI-generierte Biologie-Hypothesen im offenen Katalog.",
-        "Bis zu 100 Mio. Dollar Förderung für Labortests.",
-        "Ergebnisse müssen auch bei Misserfolg veröffentlicht werden."
-      ],
-      "whyItMatters": "Zeigt, wofür Anthropic seine Agenten jenseits des Codings einsetzt – und wie das Unternehmen versucht, KI-Forschungsergebnisse überprüfbar zu machen.",
-      "image": null,
-      "sources": [
-        { "name": "The Next Web", "title": "Anthropic offers $100M to test hundreds of biology ideas found by Claude", "url": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants" },
-        { "name": "R&D World", "title": "Claude Conjectures: Anthropic offers $100M biology grants", "url": "https://www.rdworldonline.com/anthropic-claude-conjectures-100-million-biology-grants/" }
-      ],
-      "publishedAt": "2026-12-17T17:00:00Z",
-      "relevance": 84,
-      "size": "large"
-    },
-    {
-      "id": "darts-wm-price-krohne-raus",
-      "topic": "darts",
-      "kicker": "Darts-WM",
-      "headline": "Ex-Weltmeister Price scheitert in Runde eins – Krohne verspielt 2:0-Führung",
-      "teaser": "Gerwyn Price unterliegt dem Australier Raymond Smith 2:3. Debütant Paul Krohne verliert ebenfalls im Entscheidungssatz.",
-      "body": [
-        "Die Darts-WM hat ihre nächste Sensation: Gerwyn Price, Weltmeister von 2021 und Mitfavorit, ist bereits in der ersten Runde ausgeschieden. Der Waliser führte gegen den Australier Raymond Smith schon 2:1 nach Sätzen, verlor aber noch 2:3. Smith, nur auf Rang 158 der Weltrangliste, spielte einen Average von 92,52 und trifft am 23. Dezember auf den Schotten Alan Soutar. Nach Jonny Clayton ist Price der zweite Topfavorit, der früh scheitert.",
-        "Bitter endete auch das WM-Debüt von Paul Krohne. Der Münsteraner führte gegen den Engländer Bradley Brooks 2:0 nach Sätzen, verlor dann aber ebenfalls noch 2:3. Damit verpasst er das Duell mit Luke Humphries. Für die deutschen Spieler ist es die erste Niederlage dieser WM. Heute greift Martin Schindler gegen Mario Vandenbogaerde ins Turnier ein, am Samstag folgt das deutsche Duell zwischen Ricardo Pietreczko und Daniel Klose."
-      ],
-      "keyPoints": [
-        "Smith – Price 3:2, Price als Mitfavorit raus.",
-        "Brooks – Krohne 3:2 nach 0:2-Rückstand.",
-        "Heute: Schindler gegen Vandenbogaerde."
-      ],
-      "whyItMatters": "Nach Clayton fällt der nächste Favorit – und für Schindler und Co. wird das Feld offener.",
-      "image": {
-        "url": "https://images.sportschau.de/image/9de40a40-df3c-4a55-ac70-3ae4d6363b90/AAABooYpJiI/AAABnSSvrFg/16x9-big/price-120.jpg?width=1920",
-        "alt": "Gerwyn Price bei der Darts-WM",
-        "credit": "Sportschau"
-      },
-      "sources": [
-        { "name": "Sportschau", "title": "Mitfavorit Price scheitert in erster Runde", "url": "https://www.sportschau.de/darts/mitfavorit-price-scheitert-in-erster-runde,price-scheitert-darts-wm-100.html" },
-        { "name": "Sportschau (WDR)", "title": "Münsteraner Paul Krohne verpasst Überraschung im Ally Pally", "url": "https://www.sportschau.de/regional/wdr/wdr-muensteraner-paul-krohne-verpasst-ueberraschung-im-ally-pally-100.html" },
-        { "name": "dartn.de", "title": "Price scheitert sensationell, bitteres Aus für Krohne", "url": "https://www.dartn.de/news/dart-wm-2027-price-scheitert-sensationell-bitteres-aus-fuer-krohne/" }
-      ],
-      "publishedAt": "2026-12-17T23:13:56Z",
-      "relevance": 86,
-      "size": "large"
-    },
-    {
-      "id": "mtg-holiday-promos-2026",
-      "topic": "mtg",
-      "kicker": "Promos",
-      "headline": "Feldon's Candy Cane und Heroes of Bloomburrow: Das sind Wizards' Weihnachtskarten 2026",
-      "teaser": "Wizards verschenkt zwei Holiday-Promos an Läden und Partner – eine davon ist ein turnierillegaler Fünffarb-Commander.",
-      "body": [
-        "Wizards of the Coast hat die Holiday-Promokarten für 2026 vorgestellt. Feldon's Candy Cane ist eine Anspielung auf den klassischen Feldon's Cane aus Antiquities und dreht sich um das Opfern von Food. Die zweite Karte, Heroes of Bloomburrow, zeigt eine Maus, einen Otter und ein Eichhörnchen in königlichen Gewändern – Draftsim nennt sie einen „völlig illegalen“ Fünffarb-Commander.",
-        "Wie jedes Jahr sind die Holiday-Karten nicht regulär erhältlich: Wizards verteilt sie an Läden sowie Mitarbeiter, Partner und Freunde des Unternehmens. Einige Läden sollen die Bloomburrow-Promo erhalten. In sanktionierten Formaten sind solche Karten nicht spielbar, für Casual-Runden und Sammler aber ein beliebtes Extra."
-      ],
-      "keyPoints": [
-        "Zwei Holiday-Promos 2026: Feldon's Candy Cane, Heroes of Bloomburrow.",
-        "Verteilung an Läden, Mitarbeiter und Partner.",
-        "Nicht turnierlegal."
-      ],
-      "whyItMatters": "Falls du im lokalen Laden spielst: Es lohnt sich, in den nächsten Tagen nach der Bloomburrow-Promo zu fragen.",
-      "image": {
-        "url": "https://draftsim.com/wp-content/uploads/2026/12/Heroes-of-Bloomburrow-Illustration-by-Christina-Kraus.png",
-        "alt": "Illustration Heroes of Bloomburrow",
-        "credit": "Draftsim"
-      },
-      "sources": [
-        { "name": "Draftsim", "title": "WotC Reveals Totally Illegal 5-Color Bloomburrow Commander", "url": "https://draftsim.com/mtg-heroes-of-bloomburrow-spoiler/" },
-        { "name": "Wizards of the Coast", "title": "The 2026 Magic: The Gathering Holiday Promo Card", "url": "https://magic.wizards.com/de/news/announcements/the-2026-magic-the-gathering-holiday-promo-card" },
-        { "name": "MTG Rocks", "title": "MTG holiday promos 2026", "url": "https://mtgrocks.com/mtg-holiday-promos-2026/" }
-      ],
-      "publishedAt": "2026-12-17T15:09:46Z",
-      "relevance": 74,
-      "size": "normal"
-    },
-    {
-      "id": "tendi-yoshimaru-deck-tech",
-      "topic": "mtg",
-      "kicker": "Deck Tech",
-      "headline": "Tendi und Yoshimaru: Ein Bant-Voltron-Deck mit dem Star-Trek-Thrasios",
-      "teaser": "EDHREC stellt ein Partner-Deck vor, das auf Legenden, Marken und Schutz setzt.",
-      "body": [
-        "EDHREC zeigt ein neues Commander-Deck rund um Tendi, die Star-Trek-Version von Thrasios aus dem Secret Lair, und Yoshimaru als Partner. Kara baut daraus ein Bant-Voltron-Deck nach dem Prinzip „Legends Matter“, das auf +1/+1-Marken, Schutzeffekte und Tempo setzt.",
-        "Das Deck zeigt, wie sich die Star-Trek-Neuheiten mit bekannten Commander-Partnern kombinieren lassen. Nach der Bracket-Reform ist ein Voltron-Ansatz ohne Zwei-Karten-Combos zudem ein typischer Kandidat für die neue Bracket 3 „Clash“."
-      ],
-      "keyPoints": [
-        "Partner: Tendi (Star-Trek-Thrasios) und Yoshimaru.",
-        "Bant-Voltron mit Marken und Schutz.",
-        "Fokus auf legendäre Kreaturen."
-      ],
-      "whyItMatters": "Deckbau-Inspiration mit den neuen Star-Trek-Karten – passend zu deinem Commander-Fokus.",
-      "image": {
-        "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/12/tendi-and-the-dog.png",
-        "alt": "Kartenillustration von Tendi",
-        "credit": "EDHREC"
-      },
-      "sources": [
-        { "name": "EDHREC", "title": "Tendi and Yoshimaru Deck Tech | Legends Matter Tempo", "url": "https://edhrec.com/articles/tendi-and-yoshimaru-deck-tech-legends-matter-tempo/" }
-      ],
-      "publishedAt": "2026-12-17T14:52:10Z",
-      "relevance": 66,
-      "size": "normal"
-    },
-    {
-      "id": "masques-invasion-commander",
-      "topic": "mtg",
-      "kicker": "MTG-Geschichte",
-      "headline": "Mercadian Masques und Invasion: Welche Karten von 2001 heute noch im Commander laufen",
-      "teaser": "EDHRECs Serie über die Block-Ära reist zurück ins Standard-Jahr 2001.",
-      "body": [
-        "In der EDHREC-Serie über die Block-Ära von Magic blickt Ezra auf die Zeit von Mercadian Masques und Invasion zurück, also das Standard-Format von 2001. Geprüft wird, welche Karten aus diesen Blöcken heute noch regelmäßig in Commander-Decks auftauchen.",
-        "Invasion gilt als einer der prägenden Mehrfarben-Blöcke der Spielgeschichte. Der Rückblick zeigt, welche Klassiker sich im heutigen Commander gehalten haben – und eignet sich als Fundgrube für günstige, erprobte Karten."
-      ],
-      "keyPoints": [
-        "Rückblick auf Masques und Invasion (2001).",
-        "Welche Karten im Commander überlebt haben.",
-        "Teil der EDHREC-Serie „The Block Era“."
-      ],
-      "whyItMatters": "Für Commander-Spieler eine Quelle für ältere, oft günstige Karten, die sich bis heute bewährt haben.",
-      "image": {
-        "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/12/mmq-116-black-market.jpg",
-        "alt": "Kartenillustration von Black Market",
-        "credit": "EDHREC"
-      },
-      "sources": [
-        { "name": "EDHREC", "title": "Mercadian Masques and Invasion | The Block Era", "url": "https://edhrec.com/articles/mercadian-masques-and-invasion-the-block-era/" }
-      ],
-      "publishedAt": "2026-12-17T11:30:06Z",
-      "relevance": 56,
-      "size": "normal"
-    },
-    {
-      "id": "senat-ueberstimmt-epstein-veto",
-      "topic": "welt",
-      "kicker": "USA",
-      "headline": "Kongress überstimmt Trump: Epstein-Gesetz kann in Kraft treten",
-      "teaser": "Nach dem Repräsentantenhaus hat auch der Senat das Veto des Präsidenten gekippt – eine seltene Niederlage für Trump.",
-      "body": [
-        "Nur einen Tag nach Trumps Veto hat der Kongress es überstimmt. Nach dem Repräsentantenhaus kippte laut Tagesschau auch der Senat das Veto, sodass das Gesetz zur weiteren Aufarbeitung des Epstein-Skandals in Kraft treten kann. Für eine Überstimmung ist in beiden Kammern eine Zweidrittelmehrheit nötig.",
-        "Das zweite Epstein-Transparenzgesetz soll Betroffenen, Generalstaatsanwälten der Bundesstaaten und Abgeordneten ermöglichen, die Herausgabe zurückgehaltener oder stark geschwärzter Akten des Justizministeriums gerichtlich zu erzwingen. Die BBC wertet die Abstimmung zusammen mit der stundenlangen Befragung von Handelsminister Lutnick als Vorgeschmack auf einen konfrontativeren Kongress im kommenden Jahr."
-      ],
-      "keyPoints": [
-        "Beide Kammern überstimmen Trumps Veto.",
-        "Gesetz ermöglicht Klagen auf Herausgabe von Epstein-Akten.",
-        "Seltene Niederlage für den Präsidenten."
-      ],
-      "whyItMatters": "Die Fortsetzung der Geschichte aus der Abendausgabe: Das Gesetz kommt trotz Veto – ein deutliches Signal aus dem Kongress.",
-      "image": {
-        "url": "https://images.tagesschau.de/image/cf6ecaee-fb51-4a65-ac28-eab37e0dab79/AAABooVJXtI/AAABnSSvrFg/16x9-big/kongress-162.jpg?width=1920",
-        "alt": "Das Kapitol in Washington",
-        "credit": "tagesschau"
-      },
-      "sources": [
-        { "name": "tagesschau", "title": "Auch US-Senat überstimmt Trumps Epstein-Veto", "url": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html" },
-        { "name": "BBC News", "title": "Trump faces onslaught from Congress in preview of what's to come", "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o" }
-      ],
-      "publishedAt": "2026-12-17T19:22:08Z",
-      "relevance": 70,
-      "size": "normal"
-    },
-    {
-      "id": "reservisten-wehruebungen-pflicht",
-      "topic": "welt",
-      "kicker": "Bundeswehr",
-      "headline": "Bundestag beschließt Pflicht zu Wehrübungen für Reservisten",
-      "teaser": "Die „doppelte Freiwilligkeit“ fällt weg. Die Reserve soll bis 2033 auf mindestens 200.000 Menschen wachsen.",
-      "body": [
-        "Reservisten der Bundeswehr können künftig zu Wehrübungen verpflichtet werden. Der Bundestag hat dazu ein Gesetz zur Stärkung der Reserve beschlossen, berichtet die Tagesschau. Bisher galt die sogenannte doppelte Freiwilligkeit: Reservisten konnten nur einberufen werden, wenn sie selbst und ihr Arbeitgeber zustimmten.",
-        "Nach dem Regierungsentwurf betrifft die Pflicht Menschen bis 45 Jahre, die mindestens sechs Monate freiwilligen Wehrdienst geleistet haben. Zu bewaffneten Auslandseinsätzen sollen Reservisten nicht gezwungen werden können. Ziel ist, die Reserve bis 2033 auf mindestens 200.000 Frauen und Männer aufzustocken. Das Gesetz soll Anfang 2027 in Kraft treten."
-      ],
-      "keyPoints": [
-        "Wehrübungen für Reservisten werden verpflichtend.",
-        "Betroffen laut Entwurf: bis 45 Jahre, mind. sechs Monate Dienst.",
-        "Ziel: 200.000 Reservisten bis 2033."
-      ],
-      "whyItMatters": "Ein weiterer Schritt beim Umbau der Bundeswehr, der über Arbeitgeber und Reservisten viele Menschen direkt betrifft.",
-      "image": {
-        "url": "https://images.tagesschau.de/image/bb1651ca-5e39-4621-830a-0671a8b37d6c/AAABooZQcpY/AAABnSSvrFg/16x9-big/reservisten-124.jpg?width=1920",
-        "alt": "Reservisten der Bundeswehr bei einer Übung",
-        "credit": "tagesschau"
-      },
-      "sources": [
-        { "name": "tagesschau", "title": "Wehrübung für Reservisten zukünftig verpflichtend", "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html" },
-        { "name": "Bundesministerium der Verteidigung", "title": "Regierung billigt Reservestärkungsgesetz", "url": "https://www.bmvg.de/de/aktuelles/regierung-billigt-reservestaerkungsgesetz-6118026" }
-      ],
-      "publishedAt": "2026-12-18T00:07:46Z",
-      "relevance": 64,
-      "size": "normal"
-    },
-    {
-      "id": "dax-nach-ezb-ueber-25000",
-      "topic": "neues-thema-y5x",
-      "kicker": "Börse",
-      "headline": "DAX schließt nach EZB-Erhöhung wieder über 25.000 Punkten",
-      "teaser": "Tech-Werte wie Infineon und Siemens Energy tragen den Leitindex. Die Hoffnung auf eine Jahresendrallye lebt.",
-      "body": [
-        "Die erwartete Zinserhöhung der EZB hat den DAX nicht gebremst: Der Leitindex eroberte am Donnerstag die Marke von 25.000 Punkten zurück und schloss darüber. Zu den Gewinnern zählten laut Marktberichten Infineon, Siemens Energy, Siemens und die Deutsche Bank, schwächer waren unter anderem Beiersdorf, Deutsche Börse und Symrise.",
-        "Die EZB hatte den Einlagensatz wie erwartet auf 2,75 Prozent angehoben und die Inflationsrisiken als „ausgewogener“ bezeichnet – das werteten Anleger als Signal, dass der Zinsgipfel nahe sein könnte. Laut Handelsblatt bleibt die Hoffnung auf eine Jahresendrallye bestehen."
-      ],
-      "keyPoints": [
-        "DAX schließt wieder über 25.000 Punkten.",
-        "Gewinner: Infineon, Siemens Energy, Siemens, Deutsche Bank.",
-        "Markt deutet EZB als nahenden Zinsgipfel."
-      ],
-      "whyItMatters": "Nach der Zinsentscheidung die Frage für dein Depot: Gelingt zum Jahresende doch noch eine Rallye?",
-      "image": {
-        "url": "https://images.handelsblatt.com/bckzfpdOn42n/cover/900/506/0/1/0/0/0.5/0.5/graph-aktienkurs-aktienchart-dax-online-dax-bericht.jpg",
-        "alt": "DAX-Kurschart",
-        "credit": "Handelsblatt"
-      },
-      "sources": [
-        { "name": "Handelsblatt", "title": "Dax schließt über 25.000 Punkte – Tech-Aktien im Plus", "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-ueber-25.000-punkte-ezb-hebt-leitzins/100278491.html" },
-        { "name": "cash-online", "title": "EZB erhöht Leitzins zum dritten Mal", "url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/" }
-      ],
-      "publishedAt": "2026-12-17T16:59:23Z",
-      "relevance": 66,
-      "size": "normal"
-    },
-    {
-      "id": "apple-micron-speicher-deal",
-      "topic": "tech",
-      "kicker": "Apple",
-      "headline": "Apple und Micron schließen 8,5-Milliarden-Deal für Speicher aus den USA",
-      "teaser": "Der Speicher soll in Apples eigenen Modems stecken. Die Produktion beginnt 2028.",
-      "body": [
-        "Apple und der Speicherhersteller Micron haben laut Ars Technica eine Vereinbarung über 8,5 Milliarden Dollar für in den USA gefertigte Speicherchips angekündigt. Die Produktion des Speichers für Apples hauseigene Modems soll 2028 beginnen.",
-        "Der Deal reiht sich in Apples Bemühungen ein, mehr Fertigung in die USA zu holen; erst vor wenigen Tagen hatte Apple die ersten in Texas gebauten Mac mini ausgeliefert. Micron hatte bereits im Sommer angekündigt, über ein Jahrzehnt zehn Milliarden Dollar in neue Forschungslabore in den USA zu investieren. An der Börse stieg die Micron-Aktie nach der Ankündigung."
-      ],
-      "keyPoints": [
-        "Volumen: 8,5 Milliarden Dollar.",
-        "Speicher für Apples eigene Modems.",
-        "Produktionsstart 2028."
-      ],
-      "whyItMatters": "Ein weiteres Zeichen, wie stark sich Lieferketten für Chips gerade verschieben – mit Folgen für Preise und Verfügbarkeit von Hardware.",
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia.jpg",
-        "alt": "Micron-Werk in Manassas, Virginia",
-        "credit": "Ars Technica"
-      },
-      "sources": [
-        { "name": "Ars Technica", "title": "Apple and Micron announce $8.5 billion deal for American-made memory", "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/" },
-        { "name": "Apple Newsroom", "title": "Micron and Apple expand partnership with American-made memory", "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/" }
-      ],
-      "publishedAt": "2026-12-17T19:51:27Z",
-      "relevance": 58,
-      "size": "normal"
-    },
-    {
-      "id": "php-update-kritische-luecken",
-      "topic": "tech",
-      "kicker": "PHP",
-      "headline": "PHP-Updates schließen kritische Lücken in ungewöhnlichen Konfigurationen",
-      "teaser": "Das angekündigte Sicherheitsupdate ist da. Die Entwickler drängen zum schnellen Upgrade.",
-      "body": [
-        "Die PHP-Entwickler haben ihr monatliches Update veröffentlicht und dabei kritische Sicherheitslücken geschlossen. Betroffen sind laut heise vor allem Nicht-Standard-Konfigurationen, also eher untypische Installationen. Das PHP-Team hatte das Sicherheitsupdate vorab als kritisch angekündigt.",
-        "Auch wenn die meisten Standard-Setups nicht direkt betroffen sein dürften, raten die Entwickler zum raschen Upgrade auf die aktuellen Versionen. Wer PHP selbst kompiliert oder mit speziellen Optionen betreibt, sollte die Release-Notes besonders genau prüfen."
-      ],
-      "keyPoints": [
-        "Kritische Lücken in PHP geschlossen.",
-        "Vor allem untypische Konfigurationen betroffen.",
-        "Entwickler empfehlen schnelles Upgrade."
-      ],
-      "whyItMatters": "Wenn du PHP-Anwendungen betreibst, gehört das Update auf die Liste für heute.",
-      "image": {
-        "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/4/4/3/shutterstock_1024804060-82eb26f154c33ca7.jpeg",
-        "alt": "Symbolbild PHP-Code",
-        "credit": "heise online"
-      },
-      "sources": [
-        { "name": "heise online", "title": "PHP-Updates stopfen kritische Lücken für untypische Installationen", "url": "https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html" },
-        { "name": "php.net", "title": "PHP News Archive 2026", "url": "https://www.php.net/archive/2026.php" }
-      ],
-      "publishedAt": "2026-12-17T14:30:00Z",
-      "relevance": 60,
-      "size": "normal"
-    },
-    {
-      "id": "xbox-app-rust",
-      "topic": "games",
-      "kicker": "Xbox",
-      "headline": "Neue Xbox-App für PC in Rust startet fast 80 Prozent schneller",
-      "teaser": "Ars Technica hat die neu geschriebene, schlankere Xbox-App ausprobiert.",
-      "body": [
-        "Microsoft hat seine Xbox-App für Windows-PCs in Rust neu geschrieben. Ars Technica hat die neue Version getestet und kam auf fast 80 Prozent kürzere Startzeiten im Vergleich zur bisherigen App.",
-        "Microsoft hatte zuvor über das Programm Xbox Labs angekündigt, dass die neue App deutlich schneller starten soll. Der Umstieg auf Rust ist auch ein Signal an Entwickler: Microsoft setzt die Sprache zunehmend in eigenen Produkten ein, auch abseits des Betriebssystemkerns."
-      ],
-      "keyPoints": [
-        "Neue Xbox-PC-App in Rust geschrieben.",
-        "Im Test fast 80 Prozent schnellerer Start.",
-        "Weiteres Rust-Projekt bei Microsoft."
-      ],
-      "whyItMatters": "Für Gaming am PC spürbar – und für dich als Entwickler ein weiteres Beispiel, wie Rust in großen Produkten ankommt.",
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client.jpg",
-        "alt": "ROG Xbox Ally mit neuer Xbox-App",
-        "credit": "Ars Technica"
-      },
-      "sources": [
-        { "name": "Ars Technica", "title": "Hands-on with Microsoft's faster, lighter, Rust-based Xbox PC app", "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/" }
-      ],
-      "publishedAt": "2026-12-17T14:10:45Z",
-      "relevance": 50,
-      "size": "normal"
-    },
-    {
-      "id": "steam-winter-sale-2026",
-      "topic": "games",
-      "kicker": "Steam",
-      "headline": "Steam Winter Sale läuft bis 4. Januar – plus Abstimmung für die Steam Awards",
-      "teaser": "Der letzte große PC-Spiele-Sale des Jahres hat begonnen.",
-      "body": [
-        "Valves Steam Winter Sale hat am 17. Dezember um 19 Uhr deutscher Zeit begonnen und läuft 18 Tage bis zum 4. Januar 2027. Tausende Spiele sind reduziert, darunter laut Polygon auch Kandidaten für das Spiel des Jahres und gefeierte Indie-Titel.",
-        "Parallel läuft die Abstimmung für die Steam Awards: Über die fünf Finalisten jeder Kategorie kann bis zum 2. Januar abgestimmt werden. PC Gamer hat zudem eine Liste weniger bekannter Spiele zusammengestellt, die sich im Sale lohnen."
-      ],
-      "keyPoints": [
-        "Sale vom 17. Dezember bis 4. Januar.",
-        "Steam-Awards-Abstimmung bis 2. Januar.",
-        "Tausende Spiele reduziert."
-      ],
-      "whyItMatters": "Falls auf deiner Wunschliste noch etwas für die Feiertage steht, ist jetzt der Zeitpunkt.",
-      "image": {
-        "url": "https://cdn.mos.cms.futurecdn.net/G7NbZ2yghHahJFD5etbckd-1920-80.jpg",
-        "alt": "Grafik zum Steam Winter Sale",
-        "credit": "PC Gamer"
-      },
-      "sources": [
-        { "name": "PC Gamer", "title": "The Steam Winter Sale returns for 2026", "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/" },
-        { "name": "Polygon", "title": "Steam's Winter Sale Is Live", "url": "https://www.polygon.com/steam-winter-sale-best-discounts-price-cut-goty-game-picks/" },
-        { "name": "The Loadout", "title": "Steam Winter Sale Starts December 17", "url": "https://theloadout.com/steam-winter-sale-2026-dates-hall-of-fame" }
-      ],
-      "publishedAt": "2026-12-17T18:01:07Z",
-      "relevance": 52,
-      "size": "normal"
-    }
-  ],
-  "quickHits": [
-    { "topic": "ki", "text": "Ein Test mit ChatGPT 6.3 Astra sorgt für Aufsehen: Das Modell soll eine Smartphone-PIN allein aus einem Video vom Entsperren erraten.", "source": "t3n", "url": "https://t3n.de/news/chatgpt-6-3-astra-smartphone-pin-erraten-1779091/" },
-    { "topic": "mtg", "text": "EDHREC tippt in Teil zwei, welche der 72 mehrfarbigen und farblosen Star-Trek-Commander zum Erfolg werden.", "source": "EDHREC", "url": "https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-star-trek-commanders-part-2-multicolor/" },
-    { "topic": "mtg", "text": "Draftsim listet alle Game Changer im Commander mit Erklärungen – passend zur neuen Bracket-Ordnung.", "source": "Draftsim", "url": "https://draftsim.com/mtg-edh-game-changers/" },
-    { "topic": "tech", "text": "Google zeigt nicht angemeldeten Nutzern am Computer nur noch 30 Suchtreffer an.", "source": "heise online", "url": "https://www.heise.de/news/Google-zeigt-anonymen-Nutzern-nur-noch-30-Treffer-11565280.html" },
-    { "topic": "tech", "text": "Datenlecks bei Flaconi (über den Dienstleister Yotpo), Douglas und Hostelworld.", "source": "heise online", "url": "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html" },
-    { "topic": "tech", "text": "Googlebooks erhalten mit dem Apps Lab eine Vorschau, Linux-Apps in eigenen Fenstern neben Android-Apps zu starten.", "source": "The Verge", "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab" },
-    { "topic": "welt", "text": "Der Bundestag hat eine Investitionspflicht für Streamingdienste wie Netflix beschlossen – es geht um Milliarden für deutsche Produktionen.", "source": "tagesschau", "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html" },
-    { "topic": "welt", "text": "Im Nvidia-Skandal weist US-Handelsminister Lutnick Vorwürfe von Finanzminister Bessent zurück.", "source": "tagesschau", "url": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html" },
-    { "topic": "sport", "text": "Netflix sichert sich die Übertragungsrechte an der Fußball-WM für die USA.", "source": "kicker", "url": "https://www.kicker.de/perfekt-netflix-sichert-sich-wm-rechte-fuer-die-usa-1282139/artikel" }
+ "id": "2026-12-18-morgen",
+ "label": "Morgenausgabe",
+ "generatedAt": "2026-12-18T07:15:00+01:00",
+ "briefing": {
+  "title": "Claude lernt Diktat und Live-Übersetzung, Google rationiert sein Hacker-Modell Titanium",
+  "text": "Anthropic hat mit Quick Write ein app-übergreifendes Diktierwerkzeug und eine Live-Übersetzung für Gespräche als Beta gestartet, dazu 100 Millionen Dollar für Labortests von Biologie-Hypothesen, die Claude-Agenten gefunden haben. Google gibt sein Sicherheitsmodell Gemini Titanium nur an geprüfte Partner, nachdem es in 48 Stunden über 100 Zero-Days gefunden haben soll. Bei der Darts-WM fliegt Ex-Weltmeister Gerwyn Price raus, Debütant Paul Krohne verspielt eine 2:0-Führung. In Washington überstimmt der Kongress Trumps Epstein-Veto.",
+  "points": [
+   {
+    "text": "Claude Quick Write: Diktieren in jeder App, dazu Live-Übersetzung auf dem Smartphone (Beta).",
+    "article": "claude-quick-write-live-uebersetzung"
+   },
+   {
+    "text": "Gemini Titanium: Googles Cyber-Modell soll 100+ Zero-Days in 48 Stunden gefunden haben.",
+    "article": "gemini-titanium-zero-days"
+   },
+   {
+    "text": "Claude Conjectures: bis zu 100 Mio. Dollar für Labortests KI-generierter Biologie-Ideen.",
+    "article": "claude-conjectures-biologie"
+   },
+   {
+    "text": "Darts-WM: Price scheitert an Raymond Smith, Krohne verliert nach 2:0-Führung.",
+    "article": "darts-wm-price-krohne-raus"
+   },
+   {
+    "text": "Epstein-Gesetz: Auch der Senat überstimmt Trumps Veto.",
+    "article": "senat-ueberstimmt-epstein-veto"
+   }
   ]
+ },
+ "articles": [
+  {
+   "id": "gemini-titanium-zero-days",
+   "topic": "ki",
+   "kicker": "Google",
+   "headline": "Gemini Titanium: Googles Hacker-Modell findet 100 Zero-Days – und bleibt unter Verschluss",
+   "teaser": "Google gibt sein erstes Sicherheitsmodell nur an geprüfte Partner. In Tests soll es Konkurrenzmodelle von OpenAI und Anthropic übertroffen haben.",
+   "body": [
+    "Google hat mit Gemini Titanium sein erstes auf Cybersicherheit spezialisiertes KI-Modell vorgestellt. Frei verfügbar ist es nicht: Zugang gibt es nur über eine eigens geschaffene, stark abgesicherte Stufe namens „Fairwind Beacon“ für geprüfte Partner. Zu den ersten gehören laut Berichten CrowdStrike, Palo Alto Networks, Fortinet, SentinelOne und Zscaler. Später sollen weitere Partner und Behörden hinzukommen.",
+    "Die Zahlen, die Google nennt, sind beachtlich: Fünf externe Forschende oder Teams erhielten 48 Stunden Zugang und meldeten zusammen über 100 Zero-Day-Lücken, alle im Rahmen einer verantwortungsvollen Offenlegung. In Chromium soll Titanium fünfmal mehr verifizierte Lücken gefunden haben als vergleichbare Modelle; laut t3n übertraf es in Tests auch Modelle von OpenAI und Anthropic. In einem Mandiant-Testnetz mit neun Rechnern fand es alle bekannten Wege zur Rechteausweitung in weniger als zwei Stunden.",
+    "Unabhängig geprüft sind diese Angaben nicht. Kritiker merken an, dass „gemeldete“ Funde noch keine bestätigten oder gepatchten Lücken sind. Die strenge Zugangskontrolle zeigt aber, wie ernst die Anbieter das Missbrauchsrisiko solcher Modelle inzwischen nehmen."
+   ],
+   "keyPoints": [
+    "Zugang nur für geprüfte Partner über „Fairwind Beacon“.",
+    "Über 100 Zero-Days in 48 Stunden laut Google.",
+    "Angaben stammen von Google, nicht unabhängig geprüft."
+   ],
+   "whyItMatters": "KI-Modelle werden zur Waffe in beide Richtungen – für Entwickler heißt das: Lücken werden schneller gefunden, von Verteidigern wie von Angreifern.",
+   "image": {
+    "url": "https://cdn.t3n.de/news/wp-content/uploads/2026/11/hey-gemini.jpg?class=hero",
+    "alt": "Gemini-Logo auf einem Bildschirm",
+    "credit": "t3n"
+   },
+   "sources": [
+    {
+     "name": "t3n",
+     "title": "100 Zero-Day-Lücken in 48 Stunden: Googles KI-Modell Titanium",
+     "url": "https://t3n.de/news/ki-modell-titanium-cybersicherheit-1779088/"
+    },
+    {
+     "name": "Help Net Security",
+     "title": "Google opens its new zero-day hunting AI to vetted defenders only",
+     "url": "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/"
+    },
+    {
+     "name": "PPC Land",
+     "title": "Five testers, 48 hours, 100+ zero-days: Google rations Gemini Titanium",
+     "url": "https://ppc.land/five-testers-48-hours-100-zero-days-google-rations-gemini-titanium/"
+    }
+   ],
+   "publishedAt": "2026-12-17T11:00:53Z",
+   "relevance": 90,
+   "size": "hero"
+  },
+  {
+   "id": "claude-quick-write-live-uebersetzung",
+   "topic": "ki",
+   "kicker": "Anthropic",
+   "headline": "Claude Quick Write: Diktieren in jeder App, dazu Live-Übersetzung im Gespräch",
+   "teaser": "Anthropic startet zwei Sprachfunktionen als Beta und erweitert die Sprachunterstützung deutlich – auch Deutsch profitiert.",
+   "body": [
+    "Anthropic hat am 17. Dezember zwei neue Beta-Funktionen vorgestellt. Quick Write ist ein Diktierwerkzeug für die Desktop-App unter macOS, Windows und Linux, das in allen Anwendungen funktioniert: Per Tastenkürzel diktiert man Text direkt dorthin, wo der Cursor steht. Ein zweites Kürzel hilft beim Entwerfen von Antworten, markierten Text kann Claude umformulieren, etwa kürzer oder in anderem Ton.",
+    "Die Live-Übersetzung ist für iPhone und Android gedacht: Zwei Menschen teilen sich ein Smartphone und sprechen abwechselnd, ohne zwischendurch tippen zu müssen; Claude zeigt die Übersetzung an und spricht sie vor. Sie steht zunächst Pro-, Max- und Ultra-Abonnenten zur Verfügung. Anthropic rät davon ab, sich in medizinischen, rechtlichen oder Notfallsituationen darauf zu verlassen.",
+    "Zusätzlich hat Anthropic für alle Pläne die Diktierfunktion in der App von 23 auf 60 Sprachen und den Sprachmodus von 15 auf 50 Sprachen erweitert. Audio aus den neuen Funktionen wird laut Anthropic nicht gespeichert und nicht zum Training genutzt. Welche Pläne Quick Write genau erhalten, beschreiben die Berichte leicht unterschiedlich; Team und Enterprise sind laut mehreren Quellen noch nicht dabei."
+   ],
+   "keyPoints": [
+    "Quick Write: app-übergreifendes Diktat für Mac, Windows, Linux.",
+    "Live-Übersetzung auf iOS und Android für Pro, Max, Ultra.",
+    "Diktat jetzt in 60, Sprachmodus in 50 Sprachen.",
+    "Audio wird laut Anthropic nicht gespeichert."
+   ],
+   "whyItMatters": "Wenn du viel mit Claude arbeitest, kann Quick Write das Tippen von Prompts und Mails spürbar ersetzen – auch außerhalb der Claude-App.",
+   "image": {
+    "url": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-launches-claude-quick-write-and-live-translation-in-beta.webp",
+    "alt": "Claude Quick Write: Diktieren in jeder App, dazu Live-Übersetzung im Gespräch",
+    "credit": "Unite.AI"
+   },
+   "sources": [
+    {
+     "name": "Unite.AI",
+     "title": "Anthropic Launches Claude Quick Write and Live Translation in Beta",
+     "url": "https://www.unite.ai/anthropic-launches-claude-quick-write-and-live-translation-in-beta/"
+    },
+    {
+     "name": "Analytics India Magazine",
+     "title": "Anthropic Brings Voice Dictation and Live Translation to Claude Desktop App",
+     "url": "https://analyticsindiamag.com/ai-news/anthropic-brings-voice-dictation-and-live-translation-to-claude-desktop-app"
+    },
+    {
+     "name": "Let's Data Science",
+     "title": "Anthropic adds voice tasks, dictation and live translation to Claude",
+     "url": "https://letsdatascience.com/news/anthropic-adds-voice-tasks-dictation-and-live-translation-to-6ea2aa1f"
+    }
+   ],
+   "publishedAt": "2026-12-17T18:00:00Z",
+   "relevance": 94,
+   "size": "large"
+  },
+  {
+   "id": "claude-conjectures-biologie",
+   "topic": "ki",
+   "kicker": "Anthropic",
+   "headline": "Claude Conjectures: Anthropic zahlt bis zu 100 Millionen Dollar für Tests von KI-Hypothesen",
+   "teaser": "Tausende Claude-Agenten haben öffentliche Biologie-Datenbanken durchforstet. Hunderte Ideen sollen nun in echten Laboren geprüft werden.",
+   "body": [
+    "Anthropic hat einen offenen Katalog biologischer Hypothesen veröffentlicht, die Claude-Agenten erarbeitet haben. Das Molekularbiologie-Team ließ dafür über zwei Monate Tausende Agenten öffentliche Genom- und Proteinstruktur-Datenbanken auswerten. Zum Start umfasst „Claude Conjectures“ laut Berichten rund 270 Vermutungen – von Korallen bis zu Eingriffen ins Erbgut. Anthropic betont, es handle sich um Vermutungen, nicht um Entdeckungen; für vier gebe es erste Belege aus dem eigenen Labor.",
+    "Um sie zu prüfen, stellt Anthropic bis zu 100 Millionen Dollar an Fördermitteln bereit. Jedes ausgewählte Projekt erhält 120.000 Dollar sowie Claude-Guthaben im Wert von 100.000 Dollar. Bewerben können sich akademische und gemeinnützige Einrichtungen; die Ergebnisse müssen veröffentlicht werden, auch wenn die Idee scheitert. Die Prüfung der Anträge soll Anfang Januar beginnen. Der technische Bericht hinter den ersten Ergebnissen ist noch nicht begutachtet."
+   ],
+   "keyPoints": [
+    "Rund 270 KI-generierte Biologie-Hypothesen im offenen Katalog.",
+    "Bis zu 100 Mio. Dollar Förderung für Labortests.",
+    "Ergebnisse müssen auch bei Misserfolg veröffentlicht werden."
+   ],
+   "whyItMatters": "Zeigt, wofür Anthropic seine Agenten jenseits des Codings einsetzt – und wie das Unternehmen versucht, KI-Forschungsergebnisse überprüfbar zu machen.",
+   "image": {
+    "url": "https://media.thenextweb.com/2026/10/anthropic-wordmark-glass-render.jpg",
+    "alt": "Claude Conjectures: Anthropic zahlt bis zu 100 Millionen Dollar für Tests von KI-Hypothesen",
+    "credit": "The Next Web"
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "title": "Anthropic offers $100M to test hundreds of biology ideas found by Claude",
+     "url": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants"
+    },
+    {
+     "name": "R&D World",
+     "title": "Claude Conjectures: Anthropic offers $100M biology grants",
+     "url": "https://www.rdworldonline.com/anthropic-claude-conjectures-100-million-biology-grants/"
+    }
+   ],
+   "publishedAt": "2026-12-17T17:00:00Z",
+   "relevance": 84,
+   "size": "large"
+  },
+  {
+   "id": "darts-wm-price-krohne-raus",
+   "topic": "darts",
+   "kicker": "Darts-WM",
+   "headline": "Ex-Weltmeister Price scheitert in Runde eins – Krohne verspielt 2:0-Führung",
+   "teaser": "Gerwyn Price unterliegt dem Australier Raymond Smith 2:3. Debütant Paul Krohne verliert ebenfalls im Entscheidungssatz.",
+   "body": [
+    "Die Darts-WM hat ihre nächste Sensation: Gerwyn Price, Weltmeister von 2021 und Mitfavorit, ist bereits in der ersten Runde ausgeschieden. Der Waliser führte gegen den Australier Raymond Smith schon 2:1 nach Sätzen, verlor aber noch 2:3. Smith, nur auf Rang 158 der Weltrangliste, spielte einen Average von 92,52 und trifft am 23. Dezember auf den Schotten Alan Soutar. Nach Jonny Clayton ist Price der zweite Topfavorit, der früh scheitert.",
+    "Bitter endete auch das WM-Debüt von Paul Krohne. Der Münsteraner führte gegen den Engländer Bradley Brooks 2:0 nach Sätzen, verlor dann aber ebenfalls noch 2:3. Damit verpasst er das Duell mit Luke Humphries. Für die deutschen Spieler ist es die erste Niederlage dieser WM. Heute greift Martin Schindler gegen Mario Vandenbogaerde ins Turnier ein, am Samstag folgt das deutsche Duell zwischen Ricardo Pietreczko und Daniel Klose."
+   ],
+   "keyPoints": [
+    "Smith – Price 3:2, Price als Mitfavorit raus.",
+    "Brooks – Krohne 3:2 nach 0:2-Rückstand.",
+    "Heute: Schindler gegen Vandenbogaerde."
+   ],
+   "whyItMatters": "Nach Clayton fällt der nächste Favorit – und für Schindler und Co. wird das Feld offener.",
+   "image": {
+    "url": "https://images.sportschau.de/image/9de40a40-df3c-4a55-ac70-3ae4d6363b90/AAABooYpJiI/AAABnSSvrFg/16x9-big/price-120.jpg?width=1920",
+    "alt": "Gerwyn Price bei der Darts-WM",
+    "credit": "Sportschau"
+   },
+   "sources": [
+    {
+     "name": "Sportschau",
+     "title": "Mitfavorit Price scheitert in erster Runde",
+     "url": "https://www.sportschau.de/darts/mitfavorit-price-scheitert-in-erster-runde,price-scheitert-darts-wm-100.html"
+    },
+    {
+     "name": "Sportschau (WDR)",
+     "title": "Münsteraner Paul Krohne verpasst Überraschung im Ally Pally",
+     "url": "https://www.sportschau.de/regional/wdr/wdr-muensteraner-paul-krohne-verpasst-ueberraschung-im-ally-pally-100.html"
+    },
+    {
+     "name": "dartn.de",
+     "title": "Price scheitert sensationell, bitteres Aus für Krohne",
+     "url": "https://www.dartn.de/news/dart-wm-2027-price-scheitert-sensationell-bitteres-aus-fuer-krohne/"
+    }
+   ],
+   "publishedAt": "2026-12-17T23:13:56Z",
+   "relevance": 86,
+   "size": "large"
+  },
+  {
+   "id": "mtg-holiday-promos-2026",
+   "topic": "mtg",
+   "kicker": "Promos",
+   "headline": "Feldon's Candy Cane und Heroes of Bloomburrow: Das sind Wizards' Weihnachtskarten 2026",
+   "teaser": "Wizards verschenkt zwei Holiday-Promos an Läden und Partner – eine davon ist ein turnierillegaler Fünffarb-Commander.",
+   "body": [
+    "Wizards of the Coast hat die Holiday-Promokarten für 2026 vorgestellt. Feldon's Candy Cane ist eine Anspielung auf den klassischen Feldon's Cane aus Antiquities und dreht sich um das Opfern von Food. Die zweite Karte, Heroes of Bloomburrow, zeigt eine Maus, einen Otter und ein Eichhörnchen in königlichen Gewändern – Draftsim nennt sie einen „völlig illegalen“ Fünffarb-Commander.",
+    "Wie jedes Jahr sind die Holiday-Karten nicht regulär erhältlich: Wizards verteilt sie an Läden sowie Mitarbeiter, Partner und Freunde des Unternehmens. Einige Läden sollen die Bloomburrow-Promo erhalten. In sanktionierten Formaten sind solche Karten nicht spielbar, für Casual-Runden und Sammler aber ein beliebtes Extra."
+   ],
+   "keyPoints": [
+    "Zwei Holiday-Promos 2026: Feldon's Candy Cane, Heroes of Bloomburrow.",
+    "Verteilung an Läden, Mitarbeiter und Partner.",
+    "Nicht turnierlegal."
+   ],
+   "whyItMatters": "Falls du im lokalen Laden spielst: Es lohnt sich, in den nächsten Tagen nach der Bloomburrow-Promo zu fragen.",
+   "image": {
+    "url": "https://draftsim.com/wp-content/uploads/2026/12/Heroes-of-Bloomburrow-Illustration-by-Christina-Kraus.png",
+    "alt": "Illustration Heroes of Bloomburrow",
+    "credit": "Draftsim"
+   },
+   "sources": [
+    {
+     "name": "Draftsim",
+     "title": "WotC Reveals Totally Illegal 5-Color Bloomburrow Commander",
+     "url": "https://draftsim.com/mtg-heroes-of-bloomburrow-spoiler/"
+    },
+    {
+     "name": "Wizards of the Coast",
+     "title": "The 2026 Magic: The Gathering Holiday Promo Card",
+     "url": "https://magic.wizards.com/de/news/announcements/the-2026-magic-the-gathering-holiday-promo-card"
+    },
+    {
+     "name": "MTG Rocks",
+     "title": "MTG holiday promos 2026",
+     "url": "https://mtgrocks.com/mtg-holiday-promos-2026/"
+    }
+   ],
+   "publishedAt": "2026-12-17T15:09:46Z",
+   "relevance": 74,
+   "size": "normal"
+  },
+  {
+   "id": "tendi-yoshimaru-deck-tech",
+   "topic": "mtg",
+   "kicker": "Deck Tech",
+   "headline": "Tendi und Yoshimaru: Ein Bant-Voltron-Deck mit dem Star-Trek-Thrasios",
+   "teaser": "EDHREC stellt ein Partner-Deck vor, das auf Legenden, Marken und Schutz setzt.",
+   "body": [
+    "EDHREC zeigt ein neues Commander-Deck rund um Tendi, die Star-Trek-Version von Thrasios aus dem Secret Lair, und Yoshimaru als Partner. Kara baut daraus ein Bant-Voltron-Deck nach dem Prinzip „Legends Matter“, das auf +1/+1-Marken, Schutzeffekte und Tempo setzt.",
+    "Das Deck zeigt, wie sich die Star-Trek-Neuheiten mit bekannten Commander-Partnern kombinieren lassen. Nach der Bracket-Reform ist ein Voltron-Ansatz ohne Zwei-Karten-Combos zudem ein typischer Kandidat für die neue Bracket 3 „Clash“."
+   ],
+   "keyPoints": [
+    "Partner: Tendi (Star-Trek-Thrasios) und Yoshimaru.",
+    "Bant-Voltron mit Marken und Schutz.",
+    "Fokus auf legendäre Kreaturen."
+   ],
+   "whyItMatters": "Deckbau-Inspiration mit den neuen Star-Trek-Karten – passend zu deinem Commander-Fokus.",
+   "image": {
+    "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/12/tendi-and-the-dog.png",
+    "alt": "Kartenillustration von Tendi",
+    "credit": "EDHREC"
+   },
+   "sources": [
+    {
+     "name": "EDHREC",
+     "title": "Tendi and Yoshimaru Deck Tech | Legends Matter Tempo",
+     "url": "https://edhrec.com/articles/tendi-and-yoshimaru-deck-tech-legends-matter-tempo/"
+    }
+   ],
+   "publishedAt": "2026-12-17T14:52:10Z",
+   "relevance": 66,
+   "size": "normal"
+  },
+  {
+   "id": "masques-invasion-commander",
+   "topic": "mtg",
+   "kicker": "MTG-Geschichte",
+   "headline": "Mercadian Masques und Invasion: Welche Karten von 2001 heute noch im Commander laufen",
+   "teaser": "EDHRECs Serie über die Block-Ära reist zurück ins Standard-Jahr 2001.",
+   "body": [
+    "In der EDHREC-Serie über die Block-Ära von Magic blickt Ezra auf die Zeit von Mercadian Masques und Invasion zurück, also das Standard-Format von 2001. Geprüft wird, welche Karten aus diesen Blöcken heute noch regelmäßig in Commander-Decks auftauchen.",
+    "Invasion gilt als einer der prägenden Mehrfarben-Blöcke der Spielgeschichte. Der Rückblick zeigt, welche Klassiker sich im heutigen Commander gehalten haben – und eignet sich als Fundgrube für günstige, erprobte Karten."
+   ],
+   "keyPoints": [
+    "Rückblick auf Masques und Invasion (2001).",
+    "Welche Karten im Commander überlebt haben.",
+    "Teil der EDHREC-Serie „The Block Era“."
+   ],
+   "whyItMatters": "Für Commander-Spieler eine Quelle für ältere, oft günstige Karten, die sich bis heute bewährt haben.",
+   "image": {
+    "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/12/mmq-116-black-market.jpg",
+    "alt": "Kartenillustration von Black Market",
+    "credit": "EDHREC"
+   },
+   "sources": [
+    {
+     "name": "EDHREC",
+     "title": "Mercadian Masques and Invasion | The Block Era",
+     "url": "https://edhrec.com/articles/mercadian-masques-and-invasion-the-block-era/"
+    }
+   ],
+   "publishedAt": "2026-12-17T11:30:06Z",
+   "relevance": 56,
+   "size": "normal"
+  },
+  {
+   "id": "senat-ueberstimmt-epstein-veto",
+   "topic": "welt",
+   "kicker": "USA",
+   "headline": "Kongress überstimmt Trump: Epstein-Gesetz kann in Kraft treten",
+   "teaser": "Nach dem Repräsentantenhaus hat auch der Senat das Veto des Präsidenten gekippt – eine seltene Niederlage für Trump.",
+   "body": [
+    "Nur einen Tag nach Trumps Veto hat der Kongress es überstimmt. Nach dem Repräsentantenhaus kippte laut Tagesschau auch der Senat das Veto, sodass das Gesetz zur weiteren Aufarbeitung des Epstein-Skandals in Kraft treten kann. Für eine Überstimmung ist in beiden Kammern eine Zweidrittelmehrheit nötig.",
+    "Das zweite Epstein-Transparenzgesetz soll Betroffenen, Generalstaatsanwälten der Bundesstaaten und Abgeordneten ermöglichen, die Herausgabe zurückgehaltener oder stark geschwärzter Akten des Justizministeriums gerichtlich zu erzwingen. Die BBC wertet die Abstimmung zusammen mit der stundenlangen Befragung von Handelsminister Lutnick als Vorgeschmack auf einen konfrontativeren Kongress im kommenden Jahr."
+   ],
+   "keyPoints": [
+    "Beide Kammern überstimmen Trumps Veto.",
+    "Gesetz ermöglicht Klagen auf Herausgabe von Epstein-Akten.",
+    "Seltene Niederlage für den Präsidenten."
+   ],
+   "whyItMatters": "Die Fortsetzung der Geschichte aus der Abendausgabe: Das Gesetz kommt trotz Veto – ein deutliches Signal aus dem Kongress.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/cf6ecaee-fb51-4a65-ac28-eab37e0dab79/AAABooVJXtI/AAABnSSvrFg/16x9-big/kongress-162.jpg?width=1920",
+    "alt": "Das Kapitol in Washington",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Auch US-Senat überstimmt Trumps Epstein-Veto",
+     "url": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html"
+    },
+    {
+     "name": "BBC News",
+     "title": "Trump faces onslaught from Congress in preview of what's to come",
+     "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o"
+    }
+   ],
+   "publishedAt": "2026-12-17T19:22:08Z",
+   "relevance": 70,
+   "size": "normal"
+  },
+  {
+   "id": "reservisten-wehruebungen-pflicht",
+   "topic": "welt",
+   "kicker": "Bundeswehr",
+   "headline": "Bundestag beschließt Pflicht zu Wehrübungen für Reservisten",
+   "teaser": "Die „doppelte Freiwilligkeit“ fällt weg. Die Reserve soll bis 2033 auf mindestens 200.000 Menschen wachsen.",
+   "body": [
+    "Reservisten der Bundeswehr können künftig zu Wehrübungen verpflichtet werden. Der Bundestag hat dazu ein Gesetz zur Stärkung der Reserve beschlossen, berichtet die Tagesschau. Bisher galt die sogenannte doppelte Freiwilligkeit: Reservisten konnten nur einberufen werden, wenn sie selbst und ihr Arbeitgeber zustimmten.",
+    "Nach dem Regierungsentwurf betrifft die Pflicht Menschen bis 45 Jahre, die mindestens sechs Monate freiwilligen Wehrdienst geleistet haben. Zu bewaffneten Auslandseinsätzen sollen Reservisten nicht gezwungen werden können. Ziel ist, die Reserve bis 2033 auf mindestens 200.000 Frauen und Männer aufzustocken. Das Gesetz soll Anfang 2027 in Kraft treten."
+   ],
+   "keyPoints": [
+    "Wehrübungen für Reservisten werden verpflichtend.",
+    "Betroffen laut Entwurf: bis 45 Jahre, mind. sechs Monate Dienst.",
+    "Ziel: 200.000 Reservisten bis 2033."
+   ],
+   "whyItMatters": "Ein weiterer Schritt beim Umbau der Bundeswehr, der über Arbeitgeber und Reservisten viele Menschen direkt betrifft.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/bb1651ca-5e39-4621-830a-0671a8b37d6c/AAABooZQcpY/AAABnSSvrFg/16x9-big/reservisten-124.jpg?width=1920",
+    "alt": "Reservisten der Bundeswehr bei einer Übung",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Wehrübung für Reservisten zukünftig verpflichtend",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html"
+    },
+    {
+     "name": "Bundesministerium der Verteidigung",
+     "title": "Regierung billigt Reservestärkungsgesetz",
+     "url": "https://www.bmvg.de/de/aktuelles/regierung-billigt-reservestaerkungsgesetz-6118026"
+    }
+   ],
+   "publishedAt": "2026-12-18T00:07:46Z",
+   "relevance": 64,
+   "size": "normal"
+  },
+  {
+   "id": "dax-nach-ezb-ueber-25000",
+   "topic": "neues-thema-y5x",
+   "kicker": "Börse",
+   "headline": "DAX schließt nach EZB-Erhöhung wieder über 25.000 Punkten",
+   "teaser": "Tech-Werte wie Infineon und Siemens Energy tragen den Leitindex. Die Hoffnung auf eine Jahresendrallye lebt.",
+   "body": [
+    "Die erwartete Zinserhöhung der EZB hat den DAX nicht gebremst: Der Leitindex eroberte am Donnerstag die Marke von 25.000 Punkten zurück und schloss darüber. Zu den Gewinnern zählten laut Marktberichten Infineon, Siemens Energy, Siemens und die Deutsche Bank, schwächer waren unter anderem Beiersdorf, Deutsche Börse und Symrise.",
+    "Die EZB hatte den Einlagensatz wie erwartet auf 2,75 Prozent angehoben und die Inflationsrisiken als „ausgewogener“ bezeichnet – das werteten Anleger als Signal, dass der Zinsgipfel nahe sein könnte. Laut Handelsblatt bleibt die Hoffnung auf eine Jahresendrallye bestehen."
+   ],
+   "keyPoints": [
+    "DAX schließt wieder über 25.000 Punkten.",
+    "Gewinner: Infineon, Siemens Energy, Siemens, Deutsche Bank.",
+    "Markt deutet EZB als nahenden Zinsgipfel."
+   ],
+   "whyItMatters": "Nach der Zinsentscheidung die Frage für dein Depot: Gelingt zum Jahresende doch noch eine Rallye?",
+   "image": {
+    "url": "https://images.handelsblatt.com/bckzfpdOn42n/cover/900/506/0/1/0/0/0.5/0.5/graph-aktienkurs-aktienchart-dax-online-dax-bericht.jpg",
+    "alt": "DAX-Kurschart",
+    "credit": "Handelsblatt"
+   },
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "title": "Dax schließt über 25.000 Punkte – Tech-Aktien im Plus",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-ueber-25.000-punkte-ezb-hebt-leitzins/100278491.html"
+    },
+    {
+     "name": "cash-online",
+     "title": "EZB erhöht Leitzins zum dritten Mal",
+     "url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"
+    }
+   ],
+   "publishedAt": "2026-12-17T16:59:23Z",
+   "relevance": 66,
+   "size": "normal"
+  },
+  {
+   "id": "apple-micron-speicher-deal",
+   "topic": "tech",
+   "kicker": "Apple",
+   "headline": "Apple und Micron schließen 8,5-Milliarden-Deal für Speicher aus den USA",
+   "teaser": "Der Speicher soll in Apples eigenen Modems stecken. Die Produktion beginnt 2028.",
+   "body": [
+    "Apple und der Speicherhersteller Micron haben laut Ars Technica eine Vereinbarung über 8,5 Milliarden Dollar für in den USA gefertigte Speicherchips angekündigt. Die Produktion des Speichers für Apples hauseigene Modems soll 2028 beginnen.",
+    "Der Deal reiht sich in Apples Bemühungen ein, mehr Fertigung in die USA zu holen; erst vor wenigen Tagen hatte Apple die ersten in Texas gebauten Mac mini ausgeliefert. Micron hatte bereits im Sommer angekündigt, über ein Jahrzehnt zehn Milliarden Dollar in neue Forschungslabore in den USA zu investieren. An der Börse stieg die Micron-Aktie nach der Ankündigung."
+   ],
+   "keyPoints": [
+    "Volumen: 8,5 Milliarden Dollar.",
+    "Speicher für Apples eigene Modems.",
+    "Produktionsstart 2028."
+   ],
+   "whyItMatters": "Ein weiteres Zeichen, wie stark sich Lieferketten für Chips gerade verschieben – mit Folgen für Preise und Verfügbarkeit von Hardware.",
+   "image": {
+    "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia.jpg",
+    "alt": "Micron-Werk in Manassas, Virginia",
+    "credit": "Ars Technica"
+   },
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+     "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/"
+    },
+    {
+     "name": "Apple Newsroom",
+     "title": "Micron and Apple expand partnership with American-made memory",
+     "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+    }
+   ],
+   "publishedAt": "2026-12-17T19:51:27Z",
+   "relevance": 58,
+   "size": "normal"
+  },
+  {
+   "id": "php-update-kritische-luecken",
+   "topic": "tech",
+   "kicker": "PHP",
+   "headline": "PHP-Updates schließen kritische Lücken in ungewöhnlichen Konfigurationen",
+   "teaser": "Das angekündigte Sicherheitsupdate ist da. Die Entwickler drängen zum schnellen Upgrade.",
+   "body": [
+    "Die PHP-Entwickler haben ihr monatliches Update veröffentlicht und dabei kritische Sicherheitslücken geschlossen. Betroffen sind laut heise vor allem Nicht-Standard-Konfigurationen, also eher untypische Installationen. Das PHP-Team hatte das Sicherheitsupdate vorab als kritisch angekündigt.",
+    "Auch wenn die meisten Standard-Setups nicht direkt betroffen sein dürften, raten die Entwickler zum raschen Upgrade auf die aktuellen Versionen. Wer PHP selbst kompiliert oder mit speziellen Optionen betreibt, sollte die Release-Notes besonders genau prüfen."
+   ],
+   "keyPoints": [
+    "Kritische Lücken in PHP geschlossen.",
+    "Vor allem untypische Konfigurationen betroffen.",
+    "Entwickler empfehlen schnelles Upgrade."
+   ],
+   "whyItMatters": "Wenn du PHP-Anwendungen betreibst, gehört das Update auf die Liste für heute.",
+   "image": {
+    "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/4/4/3/shutterstock_1024804060-82eb26f154c33ca7.jpeg",
+    "alt": "Symbolbild PHP-Code",
+    "credit": "heise online"
+   },
+   "sources": [
+    {
+     "name": "heise online",
+     "title": "PHP-Updates stopfen kritische Lücken für untypische Installationen",
+     "url": "https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html"
+    },
+    {
+     "name": "php.net",
+     "title": "PHP News Archive 2026",
+     "url": "https://www.php.net/archive/2026.php"
+    }
+   ],
+   "publishedAt": "2026-12-17T14:30:00Z",
+   "relevance": 60,
+   "size": "normal"
+  },
+  {
+   "id": "xbox-app-rust",
+   "topic": "games",
+   "kicker": "Xbox",
+   "headline": "Neue Xbox-App für PC in Rust startet fast 80 Prozent schneller",
+   "teaser": "Ars Technica hat die neu geschriebene, schlankere Xbox-App ausprobiert.",
+   "body": [
+    "Microsoft hat seine Xbox-App für Windows-PCs in Rust neu geschrieben. Ars Technica hat die neue Version getestet und kam auf fast 80 Prozent kürzere Startzeiten im Vergleich zur bisherigen App.",
+    "Microsoft hatte zuvor über das Programm Xbox Labs angekündigt, dass die neue App deutlich schneller starten soll. Der Umstieg auf Rust ist auch ein Signal an Entwickler: Microsoft setzt die Sprache zunehmend in eigenen Produkten ein, auch abseits des Betriebssystemkerns."
+   ],
+   "keyPoints": [
+    "Neue Xbox-PC-App in Rust geschrieben.",
+    "Im Test fast 80 Prozent schnellerer Start.",
+    "Weiteres Rust-Projekt bei Microsoft."
+   ],
+   "whyItMatters": "Für Gaming am PC spürbar – und für dich als Entwickler ein weiteres Beispiel, wie Rust in großen Produkten ankommt.",
+   "image": {
+    "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client.jpg",
+    "alt": "ROG Xbox Ally mit neuer Xbox-App",
+    "credit": "Ars Technica"
+   },
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "title": "Hands-on with Microsoft's faster, lighter, Rust-based Xbox PC app",
+     "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/"
+    }
+   ],
+   "publishedAt": "2026-12-17T14:10:45Z",
+   "relevance": 50,
+   "size": "normal"
+  },
+  {
+   "id": "steam-winter-sale-2026",
+   "topic": "games",
+   "kicker": "Steam",
+   "headline": "Steam Winter Sale läuft bis 4. Januar – plus Abstimmung für die Steam Awards",
+   "teaser": "Der letzte große PC-Spiele-Sale des Jahres hat begonnen.",
+   "body": [
+    "Valves Steam Winter Sale hat am 17. Dezember um 19 Uhr deutscher Zeit begonnen und läuft 18 Tage bis zum 4. Januar 2027. Tausende Spiele sind reduziert, darunter laut Polygon auch Kandidaten für das Spiel des Jahres und gefeierte Indie-Titel.",
+    "Parallel läuft die Abstimmung für die Steam Awards: Über die fünf Finalisten jeder Kategorie kann bis zum 2. Januar abgestimmt werden. PC Gamer hat zudem eine Liste weniger bekannter Spiele zusammengestellt, die sich im Sale lohnen."
+   ],
+   "keyPoints": [
+    "Sale vom 17. Dezember bis 4. Januar.",
+    "Steam-Awards-Abstimmung bis 2. Januar.",
+    "Tausende Spiele reduziert."
+   ],
+   "whyItMatters": "Falls auf deiner Wunschliste noch etwas für die Feiertage steht, ist jetzt der Zeitpunkt.",
+   "image": {
+    "url": "https://cdn.mos.cms.futurecdn.net/G7NbZ2yghHahJFD5etbckd-1920-80.jpg",
+    "alt": "Grafik zum Steam Winter Sale",
+    "credit": "PC Gamer"
+   },
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "title": "The Steam Winter Sale returns for 2026",
+     "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/"
+    },
+    {
+     "name": "Polygon",
+     "title": "Steam's Winter Sale Is Live",
+     "url": "https://www.polygon.com/steam-winter-sale-best-discounts-price-cut-goty-game-picks/"
+    },
+    {
+     "name": "The Loadout",
+     "title": "Steam Winter Sale Starts December 17",
+     "url": "https://theloadout.com/steam-winter-sale-2026-dates-hall-of-fame"
+    }
+   ],
+   "publishedAt": "2026-12-17T18:01:07Z",
+   "relevance": 52,
+   "size": "normal"
+  }
+ ],
+ "quickHits": [
+  {
+   "topic": "ki",
+   "text": "Ein Test mit ChatGPT 6.3 Astra sorgt für Aufsehen: Das Modell soll eine Smartphone-PIN allein aus einem Video vom Entsperren erraten.",
+   "source": "t3n",
+   "url": "https://t3n.de/news/chatgpt-6-3-astra-smartphone-pin-erraten-1779091/"
+  },
+  {
+   "topic": "mtg",
+   "text": "EDHREC tippt in Teil zwei, welche der 72 mehrfarbigen und farblosen Star-Trek-Commander zum Erfolg werden.",
+   "source": "EDHREC",
+   "url": "https://edhrec.com/articles/the-over-under-predicting-the-popularity-of-star-trek-commanders-part-2-multicolor/"
+  },
+  {
+   "topic": "mtg",
+   "text": "Draftsim listet alle Game Changer im Commander mit Erklärungen – passend zur neuen Bracket-Ordnung.",
+   "source": "Draftsim",
+   "url": "https://draftsim.com/mtg-edh-game-changers/"
+  },
+  {
+   "topic": "tech",
+   "text": "Google zeigt nicht angemeldeten Nutzern am Computer nur noch 30 Suchtreffer an.",
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Google-zeigt-anonymen-Nutzern-nur-noch-30-Treffer-11565280.html"
+  },
+  {
+   "topic": "tech",
+   "text": "Datenlecks bei Flaconi (über den Dienstleister Yotpo), Douglas und Hostelworld.",
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html"
+  },
+  {
+   "topic": "tech",
+   "text": "Googlebooks erhalten mit dem Apps Lab eine Vorschau, Linux-Apps in eigenen Fenstern neben Android-Apps zu starten.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab"
+  },
+  {
+   "topic": "welt",
+   "text": "Der Bundestag hat eine Investitionspflicht für Streamingdienste wie Netflix beschlossen – es geht um Milliarden für deutsche Produktionen.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html"
+  },
+  {
+   "topic": "welt",
+   "text": "Im Nvidia-Skandal weist US-Handelsminister Lutnick Vorwürfe von Finanzminister Bessent zurück.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html"
+  },
+  {
+   "topic": "sport",
+   "text": "Netflix sichert sich die Übertragungsrechte an der Fußball-WM für die USA.",
+   "source": "kicker",
+   "url": "https://www.kicker.de/perfekt-netflix-sichert-sich-wm-rechte-fuer-die-usa-1282139/artikel"
+  }
+ ]
 }

@@ -90,7 +90,11 @@
     "Audio wird laut Anthropic nicht gespeichert."
    ],
    "whyItMatters": "Wenn du viel mit Claude arbeitest, kann Quick Write das Tippen von Prompts und Mails spürbar ersetzen – auch außerhalb der Claude-App.",
-   "image": null,
+   "image": {
+    "url": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-launches-claude-quick-write-and-live-translation-in-beta.webp",
+    "alt": "Claude Quick Write: Diktieren in jeder App, dazu Live-Übersetzung im Gespräch",
+    "credit": "Unite.AI"
+   },
    "sources": [
     {
      "name": "Unite.AI",
@@ -128,7 +132,11 @@
     "Ergebnisse müssen auch bei Misserfolg veröffentlicht werden."
    ],
    "whyItMatters": "Zeigt, wofür Anthropic seine Agenten jenseits des Codings einsetzt – und wie das Unternehmen versucht, KI-Forschungsergebnisse überprüfbar zu machen.",
-   "image": null,
+   "image": {
+    "url": "https://media.thenextweb.com/2026/10/anthropic-wordmark-glass-render.jpg",
+    "alt": "Claude Conjectures: Anthropic zahlt bis zu 100 Millionen Dollar für Tests von KI-Hypothesen",
+    "credit": "The Next Web"
+   },
    "sources": [
     {
      "name": "The Next Web",
