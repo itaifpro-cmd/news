@@ -1,5 +1,12 @@
 [
  {
+  "id": "2026-12-18-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2026-12-18T19:05:00+01:00",
+  "count": 10,
+  "headline": "Google Workspace: KI-Agenten müssen ab Februar über MCP oder gwscli zugreifen"
+ },
+ {
   "id": "2026-12-18-morgen",
   "label": "Morgenausgabe",
   "generatedAt": "2026-12-18T07:15:00+01:00",
