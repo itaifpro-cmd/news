@@ -1,0 +1,567 @@
+{
+ "id": "2026-12-19-morgen",
+ "label": "Morgenausgabe",
+ "generatedAt": "2026-12-19T07:20:00+01:00",
+ "briefing": {
+  "title": "Meta veröffentlicht offenes 30B-Modell für eine GPU, Wright und Sherrock raus",
+  "text": "Meta hat mit Muse Glimmer 1.5 ein offenes 30-Milliarden-Parameter-Modell mit einer Million Token Kontext unter Apache-Lizenz veröffentlicht, das auf einer einzelnen Grafikkarte laufen soll. Bei der Darts-WM scheitern Peter Wright und Fallon Sherrock, Michael van Gerwen zittert sich weiter – und morgen trifft Gabriel Clemens auf Beau Greaves. Der Bundesrat fordert eine AfD-Arbeitsgruppe, Innenminister Dobrindt will sie offenbar nicht einberufen. Und die deutschen Handballerinnen stehen erstmals seit 32 Jahren im EM-Finale.",
+  "points": [
+   {
+    "text": "Muse Glimmer 1.5: Metas offenes 30B-Modell mit 1 Mio. Token Kontext, gedacht für eine GPU.",
+    "article": "meta-muse-glimmer-15"
+   },
+   {
+    "text": "Darts-WM: Coates wirft Wright raus, Barry stoppt Sherrock, van Gerwen ohne Satzverlust.",
+    "article": "darts-wm-wright-sherrock-raus"
+   },
+   {
+    "text": "Morgen: Gabriel Clemens gegen Beau Greaves – ein historisches Duell.",
+    "article": "darts-clemens-greaves-vorschau"
+   },
+   {
+    "text": "Dobrindt will die vom Bundesrat geforderte AfD-Arbeitsgruppe offenbar nicht einberufen.",
+    "article": "dobrindt-afd-arbeitsgruppe"
+   },
+   {
+    "text": "Handball: DHB-Frauen im EM-Finale, Silber ist sicher.",
+    "article": "handball-frauen-em-finale"
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "meta-muse-glimmer-15",
+   "topic": "ki",
+   "kicker": "Meta",
+   "headline": "Muse Glimmer 1.5: Metas offenes 30B-Modell soll auf einer einzigen GPU laufen",
+   "teaser": "Meta veröffentlicht ein Modell mit einer Million Token Kontext unter Apache-2.0-Lizenz – samt eigener Inferenz-Engine für lokale Agenten.",
+   "body": [
+    "Meta hat am 18. Dezember Muse Glimmer 1.5 veröffentlicht, ein offenes Modell mit rund 30 Milliarden Parametern unter der freizügigen Apache-2.0-Lizenz. Es verarbeitet laut Berichten Text, Bilder und Video und hat ein Kontextfenster von gut einer Million Token. Die Gewichte stehen auf Hugging Face und Metas Entwicklerseite bereit, neben voller Präzision auch in quantisierten Varianten.",
+    "Meta positioniert das Modell ausdrücklich für den lokalen Einsatz, etwa für Coding und Agenten. Eine 4-Bit-Version soll auf Grafikkarten mit 24 GB Speicher laufen; für den vollen Millionen-Kontext nennen Berichte rund 22 bis 32 GB. Dazu kommt mit muse-inference eine eigene, quelloffene Inferenz-Engine auf Basis von PyTorch.",
+    "Bei den Benchmarks gehen die Angaben auseinander, die meisten Werte stammen von Meta selbst. Einige Berichte sehen Glimmer 1.5 als stärkstes offenes Modell unter 40 Milliarden Parametern. Laut Meta hat das Modell die Sicherheitsschwellen seines eigenen Skalierungs-Rahmenwerks vor der Veröffentlichung bestanden."
+   ],
+   "keyPoints": [
+    "Rund 30 Mrd. Parameter, Apache-2.0-Lizenz.",
+    "Kontext gut 1 Mio. Token, Text, Bild und Video.",
+    "4-Bit-Version für 24-GB-Grafikkarten.",
+    "Eigene Inferenz-Engine muse-inference."
+   ],
+   "whyItMatters": "Ein offenes Modell mit riesigem Kontext, das lokal auf einer GPU laufen soll – interessant, wenn du Agenten oder Coding-Workflows ohne Cloud testen willst.",
+   "image": {
+    "url": "https://dev.meta.ai/social/og-build-with-muse.png",
+    "alt": "Grafik „Build with Muse“ von Meta",
+    "credit": "Meta"
+   },
+   "sources": [
+    {
+     "name": "Meta",
+     "title": "Muse Glimmer",
+     "url": "https://dev.meta.ai/models/muse-glimmer"
+    },
+    {
+     "name": "TestingCatalog",
+     "title": "Meta releases Muse Glimmer 1.5 for local coding and agents",
+     "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/"
+    },
+    {
+     "name": "DEV Community",
+     "title": "Meta Muse Glimmer 1.5 Is Live: 30B Open Model, 1M Context",
+     "url": "https://dev.to/paullovelace/meta-muse-glimmer-15-is-live-30b-open-model-1m-context-and-the-22-gib-local-math-4cgp"
+    }
+   ],
+   "publishedAt": "2026-12-18T21:24:54Z",
+   "relevance": 88,
+   "size": "hero"
+  },
+  {
+   "id": "darts-wm-wright-sherrock-raus",
+   "topic": "darts",
+   "kicker": "Darts-WM",
+   "headline": "Coates entzaubert Wright, Barry stoppt Sherrock – van Gerwen zittert sich weiter",
+   "teaser": "Nach Price und Clayton fliegt der nächste Ex-Weltmeister früh raus. Michael van Gerwen gewinnt ohne Satzverlust, aber mit Mühe.",
+   "body": [
+    "Die Liste der prominenten Frühstarter wird länger: Peter Wright, zweifacher Weltmeister, war in der ersten Runde laut Sportschau chancenlos gegen den 36 Jahre jüngeren Henry Coates. Nach Gerwyn Price ist er damit der nächste ehemalige Champion, der schon zum Auftakt scheitert.",
+    "Am Freitagabend musste sich auch Fallon Sherrock verabschieden: Keane Barry verhinderte ihr Comeback im Ally Pally. Michael van Gerwen startete mit neuem Trikot in die WM und kam gegen José Marques ohne Satzverlust weiter, musste dafür aber laut dartn.de zwei Entscheidungslegs überstehen."
+   ],
+   "keyPoints": [
+    "Coates schlägt Peter Wright in Runde eins.",
+    "Barry beendet Sherrocks WM.",
+    "Van Gerwen besiegt Marques ohne Satzverlust."
+   ],
+   "whyItMatters": "Die WM verliert ihre Altstars früh – das macht die Wege für die deutschen Spieler im Turnierbaum offener.",
+   "image": {
+    "url": "https://images.sportschau.de/image/b937d18c-b1c7-4d5e-977d-0e5dbe05e4b1/AAABoooIVMk/AAABnSSvrFg/16x9-big/henry-coates-peter-wright-100.jpg?width=1920",
+    "alt": "Henry Coates und Peter Wright",
+    "credit": "Sportschau"
+   },
+   "sources": [
+    {
+     "name": "Sportschau",
+     "title": "Youngster Coates entzaubert Altstar Wright",
+     "url": "https://www.sportschau.de/darts/youngster-coates-entzaubert-altstar-wright,peter-wright-henry-coates-darts-wm-100.html"
+    },
+    {
+     "name": "dartn.de",
+     "title": "Barry verhindert Sherrock-Comeback, Van Gerwen ohne Satzverlust",
+     "url": "https://www.dartn.de/news/dart-wm-2027-barry-verhindert-sherrock-comeback-van-gerwen-ohne-satzverlust/"
+    }
+   ],
+   "publishedAt": "2026-12-18T21:50:30Z",
+   "relevance": 82,
+   "size": "large"
+  },
+  {
+   "id": "darts-clemens-greaves-vorschau",
+   "topic": "darts",
+   "kicker": "Darts-WM",
+   "headline": "Historisches Duell: Gabriel Clemens trifft auf Beau Greaves",
+   "teaser": "Die Engländerin hat James Wade 3:0 geschlagen und gilt als erste Spielerin, die die Weltspitze angreifen könnte. Am Sonntag wartet der Deutsche.",
+   "body": [
+    "In Runde zwei der Darts-WM kommt es zu einem Duell, das schon jetzt als historisch gilt: Gabriel Clemens trifft auf Beau Greaves. Die Engländerin hatte zum Auftakt James Wade mit 3:0 besiegt und damit ihren ersten Sieg bei einer PDC-Weltmeisterschaft gefeiert. Die Sportschau sieht in ihr das Potenzial, als erste Spielerin die Weltspitze im Darts anzugreifen.",
+    "Clemens hatte sich in Runde eins mühsam durchgesetzt. Das Spiel ist laut Berichten für Sonntag, den 20. Dezember, angesetzt; Sport1 überträgt im Free-TV. Bei einem Sieg über Clemens wäre Greaves laut ran für manche Turniere gesperrt – ein Detail, das die Debatte um Frauen im „Men's Game“ zusätzlich befeuert."
+   ],
+   "keyPoints": [
+    "Greaves schlug James Wade 3:0.",
+    "Clemens gegen Greaves am Sonntag, Sport1 im Free-TV.",
+    "Greaves gilt als stärkste Spielerin im Feld."
+   ],
+   "whyItMatters": "Ein deutscher Spieler in einem der meistbeachteten Spiele dieser WM – das solltest du dir vormerken.",
+   "image": {
+    "url": "https://images.sportschau.de/image/6971bdb2-d2ba-48af-bc0f-29c6cb47b612/AAABooktC2c/AAABnSSvrFg/16x9-big/beau-greaves-108.jpg?width=1920",
+    "alt": "Beau Greaves bei der Darts-WM",
+    "credit": "Sportschau"
+   },
+   "sources": [
+    {
+     "name": "Sportschau",
+     "title": "Beau Greaves – angekommen im „Men's Game“",
+     "url": "https://www.sportschau.de/darts/dartspielerin-beau-greaves-angekommen-im-mens-game,beau-greaves-darts-wm-100.html"
+    },
+    {
+     "name": "ran",
+     "title": "Gabriel Clemens müht sich in die nächste Runde, Beau Greaves sorgt für Sensation",
+     "url": "https://ran.joyn.de/sports/darts/darts-wm/darts-wm2027-gabriel-clemens-mueht-sich-in-die-naechste-runde-beau-greaves-sorgt-fuer-sensation-231327"
+    },
+    {
+     "name": "ran",
+     "title": "Bei Erfolg über Gabriel Clemens wäre Beau Greaves für manche Turniere gesperrt",
+     "url": "https://ran.joyn.de/sports/darts/darts-wm/darts-wm-bei-erfolg-ueber-gabriel-clemens-waere-beau-greaves-fuer-manche-turniere-gesperrt-233195"
+    }
+   ],
+   "publishedAt": "2026-12-18T12:27:17Z",
+   "relevance": 80,
+   "size": "large"
+  },
+  {
+   "id": "mtg-preisspruenge-woche",
+   "topic": "mtg",
+   "kicker": "Kartenpreise",
+   "headline": "Preisspitzen der Woche: Die Commander-Bannliste treibt den Markt",
+   "teaser": "Draftsims Wochenbericht zeigt, welche Karten nach dem Commander-Update vom 14. Dezember am stärksten zugelegt haben.",
+   "body": [
+    "Ein Umbau der Commander-Bannliste sorgt verlässlich für Preissprünge – und genau das ist laut Draftsim in dieser Woche passiert. Der Wochenbericht für den 12. bis 18. Dezember listet die Karten mit den größten Preisanstiegen.",
+    "Bekannt ist bereits der Sprung bei Griselbrand, der nach dem Unban laut Draftsim um über 500 Prozent zulegte, und bei Sylvan Primordial."
+   ],
+   "keyPoints": [
+    "Wochenbericht 12.–18. Dezember.",
+    "Bannlisten-Update treibt Preise.",
+    "Griselbrand bereits mit +557 Prozent."
+   ],
+   "whyItMatters": "Hilft dir einzuschätzen, ob du für Deck-Upgrades jetzt kaufen oder lieber warten solltest.",
+   "image": {
+    "url": "https://draftsim.com/wp-content/uploads/2026/12/Mana-Crypt-Illustration-by-Matt-Stewart.png",
+    "alt": "Kartenillustration von Mana Crypt",
+    "credit": "Draftsim"
+   },
+   "sources": [
+    {
+     "name": "Draftsim",
+     "title": "MTG Weekly Price Spikes: 12/12 – 12/18",
+     "url": "https://draftsim.com/mtg-weekly-price-spikes-12-18-26/"
+    },
+    {
+     "name": "Draftsim",
+     "title": "Griselbrand Spikes 557% in Wake of Commander Unbanning",
+     "url": "https://draftsim.com/mtg-griselbrand-unban-price-spike/"
+    }
+   ],
+   "publishedAt": "2026-12-18T14:38:21Z",
+   "relevance": 70,
+   "size": "normal"
+  },
+  {
+   "id": "edhrec-beste-typal-commander-2026",
+   "topic": "mtg",
+   "kicker": "Jahresrückblick",
+   "headline": "Die besten Typal-Commander des Jahres 2026 – Set für Set",
+   "teaser": "EDHREC blickt auf sieben Sets zurück, von Lorwyn Eclipsed bis Star Trek.",
+   "body": [
+    "Zum Jahresende hat EDHREC die besten neuen Typal-Commander des Jahres zusammengestellt – also Legenden, die Decks rund um einen Kreaturentyp tragen. Jeremy geht dafür alle sieben Sets des Jahres durch, von Lorwyn Eclipsed bis zu Star Trek, und wählt pro Set die stärksten Kandidaten.",
+    "Typal-Decks gehören zu den beliebtesten Commander-Archetypen. Der Rückblick ist eine gute Einkaufsliste für das nächste Deckprojekt."
+   ],
+   "keyPoints": [
+    "Rückblick auf sieben Sets 2026.",
+    "Beste Typal-Commander je Set.",
+    "Von Lorwyn Eclipsed bis Star Trek."
+   ],
+   "whyItMatters": "Ideal, wenn du über die Feiertage ein neues Commander-Deck planst.",
+   "image": {
+    "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/12/trk-297-starfleet-academy.jpg",
+    "alt": "Kartenillustration Starfleet Academy",
+    "credit": "EDHREC"
+   },
+   "sources": [
+    {
+     "name": "EDHREC",
+     "title": "The Best Typal Commanders of 2026, Set by Set",
+     "url": "https://edhrec.com/articles/the-best-typal-commanders-of-2026-set-by-set/"
+    }
+   ],
+   "publishedAt": "2026-12-18T11:30:05Z",
+   "relevance": 64,
+   "size": "normal"
+  },
+  {
+   "id": "apple-updates-273-patchen",
+   "topic": "tech",
+   "kicker": "Apple",
+   "headline": "Viele Lücken, erste Exploits: Apple-Geräte sollten auf 27.3 aktualisiert werden",
+   "teaser": "Die neuen Versionen schließen zahlreiche Schwachstellen. Für ältere Systeme fehlen teils Patches, und auf iOS bleibt ein Zero-Day offen.",
+   "body": [
+    "Apple-Nutzer sollten iPhone, iPad und Mac laut heise dringend auf Version 27.3 bringen. Die Updates schließen eine große Zahl von Lücken, für einige gibt es bereits erste Exploits. PhoneArena zählt allein für iOS und iPadOS 27.3 rund 137 behobene Schwachstellen, darunter einen Fehler in der Tastatur, über den Passwörter mitgeschnitten werden konnten.",
+    "Für ältere Systeme fehlen laut heise teils noch Patches. Zudem lauert auf iOS trotz des Updates weiterhin ein Zero-Day."
+   ],
+   "keyPoints": [
+    "Update auf 27.3 dringend empfohlen.",
+    "Rund 137 Lücken in iOS/iPadOS geschlossen.",
+    "Ein iOS-Zero-Day bleibt offen."
+   ],
+   "whyItMatters": "Wenn du Apple-Geräte nutzt: heute aktualisieren, auch wenn nicht alle Lücken geschlossen sind.",
+   "image": null,
+   "sources": [
+    {
+     "name": "heise online",
+     "title": "Viele Lücken, erste Exploits: Apple-Nutzer sollten dringend patchen",
+     "url": "https://www.heise.de/news/Viele-Luecken-erste-Exploits-Apple-Nutzer-sollten-dringend-patchen-11566672.html"
+    },
+    {
+     "name": "PhoneArena",
+     "title": "Apple's iOS 27.3 fixes dangerous keyboard flaw",
+     "url": "https://www.phonearena.com/news/apple-fixes-dangerous-keyboard-software-security-flaw_id185599"
+    }
+   ],
+   "publishedAt": "2026-12-18T17:50:00Z",
+   "relevance": 66,
+   "size": "normal"
+  },
+  {
+   "id": "systemd-263-rust",
+   "topic": "tech",
+   "kicker": "Linux",
+   "headline": "systemd 263 lernt Rust und sichert verschlüsselte Datenträger doppelt ab",
+   "teaser": "Die neue Version bringt Doppel-Entsperrung für verschlüsselte Laufwerke und Terminalsitzungen, die sich später fortsetzen lassen.",
+   "body": [
+    "systemd ist in Version 263 erschienen. Laut heise lassen sich verschlüsselte Datenträger damit doppelt absichern. Außerdem können Terminalsitzungen künftig unterbrochen und später fortgesetzt werden.",
+    "Bemerkenswert für Entwickler: systemd beginnt, Rust zu nutzen. Damit folgt eines der zentralen Linux-Projekte dem Trend, sicherheitskritische Teile in speichersicheren Sprachen umzusetzen – wie zuvor der Kernel selbst."
+   ],
+   "keyPoints": [
+    "Doppelte Absicherung verschlüsselter Laufwerke.",
+    "Terminalsitzungen später fortsetzen.",
+    "Erster Rust-Code in systemd."
+   ],
+   "whyItMatters": "Wenn du Linux-Systeme administrierst, kommen diese Funktionen bald mit den Distributionen zu dir.",
+   "image": {
+    "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/2/9/7/linux_tools-83051e93197fd2e2.png",
+    "alt": "Symbolbild Linux-Werkzeuge",
+    "credit": "heise online"
+   },
+   "sources": [
+    {
+     "name": "heise online",
+     "title": "systemd 263: Doppelt hält besser – auch beim Entsperren",
+     "url": "https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html"
+    }
+   ],
+   "publishedAt": "2026-12-18T13:17:00Z",
+   "relevance": 58,
+   "size": "normal"
+  },
+  {
+   "id": "dobrindt-afd-arbeitsgruppe",
+   "topic": "welt",
+   "kicker": "AfD",
+   "headline": "Bundesrat fordert AfD-Arbeitsgruppe – Dobrindt will offenbar nicht",
+   "teaser": "Die Länderkammer verlangt eine Prüfung eines möglichen Verbotsverfahrens. Der Innenminister hält das für „wenig sinnvoll“.",
+   "body": [
+    "Der Bundesrat hat die Bundesregierung aufgefordert, eine Bund-Länder-Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Sie soll ergebnisoffen prüfen, ob ein Verbotsverfahren Aussicht auf Erfolg hätte. Innenminister Alexander Dobrindt hält eine solche Arbeitsgruppe laut Tagesschau jedoch für „wenig sinnvoll“ und will der Forderung offenbar nicht nachkommen; er hatte stattdessen ein unabhängiges Richtergremium vorgeschlagen.",
+    "Hamburgs Erster Bürgermeister Peter Tschentscher sieht im Votum der Länder dagegen „ein starkes Signal an Dobrindt und die Regierung“. Falls es zu einem Verbotsverfahren komme, müsse es gut vorbereitet sein, sagte er in den Tagesthemen."
+   ],
+   "keyPoints": [
+    "Bundesrat fordert Arbeitsgruppe zu AfD-Verbotsverfahren.",
+    "Dobrindt: „wenig sinnvoll“.",
+    "Tschentscher: „starkes Signal“."
+   ],
+   "whyItMatters": "Der Streit zwischen Ländern und Bund über ein AfD-Verbot spitzt sich zu.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/c3907391-f9b2-4709-a2f9-2395d2869aed/AAABooqeG6s/AAABnSSvrFg/16x9-big/dobrindt-600.jpg?width=1920",
+    "alt": "Bundesinnenminister Alexander Dobrindt",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
+    },
+    {
+     "name": "tagesschau",
+     "title": "Tschentscher: „Ein starkes Signal an Dobrindt und die Regierung“",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-18T19:25:47Z",
+   "relevance": 64,
+   "size": "normal"
+  },
+  {
+   "id": "aigner-bundespraesidentin",
+   "topic": "welt",
+   "kicker": "Bundespräsidentin",
+   "headline": "Ilse Aigner offiziell für das Amt der Bundespräsidentin vorgeschlagen",
+   "teaser": "Union, SPD und Grüne schlagen die bayerische Landtagspräsidentin gemeinsam vor. Ihre Wahl am 30. Januar gilt als sicher.",
+   "body": [
+    "Die Spitzen von Union, SPD und Grünen haben Ilse Aigner offiziell als Nachfolgerin von Bundespräsident Frank-Walter Steinmeier vorgeschlagen. Die CSU-Politikerin ist derzeit Präsidentin des Bayerischen Landtags. Gewählt wird am 30. Januar 2027 in der Bundesversammlung; ihre Wahl gilt laut Tagesschau als sicher.",
+    "Die Union hatte Aigner bereits im November nominiert. Aigner will nach eigenen Worten als Bundespräsidentin gesellschaftliche Gräben überwinden. Die Linke schickt mit der NSU-Opfer-Anwältin Seda Başay-Yıldız eine eigene Kandidatin ins Rennen."
+   ],
+   "keyPoints": [
+    "Gemeinsamer Vorschlag von Union, SPD und Grünen.",
+    "Wahl am 30. Januar 2027.",
+    "Linke nominiert Seda Başay-Yıldız."
+   ],
+   "whyItMatters": "Deutschland bekommt aller Voraussicht nach seine erste Bundespräsidentin.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/c50f13a5-0f70-4ed9-80ff-db5c97c76b81/AAABooo7aYM/AAABnSSvrFg/16x9-big/aigner-176.jpg?width=1920",
+    "alt": "Ilse Aigner",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html"
+    },
+    {
+     "name": "ZDFheute",
+     "title": "Ilse Aigner soll Bundespräsidentin werden",
+     "url": "https://www.zdfheute.de/politik/bundespraesidentin-aigner-koalition-merz-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-18T18:53:05Z",
+   "relevance": 60,
+   "size": "normal"
+  },
+  {
+   "id": "mangione-urteil",
+   "topic": "welt",
+   "kicker": "USA",
+   "headline": "Mehr als 35 Jahre Haft für Luigi Mangione",
+   "teaser": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat ein Bundesgericht das Urteil gesprochen.",
+   "body": [
+    "Ein Bundesgericht in New York hat Luigi Mangione zu mehr als 35 Jahren Haft verurteilt, berichtet die Tagesschau. Der 28-Jährige hatte gestanden, im Dezember 2024 in Manhattan den Chef des Krankenversicherers UnitedHealthcare, Brian Thompson, erschossen zu haben.",
+    "Die Staatsanwaltschaft hatte lebenslange Haft gefordert, die Verteidigung höchstens 25 Jahre. Mangione hatte sich im Bundesverfahren schuldig bekannt und sich vor der Urteilsverkündung entschuldigt; laut BBC gab es bewegende Aussagen im Gerichtssaal."
+   ],
+   "keyPoints": [
+    "Urteil: mehr als 35 Jahre Haft.",
+    "Anklage wollte lebenslang, Verteidigung 25 Jahre.",
+    "Mangione hatte sich schuldig bekannt."
+   ],
+   "whyItMatters": "Das Ende eines der meistbeachteten Strafverfahren der USA in diesem Jahr.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/a08e0095-2c12-4806-84cd-c76eb4088c50/AAABootLF_0/AAABnSSvrFg/16x9-big/mangione-102.jpg?width=1920",
+    "alt": "Luigi Mangione",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "35 Jahre Haft für Luigi Mangione",
+     "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html"
+    },
+    {
+     "name": "BBC News",
+     "title": "Inside Luigi Mangione's sentencing",
+     "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o"
+    },
+    {
+     "name": "ABC7",
+     "title": "Prosecutors urge life sentence for Luigi Mangione",
+     "url": "https://abc7news.com/story/prosecutors-urge-life-sentence-luigi-mangione-unitedhealthcare-ceos-death/20160976/"
+    }
+   ],
+   "publishedAt": "2026-12-19T01:06:33Z",
+   "relevance": 56,
+   "size": "normal"
+  },
+  {
+   "id": "handball-frauen-em-finale",
+   "topic": "sport",
+   "kicker": "Handball-EM",
+   "headline": "DHB-Frauen erstmals seit 32 Jahren im EM-Finale",
+   "teaser": "Mit 29:25 gegen Ungarn ist Silber sicher. Im Finale am Sonntag wartet Frankreich.",
+   "body": [
+    "Die deutschen Handballerinnen stehen erstmals seit 32 Jahren im Finale einer Europameisterschaft. Im Halbfinale besiegten sie Ungarn mit 29:25 und haben damit die Silbermedaille sicher, berichtet die Tagesschau.",
+    "Gegner im Endspiel am Sonntag ist Frankreich: Die Französinnen setzten sich im zweiten Halbfinale nach Verlängerung gegen Titelverteidiger Norwegen durch, wie der kicker berichtet."
+   ],
+   "keyPoints": [
+    "Halbfinale: Deutschland – Ungarn 29:25.",
+    "Erstes EM-Finale seit 32 Jahren.",
+    "Finale am Sonntag gegen Frankreich."
+   ],
+   "whyItMatters": "Eines der seltenen großen Sportereignisse mit deutscher Beteiligung – das Finale läuft am Sonntag.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/0df634aa-d04d-4fb7-aad1-8701f33691e8/AAABoopo2-8/AAABnSSvrFg/16x9-big/handball-nationalmannschaft-148.jpg?width=1920",
+    "alt": "Deutsche Handball-Nationalmannschaft der Frauen",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Deutsche Handballerinnen erreichen EM-Finale",
+     "url": "https://www.tagesschau.de/sport/handball-em-frauen-finale-102.html"
+    },
+    {
+     "name": "kicker",
+     "title": "Frankreich bezwingt Titelverteidiger Norwegen nach Verlängerung",
+     "url": "https://www.kicker.de/norwegen-gegen-frankreich-2026-handball-frauen-em-5278396/spielbericht"
+    }
+   ],
+   "publishedAt": "2026-12-18T18:34:45Z",
+   "relevance": 58,
+   "size": "normal"
+  },
+  {
+   "id": "dax-wochenplus-micron",
+   "topic": "neues-thema-y5x",
+   "kicker": "Börse",
+   "headline": "DAX mit Wochenplus – Micron-Schwäche verpufft",
+   "teaser": "Der Leitindex setzt seine Erholung fort, die Wall Street schließt ebenfalls im Plus.",
+   "body": [
+    "Der DAX hat seine Erholung am Freitag fortgesetzt und die Woche mit einem Plus beendet. Die schwachen Vorgaben des Chipherstellers Micron, dessen Aktie trotz Rekordzahlen eingebrochen war, beeindruckten die Anleger laut Handelsblatt kaum; einige Chipwerte legten sogar zu. Unter Druck stand dagegen die Aktie von MTU.",
+    "Auch an der Wall Street griffen Anleger nach der stärksten zweitägigen Erholung seit April 2025 erneut zu, die US-Börsen schlossen im Plus. Rückenwind gab die EZB, die mit ihrer Zinserhöhung am Donnerstag ein mögliches Ende des Zinsanstiegs signalisiert hatte."
+   ],
+   "keyPoints": [
+    "DAX mit Wochenplus.",
+    "Micron-Einbruch belastet kaum.",
+    "Wall Street setzt Erholung fort."
+   ],
+   "whyItMatters": "Die Jahresendrallye nimmt Fahrt auf – relevant für dein Depot vor den Feiertagen.",
+   "image": {
+    "url": "https://images.handelsblatt.com/bckzfpdOn42n/cover/900/506/0/1/0/0/0.5/0.5/graph-aktienkurs-aktienchart-dax-online-dax-bericht.jpg",
+    "alt": "DAX-Kurschart",
+    "credit": "Handelsblatt"
+   },
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "title": "Dax schließt im Plus – MTU-Aktie sackt ab",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-mtu-aktie-sackt-ab/100278870.html"
+    },
+    {
+     "name": "Handelsblatt",
+     "title": "US-Börsen schließen im Plus – Micron-Aktie verliert",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-micron-aktie-verliert/100278991.html"
+    }
+   ],
+   "publishedAt": "2026-12-18T19:53:13Z",
+   "relevance": 58,
+   "size": "normal"
+  },
+  {
+   "id": "vampire-party-gratis",
+   "topic": "games",
+   "kicker": "Gratis",
+   "headline": "Vampire Party: Neues Partyspiel der Vampire-Survivors-Macher bis Sonntag kostenlos",
+   "teaser": "Poncle verschenkt sein neues Spiel auf Steam – nur noch bis Sonntagnachmittag.",
+   "body": [
+    "Poncle, das Studio hinter Vampire Survivors, hat mit Vampire Party ein neues Partyspiel im Retro-Stil veröffentlicht, in dem man Gegner mit Steinen bewirft. Es ist auf Steam erschienen und bis zum 20. Dezember um 11 Uhr US-Ostküstenzeit (17 Uhr deutscher Zeit) kostenlos erhältlich.",
+    "Polygon und PC Gamer listen diese Woche zudem weitere Gratisangebote auf Steam, Epic und Xbox, unter anderem einen weihnachtlichen Zugsimulator, der bis zum 4. Januar kostenlos bleibt."
+   ],
+   "keyPoints": [
+    "Vampire Party bis 20. Dezember gratis auf Steam.",
+    "Neues Spiel von Poncle.",
+    "Weitere Gratisspiele über die Feiertage."
+   ],
+   "whyItMatters": "Ein kostenloses Partyspiel für die Feiertage – nur noch bis Sonntag.",
+   "image": {
+    "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "alt": "Szene aus Vampire Party",
+    "credit": "The Verge"
+   },
+   "sources": [
+    {
+     "name": "The Verge",
+     "title": "Vampire Survivors' new 'time-waster' party spinoff is free until Sunday",
+     "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle"
+    },
+    {
+     "name": "Polygon",
+     "title": "Steam Players Can Officially Claim a Cozy Sim for Free Before 2027",
+     "url": "https://www.polygon.com/steam-holiday-express-train-simulator-free-december-2026/"
+    }
+   ],
+   "publishedAt": "2026-12-18T19:01:12Z",
+   "relevance": 46,
+   "size": "normal"
+  }
+ ],
+ "quickHits": [
+  {
+   "topic": "mtg",
+   "text": "EDHREC frischt Chatterfang, Squirrel General mit den neuesten Eichhörnchen-, Food- und Aristocrats-Karten auf.",
+   "source": "EDHREC",
+   "url": "https://edhrec.com/articles/commander-makeover-chatterfang-squirrel-general/"
+  },
+  {
+   "topic": "mtg",
+   "text": "Draftsim rankt alle sechs Otter-Commander aus Bloomburrow und Co.",
+   "source": "Draftsim",
+   "url": "https://draftsim.com/mtg-otter-commanders/"
+  },
+  {
+   "topic": "tech",
+   "text": "Die britische Steuerbehörde wurde laut The Record gehackt und informierte 8,5 Millionen Betroffene nie über den Datendiebstahl.",
+   "source": "The Record",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+  },
+  {
+   "topic": "tech",
+   "text": "Das anonymisierende Linux Tails 7.19.1 schließt in einem ungeplanten Zwischenrelease Sicherheitslücken.",
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Anonymisierendes-Linux-Tails-7-19-1-schliesst-Sicherheitsluecken-11566079.html"
+  },
+  {
+   "topic": "tech",
+   "text": "Collabora Office rendert Dokumente jetzt im Browser und muss beim Tippen nicht mehr auf den Server warten.",
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Collabora-Office-Tippen-ohne-Warten-auf-den-Server-11566380.html"
+  },
+  {
+   "topic": "games",
+   "text": "Valve erlaubt keine Ersatz-Events für das abgesagte Steam Next Fest im Februar – wegen desselben Rückstaus bei der Build-Prüfung.",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/"
+  },
+  {
+   "topic": "welt",
+   "text": "Bei einem ICE-Unfall an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen.",
+   "source": "ZEIT ONLINE",
+   "url": "https://www.zeit.de/news/2026-12/19/zwei-tote-bei-ice-unfall-in-brandenburg"
+  },
+  {
+   "topic": "sport",
+   "text": "Der FC Bayern verabschiedet sich mit einem Heimsieg gegen Werder Bremen in die Winterpause; Fans beider Klubs protestierten gegen die Anstoßzeiten.",
+   "source": "kicker",
+   "url": "https://www.kicker.de/fan-protest-in-muenchen-uebernehmt-verantwortung-1282436/artikel"
+  }
+ ]
+}

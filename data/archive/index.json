@@ -1,5 +1,12 @@
 [
  {
+  "id": "2026-12-19-morgen",
+  "label": "Morgenausgabe",
+  "generatedAt": "2026-12-19T07:20:00+01:00",
+  "count": 13,
+  "headline": "Muse Glimmer 1.5: Metas offenes 30B-Modell soll auf einer einzigen GPU laufen"
+ },
+ {
   "id": "2026-12-18-abend",
   "label": "Abendausgabe",
   "generatedAt": "2026-12-18T19:05:00+01:00",
