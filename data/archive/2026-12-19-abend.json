@@ -47,7 +47,11 @@
     "Interne Anthropic-Modelle ausgenommen."
    ],
    "whyItMatters": "Eine direkte Einschränkung dessen, wofür du Claude künftig nutzen kannst – und ein bemerkenswerter Schritt, bei dem ein Anbieter sein eigenes Produkt bewusst drosselt.",
-   "image": null,
+   "image": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_ladder.png",
+    "alt": "Nächstes Claude Opus soll Hilfe bei der Vortraining-Forschung verweigern",
+    "credit": "The Decoder"
+   },
    "sources": [
     {
      "name": "Handelsblatt",
