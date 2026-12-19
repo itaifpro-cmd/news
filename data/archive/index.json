@@ -1,5 +1,12 @@
 [
  {
+  "id": "2026-12-19-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2026-12-19T19:05:00+01:00",
+  "count": 9,
+  "headline": "Nächstes Claude Opus soll Hilfe bei der Vortraining-Forschung verweigern"
+ },
+ {
   "id": "2026-12-19-morgen",
   "label": "Morgenausgabe",
   "generatedAt": "2026-12-19T07:20:00+01:00",
