@@ -1,0 +1,350 @@
+{
+ "id": "2026-12-20-morgen",
+ "label": "Morgenausgabe",
+ "generatedAt": "2026-12-20T07:15:00+01:00",
+ "briefing": {
+  "title": "Rekord bei der Darts-WM: Sechs Deutsche in Runde zwei – heute Clemens gegen Greaves",
+  "text": "Ricardo Pietreczko hat das deutsche Duell gegen Daniel Klose gewonnen, damit stehen erstmals sechs Deutsche in der zweiten Runde einer Darts-WM. Heute Abend trifft Gabriel Clemens auf Beau Greaves. Berlin hat der Opfer des Anschlags am Breitscheidplatz vor zehn Jahren gedacht. In Frankreich gingen erneut Zehntausende gegen hohe Lebenshaltungskosten auf die Straße, in Israel mobilisiert der abgewählte Premier Netanjahu gegen die neue Regierung. Am Sonntag ist die KI-Nachrichtenlage ruhig.",
+  "points": [
+   {
+    "text": "Pietreczko gewinnt das deutsche Duell 3:0 – sechs Deutsche in Runde zwei.",
+    "article": "darts-pietreczko-rekord"
+   },
+   {
+    "text": "Berlin gedenkt der Opfer vom Breitscheidplatz, Steinmeier kritisiert fehlende Hilfe damals.",
+    "article": "breitscheidplatz-gedenken"
+   },
+   {
+    "text": "Frankreich: Fast 700 Festnahmen bei Protesten gegen hohe Preise.",
+    "article": "frankreich-proteste-preise"
+   },
+   {
+    "text": "Israel: Netanjahu ruft zum Sturz der neuen Regierung auf, Gewalt bei Protesten.",
+    "article": "israel-netanjahu-proteste"
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "darts-pietreczko-rekord",
+   "topic": "darts",
+   "kicker": "Darts-WM",
+   "headline": "Neun Matchdarts bis zum Rekord: Sechs Deutsche stehen in Runde zwei",
+   "teaser": "Ricardo Pietreczko gewinnt das deutsche Duell gegen Daniel Klose 3:0 – braucht aber neun Anläufe zum Sieg. Heute Abend ist Gabriel Clemens gegen Beau Greaves dran.",
+   "body": [
+    "Ricardo Pietreczko hat das deutsche Erstrundenduell bei der Darts-WM gegen Daniel Klose mit 3:0 gewonnen. Ganz so glatt, wie das Ergebnis klingt, lief es nicht: Erst der neunte Matchdart, ausgerechnet auf die Doppel-1, brachte die Entscheidung. Pietreczko spielte einen Average von 92,34, Klose kam auf 89,43. In der zweiten Runde wartet nun Rob Cross.",
+    "Mit Pietreczko stehen sechs deutsche Spieler in Runde zwei – laut Sport1 so viele wie nie zuvor bei einer WM. Neben ihm sind das unter anderem Martin Schindler, Niko Springer und Gabriel Clemens. Es war zudem erst das dritte rein deutsche Duell der WM-Geschichte.",
+    "Heute Abend ab 20 Uhr folgt das meistbeachtete Spiel der Runde: Gabriel Clemens trifft auf Beau Greaves. Die 22-jährige Engländerin hatte James Wade 3:0 geschlagen und ist nach Fallon Sherrock erst die zweite Frau, die ein WM-Spiel gewonnen hat. Clemens hatte sich in Runde eins 3:2 gegen Mal Cuming durchgezittert."
+   ],
+   "keyPoints": [
+    "Pietreczko – Klose 3:0, Sieg im neunten Matchdart.",
+    "Rekord: sechs Deutsche in Runde zwei.",
+    "Nächster Gegner: Rob Cross.",
+    "Heute 20 Uhr: Clemens gegen Greaves."
+   ],
+   "whyItMatters": "So viele Deutsche waren noch nie so weit – und heute Abend steht mit Clemens gegen Greaves das nächste Highlight an.",
+   "image": {
+    "url": "https://images.sportschau.de/image/df305c5c-c830-4549-b9a6-269b6c2caffe/AAABom6jAx8/AAABnSSvrFg/16x9-big/hr-karneval-party-darts-sport-im-ally-pally-100.jpg?width=1920",
+    "alt": "Fans im Alexandra Palace",
+    "credit": "Sportschau"
+   },
+   "sources": [
+    {
+     "name": "SPORT1",
+     "title": "„Pikachu“ gewinnt deutsches Duell und sorgt für Rekord",
+     "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-pikachu-gewinnt-deutsches-duell-und-sorgt-fuer-rekord"
+    },
+    {
+     "name": "ZDFheute",
+     "title": "Erst der neunte Matchdart bringt Pietreczko in Runde zwei",
+     "url": "https://www.zdfheute.de/sport/darts-wm-ricardo-pietreczko-daniel-klose-100.html"
+    },
+    {
+     "name": "Sportschau",
+     "title": "Beau Greaves trifft nach Sensationssieg jetzt auf Gabriel Clemens",
+     "url": "https://www.sportschau.de/darts/greaves-gewinnt-als-zweite-frau-ein-wm-spiel-und-trifft-jetzt-auf-clemens,greaves-wade-darts-wm-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-19T22:30:00Z",
+   "relevance": 88,
+   "size": "hero"
+  },
+  {
+   "id": "breitscheidplatz-gedenken",
+   "topic": "welt",
+   "kicker": "Berlin",
+   "headline": "Zehn Jahre nach dem Anschlag: Berlin gedenkt der Opfer vom Breitscheidplatz",
+   "teaser": "Bei der Gedenkfeier fanden die Redner berührende Worte. Der Bundespräsident kritisierte, dass Betroffene damals kaum Hilfe bekamen.",
+   "body": [
+    "Berlin hat am Samstag der Opfer des Terroranschlags auf den Weihnachtsmarkt am Breitscheidplatz gedacht. Am 19. Dezember 2016 war ein Islamist mit einem Lkw in den Markt an der Gedächtniskirche gefahren; zwölf Menschen starben damals, ein weiteres Opfer erlag später seinen Verletzungen. Bei der Gedenkfeier fanden die Redner laut Tagesschau berührende Worte.",
+    "Bundespräsident Frank-Walter Steinmeier kritisierte den damaligen Mangel an Hilfsangeboten für Opfer und Angehörige. In der Nacht vor dem Jahrestag hatte die Berliner Polizei einen 23-jährigen islamistischen Gefährder vorsorglich festgenommen, weil er gegen Auflagen verstoßen haben soll."
+   ],
+   "keyPoints": [
+    "Gedenken zum zehnten Jahrestag des Anschlags.",
+    "Steinmeier kritisiert fehlende Hilfe für Betroffene damals.",
+    "Vorsorgliche Festnahme eines Gefährders in der Nacht davor."
+   ],
+   "whyItMatters": "Der Jahrestag erinnert an den schwersten islamistischen Anschlag in Deutschland – und an Lehren für den Umgang mit Opfern.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/5354c1bb-22c0-477a-88f6-7e986fe51711/AAABoo_p-Ok/AAABnSSvrFg/16x9-big/breitscheidplatz-gedenken-104.jpg?width=1920",
+    "alt": "Gedenken am Breitscheidplatz",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html"
+    },
+    {
+     "name": "tagesschau",
+     "title": "Berliner Polizei nimmt islamistischen Gefährder vorsorglich fest",
+     "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-19T20:06:45Z",
+   "relevance": 66,
+   "size": "large"
+  },
+  {
+   "id": "frankreich-proteste-preise",
+   "topic": "welt",
+   "kicker": "Frankreich",
+   "headline": "Zehntausende protestieren in Frankreich gegen hohe Preise – fast 700 Festnahmen",
+   "teaser": "70.000 Polizisten und Gendarmen waren im Einsatz. Die Protestwelle gegen soziale Ungleichheit dauert seit Monaten an.",
+   "body": [
+    "In Frankreich sind erneut Zehntausende gegen soziale Ungleichheit und hohe Lebenshaltungskosten auf die Straße gegangen. Landesweit waren laut ZEIT ONLINE 70.000 Polizisten und Gendarmen im Einsatz. Innenminister Laurent Nuñez sprach laut Tagesschau von fast 700 Festnahmen.",
+    "Die Proteste ziehen sich seit dem Herbst hin. Sie hatten Ende September unter Schülern in Vororten im Norden von Paris begonnen und sich dann auf Fragen von Lebensstandard und öffentlichen Ausgaben ausgeweitet. Im Oktober hatte es bei einem Protesttag bereits rund 1.200 Festnahmen gegeben."
+   ],
+   "keyPoints": [
+    "Zehntausende demonstrieren gegen hohe Preise.",
+    "Fast 700 Festnahmen, 70.000 Sicherheitskräfte.",
+    "Protestwelle seit Ende September."
+   ],
+   "whyItMatters": "Die anhaltenden Unruhen im Nachbarland setzen die französische Regierung zunehmend unter Druck.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/21d05be0-61dd-4e46-a377-22ea6a36232b/AAABoo_uKfk/AAABnSSvrFg/16x9-big/frankreich-protest-128.jpg?width=1920",
+    "alt": "Protest in Frankreich",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
+    },
+    {
+     "name": "ZEIT ONLINE",
+     "title": "Zehntausende protestieren in Frankreich",
+     "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-frankreich-paris-lebenshaltungskosten-schueler-ausschreitungen"
+    },
+    {
+     "name": "Euronews",
+     "title": "Hundreds held, dozens wounded as protests over conditions in French schools escalate",
+     "url": "https://euronews.com/2026/10/01/hundreds-held-dozens-wounded-as-protests-over-conditions-in-french-schools-escalate"
+    }
+   ],
+   "publishedAt": "2026-12-19T20:11:20Z",
+   "relevance": 60,
+   "size": "normal"
+  },
+  {
+   "id": "israel-netanjahu-proteste",
+   "topic": "welt",
+   "kicker": "Israel",
+   "headline": "Netanjahu mobilisiert gegen die neue Regierung – Gewalt bei Protesten",
+   "teaser": "Der abgewählte Premier ruft zum Sturz der Regierung auf. In Tel Aviv demonstrieren Tausende, die Angst vor einem politischen Attentat wächst.",
+   "body": [
+    "In Israel spitzt sich die Lage nach dem Regierungswechsel zu. Der abgewählte frühere Ministerpräsident Benjamin Netanjahu ruft seine Anhänger zum Sturz der neuen Regierung auf. Bei Protesten in Tel Aviv kam es laut ZEIT ONLINE erneut zu Gewalt. „Sie werden uns nicht zum Schweigen bringen“, sagte Netanjahu laut Handelsblatt.",
+    "Die neue Regierung wird von Gadi Eisenkot geführt und ist eine Minderheitsregierung. Laut Handelsblatt wächst die Angst vor einem politischen Attentat. Die Tagesschau berichtete bereits zuvor, dass bei Protesten des rechten Lagers Parolen wie „Tod den Arabern“ gerufen wurden und arabische Israelis in Angst vor Gewalt leben."
+   ],
+   "keyPoints": [
+    "Netanjahu ruft zum Sturz der neuen Regierung auf.",
+    "Erneut Gewalt bei Protesten in Tel Aviv.",
+    "Minderheitsregierung unter Gadi Eisenkot."
+   ],
+   "whyItMatters": "Die innenpolitische Krise in Israel hat Folgen für die gesamte Region.",
+   "image": {
+    "url": "https://images.handelsblatt.com/P-fQOb6nBVoK/cover/900/506/0/0/225/226/0.5/0.5/19.12.2026-israel-tel-aviv-rechte-demonstranten-blockieren-bei-einer-protestkundgebung-gegen-die.jpg",
+    "alt": "Rechte Demonstranten in Tel Aviv",
+    "credit": "Handelsblatt"
+   },
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "title": "Netanjahu bei Protest: „Sie werden uns nicht zum Schweigen bringen“",
+     "url": "https://www.handelsblatt.com/politik/international/israel-netanjahu-bei-protest-sie-werden-uns-nicht-zum-schweigen-bringen/100279151.html"
+    },
+    {
+     "name": "ZEIT ONLINE",
+     "title": "Tausende demonstrieren in Tel Aviv erneut gegen neue Regierung",
+     "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-israel-gadi-eisenkot-minderheitsregierung-benjamin-netanjahu-ayalon-tel-aviv"
+    },
+    {
+     "name": "tagesschau",
+     "title": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-19T23:26:08Z",
+   "relevance": 58,
+   "size": "normal"
+  },
+  {
+   "id": "bauzinsen-nach-ezb",
+   "topic": "neues-thema-y5x",
+   "kicker": "Immobilien",
+   "headline": "Leitzins steigt, Bauzinsen sinken: Was die EZB-Erhöhung für Hauskäufer bedeutet",
+   "teaser": "Trotz der dritten Zinserhöhung sind die Finanzierungskonditionen für Immobilien zuletzt gesunken. Das Handelsblatt sieht einen Käufermarkt in Sicht.",
+   "body": [
+    "Die EZB hat ihren Einlagensatz am Donnerstag auf 2,75 Prozent angehoben – trotzdem sind die Konditionen für Immobilienkredite zuletzt wieder gesunken. Das Handelsblatt erklärt, warum sich Leitzins und Bauzinsen gerade auseinanderbewegen und für Käufer Gelegenheiten entstehen.",
+    "Bauzinsen hängen nicht direkt am Leitzins, sondern vor allem an den Zinsen für langfristige Anleihen. Worauf Käufer jetzt achten sollten, beschreibt das Handelsblatt ausführlich."
+   ],
+   "keyPoints": [
+    "EZB-Einlagensatz bei 2,75 Prozent.",
+    "Bauzinsen zuletzt gesunken.",
+    "Handelsblatt sieht Käufermarkt in Sicht."
+   ],
+   "whyItMatters": "Falls du über eine Immobilie oder Anschlussfinanzierung nachdenkst, ist das ein wichtiger Hintergrund.",
+   "image": {
+    "url": "https://images.handelsblatt.com/JaXPGA6jrUZz/cover/900/506/0/0/185/186/0.5/0.5/archiv-20.05.2020-bayern-kaufbeuren-auch-wenn-eine-immobilie-erst-kuerzlich-gebaut-wurde-kann-s.jpg",
+    "alt": "Neubau-Einfamilienhäuser",
+    "credit": "Handelsblatt"
+   },
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "title": "Käufermarkt in Sicht: Das bedeutet die EZB-Zinserhöhung für die Bauzinsen",
+     "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-fuer-hauskaeufer-ergeben-sich-gelegenheiten/100277615.html"
+    },
+    {
+     "name": "cash-online",
+     "title": "EZB erhöht Leitzins zum dritten Mal",
+     "url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"
+    }
+   ],
+   "publishedAt": "2026-12-18T12:31:14Z",
+   "relevance": 58,
+   "size": "normal"
+  },
+  {
+   "id": "mtg-beste-allies",
+   "topic": "mtg",
+   "kicker": "Deckbau",
+   "headline": "Die 36 besten Allies in Magic – alte Klassiker und neue Avatar-Karten",
+   "teaser": "Draftsim bewertet alte und neue Allies neu und sortiert die stärksten Karten.",
+   "body": [
+    "Allies waren lange vor allem mit dem Zendikar-Block verbunden. Weil Kreaturen in Magic immer stärker werden, hat Draftsim neu bewertet, wie alte und neue Allies zusammenpassen, und eine Rangliste der 36 besten erstellt. Als Titelbild dient Sokka aus dem Avatar-Crossover.",
+    "Für Commander-Spieler bietet die Liste eine Grundlage für ein Ally-Typal-Deck. Passend dazu erklärt Draftsim in einem weiteren Artikel die Avatar-Mechanik Earthbending, mit der Länder zu kämpfenden Kreaturen werden."
+   ],
+   "keyPoints": [
+    "Rangliste der 36 besten Allies.",
+    "Neue Avatar-Karten im Vergleich mit Klassikern.",
+    "Grundlage für Ally-Typal im Commander."
+   ],
+   "whyItMatters": "Deckbau-Futter für die Feiertage, falls du ein Typal-Deck planst.",
+   "image": {
+    "url": "https://draftsim.com/wp-content/uploads/2023/03/Sokka-Tenacious-Tactician-Illustration-by-Robin-Har.png",
+    "alt": "Kartenillustration Sokka, Tenacious Tactician",
+    "credit": "Draftsim"
+   },
+   "sources": [
+    {
+     "name": "Draftsim",
+     "title": "The 36 Best Allies in Magic Ranked",
+     "url": "https://draftsim.com/mtg-ally/"
+    },
+    {
+     "name": "Draftsim",
+     "title": "Earthbending in MTG: Rules, History, and Best Cards",
+     "url": "https://draftsim.com/mtg-earthbending/"
+    }
+   ],
+   "publishedAt": "2026-12-19T09:11:00Z",
+   "relevance": 56,
+   "size": "normal"
+  },
+  {
+   "id": "freie-waehler-neue-spitze",
+   "topic": "welt",
+   "kicker": "Bayern",
+   "headline": "Nach Aiwangers Tod: Freie Wähler wählen Doppelspitze",
+   "teaser": "Digitalminister Fabian Mehring und Landrätin Rahm führen künftig die Partei in Bayern.",
+   "body": [
+    "Gut sechs Wochen nach dem plötzlichen Tod ihres langjährigen Vorsitzenden Hubert Aiwanger haben die Freien Wähler in Bayern eine neue Landesspitze gewählt, berichtet die Tagesschau. Bayerns Digitalminister Fabian Mehring und Landrätin Rahm bilden künftig eine Doppelspitze.",
+    "Aiwanger hatte die Freien Wähler über viele Jahre geprägt und war als stellvertretender Ministerpräsident Teil der Koalition mit der CSU."
+   ],
+   "keyPoints": [
+    "Neue Doppelspitze: Mehring und Rahm.",
+    "Wahl sechs Wochen nach Aiwangers Tod.",
+    "Freie Wähler regieren in Bayern mit der CSU."
+   ],
+   "whyItMatters": "Ein Umbruch in einer der beiden bayerischen Regierungsparteien.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/c68d1d64-90a2-4c29-a13e-5793775f7aa6/AAABoo9UKeI/AAABnSSvrFg/16x9-big/freie-waehler-148.jpg?width=1920",
+    "alt": "Parteitag der Freien Wähler",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Bayern: Neue Doppelspitze der Freien Wähler",
+     "url": "https://www.tagesschau.de/inland/regional/bayern-freie-waehler-neue-spitze-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-19T17:23:07Z",
+   "relevance": 50,
+   "size": "normal"
+  }
+ ],
+ "quickHits": [
+  {
+   "topic": "tech",
+   "text": "GitHub erklärt, wie man eigene CodeQL-Abfragen im erweiterten Setup in Code Scanning einbindet.",
+   "source": "GitHub Blog",
+   "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
+  },
+  {
+   "topic": "games",
+   "text": "Ken Levine ist am BioShock-Remake „nicht maßgeblich beteiligt“, freut sich aber darauf.",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+  },
+  {
+   "topic": "games",
+   "text": "Persona 4 Revival setzt für die neue Grafik auf deutlich höhere Hardware-Empfehlungen.",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/"
+  },
+  {
+   "topic": "welt",
+   "text": "US-Vizepräsident JD Vance wurde auf der konservativen Jugendkonferenz von Turning Point USA ausgebuht.",
+   "source": "ZEIT ONLINE",
+   "url": "https://www.zeit.de/news/2026-12/20/jd-vance-auf-konservativer-jugendkonferenz-ausgebuht"
+  },
+  {
+   "topic": "welt",
+   "text": "Bei Überschwemmungen in Ecuador sind im Zuge von El Niño weitere zwölf Menschen gestorben.",
+   "source": "ZEIT ONLINE",
+   "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/ueberschwemmungen-ecuador-el-nino-san-vicente-manta"
+  },
+  {
+   "topic": "sport",
+   "text": "Bundesliga: Leverkusen siegt 4:1 gegen Frankfurt und geht als Tabellenführer in die Winterpause, Dortmund verliert 0:2 in Leipzig.",
+   "source": "kicker",
+   "url": "https://www.kicker.de/martinez-zur-weihnachtsmeisterschaft-das-bedeutet-nichts-1282706/video"
+  },
+  {
+   "topic": "sport",
+   "text": "Handball: Die DHB-Frauen spielen heute im EM-Finale gegen Frankreich um Gold.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/sport/handball-em-frauen-finale-102.html"
+  },
+  {
+   "topic": "mtg",
+   "text": "Draftsim erklärt die Avatar-Mechanik Earthbending samt den besten Karten.",
+   "source": "Draftsim",
+   "url": "https://draftsim.com/mtg-earthbending/"
+  }
+ ]
+}
