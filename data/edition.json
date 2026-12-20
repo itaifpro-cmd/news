@@ -1,202 +1,318 @@
 {
-  "id": "2026-12-20-abend",
-  "label": "Abendausgabe",
-  "generatedAt": "2026-12-20T19:05:00+01:00",
-  "briefing": {
-    "title": "#DeClaude: Proteststurm gegen Anthropic, OpenAI beansprucht Beweis eines Millennium-Problems",
-    "text": "Anthropics Ankündigung, das nächste Claude Opus für Vortraining-Forschung zu sperren – mit Ausnahme der eigenen Labore –, löst unter Forschern und Entwicklern einen Boykottaufruf unter dem Hashtag #DeClaude aus. OpenAI will mit einem internen Modell den Rang-Teil der Birch-und-Swinnerton-Dyer-Vermutung bewiesen haben; unabhängig geprüft ist das noch nicht. 1Password erklärt, wie ein gefälschtes Bewerbungsgespräch zum Einbruch führte. Und heute Abend spielt Gabriel Clemens gegen Beau Greaves.",
-    "points": [
-      { "text": "#DeClaude: LeCun, Sweeney und andere kritisieren Anthropics Forschungssperre scharf.", "article": "declaude-protest-anthropic" },
-      { "text": "OpenAI: Beweis der BSD-Rangvermutung behauptet – unabhängige Prüfung steht aus.", "article": "openai-bsd-vermutung" },
-      { "text": "1Password: Fake-Jobinterview führte zum Einbruch, Firma verbannt Linux-Geräte.", "article": "1password-fake-interview" },
-      { "text": "Darts-WM: Clemens als Außenseiter gegen Greaves.", "article": "darts-clemens-greaves-heute" }
-    ]
-  },
-  "articles": [
-    {
-      "id": "declaude-protest-anthropic",
-      "topic": "ki",
-      "kicker": "Anthropic",
-      "headline": "#DeClaude: Forscher und Entwickler rebellieren gegen Anthropics Forschungssperre",
-      "teaser": "Dass das nächste Claude Opus bei Vortraining-Forschung nicht mehr helfen soll, die eigenen Labore aber ausgenommen sind, empört die KI-Szene.",
-      "body": [
-        "Anthropics Ankündigung vom 18. Dezember hat einen Proteststurm ausgelöst. Das nächste Claude Opus soll Anfragen zu Trainingsdaten, Tokenizern, Architekturen, Optimierern und Skalierung blockieren und auf ein älteres Modell ausweichen. Der größte Stein des Anstoßes: Anthropics interne Forschungsmodelle sind von der Sperre ausgenommen. Unter dem Hashtag #DeClaude rufen Entwickler und Forscher seither zum Wechsel zu anderen Modellen auf.",
-        "Auslöser war laut Trending Topics ein Beitrag von Metas früherem KI-Chef Yann LeCun: „Time to declaude.“ Der Forscher Nathan Lambert sieht hinter der Regel die Haltung, nur Anthropic könne man diese Ideen anvertrauen. Hugging-Face-Mitgründer Thomas Wolf brachte eine Open-Source-Lizenz ins Spiel, die Anthropic-Mitarbeiter ausschließt. Epic-Chef Tim Sweeney nannte das Vorgehen eine „völlig irre“ Geschäftspraxis.",
-        "Anthropic-Mitgründer Sam McCandlish begründet den Schritt damit, dass Anthropic Entdeckungen in eigenen Systemen schützen, damit gebaute Modelle testen und notfalls bremsen könne. Er räumte zudem ein, dass Anthropic früher eine Schutzmaßnahme eingesetzt hatte, die Claudes Antworten zur KI-Forschung unbemerkt verschlechterte. Wie viele Nutzer tatsächlich kündigen, lässt sich unabhängig nicht beziffern. Brisant ist der Zeitpunkt: Morgen zieht Anthropic in den Nasdaq-100 ein."
-      ],
-      "keyPoints": [
-        "Kritik vor allem an der Ausnahme für Anthropics eigene Labore.",
-        "LeCun, Lambert, Wolf und Sweeney äußern sich scharf.",
-        "Anthropic räumt frühere stille Drosselung bei KI-Forschungsfragen ein.",
-        "Umfang des Boykotts unklar."
-      ],
-      "whyItMatters": "Die Debatte betrifft direkt, wie du Claude für Entwicklung und Forschung nutzen kannst – und sie wird das Vertrauen in Anthropic in den nächsten Wochen prägen.",
-      "image": null,
-      "sources": [
-        { "name": "Trending Topics", "title": "#DeClaude: Anthropic Restricts AI Research, and the Community Revolts", "url": "https://www.trendingtopics.eu/declaude-anthropic-ai-research-backlash/" },
-        { "name": "Golem", "title": "KI-Sicherheit: Anthropic bremst Claude aus", "url": "https://www.golem.de/news/ki-sicherheit-anthropic-bremst-claude-aus-2612-216575.html" },
-        { "name": "Android Headlines", "title": "Anthropic Restricts AI Research on Next Claude Opus Model and Sparks #DeClaude Backlash", "url": "https://www.androidheadlines.com/2026/12/anthropic-claude-opus-restricts-ai-block-declaude.html" }
-      ],
-      "publishedAt": "2026-12-20T11:04:06Z",
-      "relevance": 96,
-      "size": "hero"
-    },
-    {
-      "id": "openai-bsd-vermutung",
-      "topic": "ki",
-      "kicker": "OpenAI",
-      "headline": "OpenAI beansprucht KI-Beweis für Teil eines Millennium-Problems",
-      "teaser": "Ein internes Modell soll den Rang-Teil der Birch-und-Swinnerton-Dyer-Vermutung bewiesen haben. Unabhängig geprüft ist das fast 900 Seiten lange Werk noch nicht.",
-      "body": [
-        "OpenAI hat am 19. Dezember einen Preprint veröffentlicht, laut dem ein unveröffentlichtes internes Modell den Rang-Teil der Birch-und-Swinnerton-Dyer-Vermutung für alle elliptischen Kurven über den rationalen Zahlen bewiesen hat. Die Vermutung gehört zu den sieben Millennium-Problemen, für deren Lösung je eine Million Dollar ausgelobt ist. Der Hauptteil des Beweises umfasst laut Berichten rund 896 Seiten.",
-        "Vollständig gelöst wäre das Problem selbst dann nicht: Die Formel für den Leitkoeffizienten bleibt allgemein offen. Beim Stand der Prüfung widersprechen sich die Berichte. Ein Bericht schreibt, der MIT-Mathematiker Andrew Sutherland habe eine formale Lean-Version bestätigt; ein anderer, früherer meldet, die Lean-Fassung sei noch nicht als kompilierbar nachgewiesen. Einig sind sich die Quellen, dass kein externer Mathematiker das schriftliche Argument bislang geprüft hat. OpenAI selbst bezeichnet die Papiere als grobe Forschungsnotizen."
-      ],
-      "keyPoints": [
-        "Behaupteter Beweis des Rang-Teils der BSD-Vermutung.",
-        "Rund 896 Seiten, OpenAI spricht von Forschungsnotizen.",
-        "Lean-Prüfung umstritten, externe Prüfung steht aus."
-      ],
-      "whyItMatters": "Wenn sich der Beweis hält, wäre das einer der größten Erfolge von KI in der Grundlagenforschung – und ein Kontrast zu Anthropics Entscheidung, Claude in der KI-Forschung zu bremsen.",
-      "image": {
-        "url": "https://api.alphaxiv.org/open-graph/v1/paper/2612.birch-and-swinnerton-dyer-rank-conjecture.png?v=2",
-        "alt": "Titelgrafik des Preprints auf alphaXiv",
-        "credit": "alphaXiv"
-      },
-      "sources": [
-        { "name": "alphaXiv", "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q", "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture" },
-        { "name": "The Next Web", "title": "OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture", "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof" },
-        { "name": "Crypto Briefing", "title": "OpenAI posts claimed proof of Birch and Swinnerton-Dyer rank conjecture", "url": "https://cryptobriefing.com/openai-proof-birch-swinnerton-dyer/" }
-      ],
-      "publishedAt": "2026-12-20T00:59:15Z",
-      "relevance": 88,
-      "size": "large"
-    },
-    {
-      "id": "1password-fake-interview",
-      "topic": "tech",
-      "kicker": "Sicherheit",
-      "headline": "1Password: Ein gefälschtes Jobinterview öffnete Angreifern die Tür",
-      "teaser": "Ein Entwickler führte die Coding-Aufgabe eines falschen Recruiters aus. Jetzt mustert 1Password seine Linux-Firmenrechner aus.",
-      "body": [
-        "1Password hat die Ursache seines Sicherheitsvorfalls vom November offengelegt: Am 14. November führte ein Entwickler auf einem privaten Rechner die Coding-Aufgabe eines angeblichen Recruiters aus, der ihn über LinkedIn kontaktiert hatte. Die Aufgabe installierte Schadsoftware. Von dort gelangte der Angreifer per SSH auf den Linux-Firmenrechner des Entwicklers, stahl ein OAuth-Token für die Kommandozeile und nutzte ein zu weitreichendes GitHub-Token, um einen Workflow zu verändern und Geheimnisse ins Log zu schreiben.",
-        "Betroffen waren laut Berichten ausgewählte Datensätze aus zwei Tabellen eines Produktionsdienstes in den USA, nicht aber die verschlüsselten Tresore der Kunden. Die Umgebungen in Kanada und Europa laufen auf getrennter Infrastruktur. 1Password blockiert nun eingehende Fernzugriffe auf Firmengeräte, verschärft Freigaben für Releases und will Linux-Rechner aus seiner internen Geräteflotte entfernen. CrowdStrike prüft die Erkenntnisse noch."
-      ],
-      "keyPoints": [
-        "Einstieg über eine präparierte Coding-Aufgabe eines Fake-Recruiters.",
-        "Tresore der Kunden laut Berichten nicht betroffen.",
-        "1Password entfernt Linux-Geräte aus der Firmenflotte."
-      ],
-      "whyItMatters": "Präparierte Coding-Aufgaben in Fake-Bewerbungen zielen gezielt auf Entwickler – und können selbst einen Passwortmanager-Anbieter treffen.",
-      "image": {
-        "url": "https://image.theregister.com/5265729.jpg?imageId=5265729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-        "alt": "Symbolbild 1Password",
-        "credit": "The Register"
-      },
-      "sources": [
-        { "name": "The Register", "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach", "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662" },
-        { "name": "BleepingComputer", "title": "1Password links November security breach to fake job interview", "url": "https://bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview" },
-        { "name": "SecurityWeek", "title": "Fake job interview led to 1Password data breach", "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/amp/" }
-      ],
-      "publishedAt": "2026-12-19T15:15:45Z",
-      "relevance": 78,
-      "size": "large"
-    },
-    {
-      "id": "darts-clemens-greaves-heute",
-      "topic": "darts",
-      "kicker": "Darts-WM",
-      "headline": "Clemens als Außenseiter gegen Shootingstar Greaves",
-      "teaser": "Heute Abend trifft der Saarländer in Runde zwei auf die Nummer eins der Frauen. Auch Luke Littler greift ein.",
-      "body": [
-        "Gabriel Clemens geht laut Sportschau als Außenseiter in sein Zweitrundenspiel gegen Beau Greaves. Die 22-jährige Engländerin ist bei den Frauen seit Jahren die unangefochtene Nummer eins und hatte zum Auftakt James Wade mit 3:0 geschlagen. Clemens selbst hatte sich in Runde eins nur knapp mit 3:2 gegen Mal Cuming durchgesetzt. Die Abendsession beginnt um 20 Uhr, Sport1 überträgt im Free-TV.",
-        "Am selben Abend greift auch Titelverteidiger Luke Littler gegen Adam Sevada ins Turnier ein. Sechs Deutsche stehen in Runde zwei – so viele wie nie zuvor bei einer WM."
-      ],
-      "keyPoints": [
-        "Clemens – Greaves heute ab 20 Uhr.",
-        "Greaves schlug James Wade 3:0.",
-        "Littler gegen Sevada am selben Abend."
-      ],
-      "whyItMatters": "Das wohl meistbeachtete Spiel der zweiten Runde – mit deutscher Beteiligung.",
-      "image": {
-        "url": "https://images.sportschau.de/image/488a9665-6af9-439b-8caa-3768aac2e7c7/AAABopJeac8/AAABnSSvrFg/16x9-big/sr-collage-dartspielen-gabriel-josef-clemens-ger-und-beau-greaves-eng-100.jpg?width=1920",
-        "alt": "Gabriel Clemens und Beau Greaves",
-        "credit": "Sportschau"
-      },
-      "sources": [
-        { "name": "Sportschau (SR)", "title": "Clemens bei Darts-WM in Außenseiterrolle gegen Shootingstar Greaves", "url": "https://www.sportschau.de/regional/sr/sr-clemens-bei-darts-wm-in-aussenseiterrolle-gegen-shootingstar-greaves-102.html" },
-        { "name": "Sportschau", "title": "Beau Greaves trifft nach Sensationssieg jetzt auf Gabriel Clemens", "url": "https://www.sportschau.de/darts/greaves-gewinnt-als-zweite-frau-ein-wm-spiel-und-trifft-jetzt-auf-clemens,greaves-wade-darts-wm-100.html" }
-      ],
-      "publishedAt": "2026-12-20T09:10:34Z",
-      "relevance": 80,
-      "size": "large"
-    },
-    {
-      "id": "nauctis-commander-decks",
-      "topic": "mtg",
-      "kicker": "Nauctis",
-      "headline": "Nauctis-Commander-Decks: Lohnen sich die Unterwasser-Precons?",
-      "teaser": "Draftsim analysiert die vollständigen Decklisten, neue Karten und den Wert der Reprints.",
-      "body": [
-        "Mit Nauctis: The Sunken Realm geht Magic erstmals vollständig unter Wasser. Draftsim hat die Commander-Decks zum Set unter die Lupe genommen: mit vollständigen Decklisten, einer Analyse der neuen Karten, einer Einschätzung des Reprint-Werts und einem Fazit, ob sich der Kauf lohnt.",
-        "Das Set erscheint am 5. Februar 2027, die Prerelease-Events laufen ab dem 29. Januar. Wer schon jetzt planen will, welches Precon zum eigenen Spielstil passt, findet in der Übersicht eine gute Grundlage."
-      ],
-      "keyPoints": [
-        "Vollständige Decklisten der Nauctis-Commander-Decks.",
-        "Analyse neuer Karten und Reprint-Wert.",
-        "Release am 5. Februar 2027."
-      ],
-      "whyItMatters": "Hilft dir zu entscheiden, welches Nauctis-Precon du dir holen willst.",
-      "image": {
-        "url": "https://draftsim.com/wp-content/uploads/2026/11/Nauctis-Art-Illustration-by-Oliver-Brenard.png",
-        "alt": "Illustration aus Nauctis",
-        "credit": "Draftsim"
-      },
-      "sources": [
-        { "name": "Draftsim", "title": "Nauctis: The Sunken Realm Commander Decks: Are They Worth It?", "url": "https://draftsim.com/mtg-nauctis-commander-decks/" },
-        { "name": "Wizards of the Coast", "title": "Collecting Nauctis: The Sunken Realm", "url": "https://magic.wizards.com/en/news/feature/collecting-nauctis-the-sunken-realm" }
-      ],
-      "publishedAt": "2026-12-20T04:04:46Z",
-      "relevance": 70,
-      "size": "normal"
-    },
-    {
-      "id": "einzelhandel-weihnachtsgeschaeft",
-      "topic": "neues-thema-y5x",
-      "kicker": "Handel",
-      "headline": "Weihnachtsgeschäft enttäuscht den Einzelhandel erneut",
-      "teaser": "Für viele Händler ist die wichtigste Zeit des Jahres schwächer als erhofft. Einige setzen noch auf Last-Minute-Käufe.",
-      "body": [
-        "Viele Händler in Deutschland sind laut Tagesschau auch in diesem Jahr vom Weihnachtsgeschäft enttäuscht. Für den Einzelhandel ist es die umsatzstärkste Zeit des Jahres. Einige hoffen noch auf Käufe in letzter Minute vor den Feiertagen.",
-        "Auch die Weihnachtsmärkte stehen unter Druck: Glühwein und Bratwurst lassen die Kassen zwar klingeln, doch die Gewinnmargen schrumpfen, berichtet die Tagesschau."
-      ],
-      "keyPoints": [
-        "Einzelhandel erneut vom Weihnachtsgeschäft enttäuscht.",
-        "Hoffnung auf Last-Minute-Käufe.",
-        "Weihnachtsmärkte mit schrumpfenden Margen."
-      ],
-      "whyItMatters": "Der private Konsum ist ein wichtiger Gradmesser für die Konjunktur – und damit auch für die Börse.",
-      "image": {
-        "url": "https://images.tagesschau.de/image/27008c38-26f9-49b1-a826-9cc788d8639c/AAABopNmLQo/AAABnSSvrFg/16x9-big/einzelhandel-weihnachten-112.jpg?width=1920",
-        "alt": "Weihnachtseinkauf in einer Innenstadt",
-        "credit": "tagesschau"
-      },
-      "sources": [
-        { "name": "tagesschau", "title": "Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut", "url": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html" },
-        { "name": "tagesschau", "title": "Wie wirtschaftlich sind Weihnachtsmärkte noch?", "url": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html" }
-      ],
-      "publishedAt": "2026-12-20T12:21:16Z",
-      "relevance": 54,
-      "size": "normal"
-    }
-  ],
-  "quickHits": [
-    { "topic": "tech", "text": "Colin McDonnell sieht in der neuen Content-Mapper-API von TypeScript einen großen Schritt für die Sprache.", "source": "colinhacks.com", "url": "https://colinhacks.com/essays/typescript-content-mappers" },
-    { "topic": "mtg", "text": "Draftsim nennt die sieben besten Wege, eine Magic-Sammlung zu verkaufen.", "source": "Draftsim", "url": "https://draftsim.com/sell-mtg-collection/" },
-    { "topic": "games", "text": "Die Macher von Command & Conquer: Renegade X haben einen kostenlosen Nachfolger im Stil von Tiberian Sun veröffentlicht.", "source": "PC Gamer", "url": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/" },
-    { "topic": "welt", "text": "Nach erneuten schweren Ausschreitungen bei Protesten der rechten Opposition in Israel wächst die Kritik an Ex-Premier Netanjahu.", "source": "tagesschau", "url": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html" },
-    { "topic": "welt", "text": "Die Ukraine hat nach russischen Angaben die Krim-Brücke erneut angegriffen – mit 200 Drohnen und Raketen.", "source": "tagesschau", "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html" },
-    { "topic": "welt", "text": "Verkehrsminister Bilger zeigt sich offen für Ticketschranken an Bahnsteigen nach französischem und britischem Vorbild.", "source": "tagesschau", "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html" },
-    { "topic": "welt", "text": "Das US-Militär hat erneut ein mutmaßliches Drogenschmuggler-Boot vor Südamerika angegriffen und vier Menschen getötet.", "source": "tagesschau", "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html" },
-    { "topic": "sport", "text": "Handball: Die DHB-Frauen spielen heute im EM-Finale gegen Frankreich um den ersten Titel.", "source": "Sportschau", "url": "https://www.sportschau.de/handball/frauen-em/dhb-frauen-im-em-finale-gegen-frankreich,norwegen-frankreich-deutscher-finalgegner-100.html" }
+ "id": "2026-12-20-abend",
+ "label": "Abendausgabe",
+ "generatedAt": "2026-12-20T19:05:00+01:00",
+ "briefing": {
+  "title": "#DeClaude: Proteststurm gegen Anthropic, OpenAI beansprucht Beweis eines Millennium-Problems",
+  "text": "Anthropics Ankündigung, das nächste Claude Opus für Vortraining-Forschung zu sperren – mit Ausnahme der eigenen Labore –, löst unter Forschern und Entwicklern einen Boykottaufruf unter dem Hashtag #DeClaude aus. OpenAI will mit einem internen Modell den Rang-Teil der Birch-und-Swinnerton-Dyer-Vermutung bewiesen haben; unabhängig geprüft ist das noch nicht. 1Password erklärt, wie ein gefälschtes Bewerbungsgespräch zum Einbruch führte. Und heute Abend spielt Gabriel Clemens gegen Beau Greaves.",
+  "points": [
+   {
+    "text": "#DeClaude: LeCun, Sweeney und andere kritisieren Anthropics Forschungssperre scharf.",
+    "article": "declaude-protest-anthropic"
+   },
+   {
+    "text": "OpenAI: Beweis der BSD-Rangvermutung behauptet – unabhängige Prüfung steht aus.",
+    "article": "openai-bsd-vermutung"
+   },
+   {
+    "text": "1Password: Fake-Jobinterview führte zum Einbruch, Firma verbannt Linux-Geräte.",
+    "article": "1password-fake-interview"
+   },
+   {
+    "text": "Darts-WM: Clemens als Außenseiter gegen Greaves.",
+    "article": "darts-clemens-greaves-heute"
+   }
   ]
+ },
+ "articles": [
+  {
+   "id": "declaude-protest-anthropic",
+   "topic": "ki",
+   "kicker": "Anthropic",
+   "headline": "#DeClaude: Forscher und Entwickler rebellieren gegen Anthropics Forschungssperre",
+   "teaser": "Dass das nächste Claude Opus bei Vortraining-Forschung nicht mehr helfen soll, die eigenen Labore aber ausgenommen sind, empört die KI-Szene.",
+   "body": [
+    "Anthropics Ankündigung vom 18. Dezember hat einen Proteststurm ausgelöst. Das nächste Claude Opus soll Anfragen zu Trainingsdaten, Tokenizern, Architekturen, Optimierern und Skalierung blockieren und auf ein älteres Modell ausweichen. Der größte Stein des Anstoßes: Anthropics interne Forschungsmodelle sind von der Sperre ausgenommen. Unter dem Hashtag #DeClaude rufen Entwickler und Forscher seither zum Wechsel zu anderen Modellen auf.",
+    "Auslöser war laut Trending Topics ein Beitrag von Metas früherem KI-Chef Yann LeCun: „Time to declaude.“ Der Forscher Nathan Lambert sieht hinter der Regel die Haltung, nur Anthropic könne man diese Ideen anvertrauen. Hugging-Face-Mitgründer Thomas Wolf brachte eine Open-Source-Lizenz ins Spiel, die Anthropic-Mitarbeiter ausschließt. Epic-Chef Tim Sweeney nannte das Vorgehen eine „völlig irre“ Geschäftspraxis.",
+    "Anthropic-Mitgründer Sam McCandlish begründet den Schritt damit, dass Anthropic Entdeckungen in eigenen Systemen schützen, damit gebaute Modelle testen und notfalls bremsen könne. Er räumte zudem ein, dass Anthropic früher eine Schutzmaßnahme eingesetzt hatte, die Claudes Antworten zur KI-Forschung unbemerkt verschlechterte. Wie viele Nutzer tatsächlich kündigen, lässt sich unabhängig nicht beziffern. Brisant ist der Zeitpunkt: Morgen zieht Anthropic in den Nasdaq-100 ein."
+   ],
+   "keyPoints": [
+    "Kritik vor allem an der Ausnahme für Anthropics eigene Labore.",
+    "LeCun, Lambert, Wolf und Sweeney äußern sich scharf.",
+    "Anthropic räumt frühere stille Drosselung bei KI-Forschungsfragen ein.",
+    "Umfang des Boykotts unklar."
+   ],
+   "whyItMatters": "Die Debatte betrifft direkt, wie du Claude für Entwicklung und Forschung nutzen kannst – und sie wird das Vertrauen in Anthropic in den nächsten Wochen prägen.",
+   "image": {
+    "url": "https://www.trendingtopics.eu/wp-content/uploads/2026/12/anthropic-founders-declaude-social.jpg",
+    "alt": "#DeClaude: Forscher und Entwickler rebellieren gegen Anthropics Forschungssperre",
+    "credit": "Trending Topics"
+   },
+   "sources": [
+    {
+     "name": "Trending Topics",
+     "title": "#DeClaude: Anthropic Restricts AI Research, and the Community Revolts",
+     "url": "https://www.trendingtopics.eu/declaude-anthropic-ai-research-backlash/"
+    },
+    {
+     "name": "Golem",
+     "title": "KI-Sicherheit: Anthropic bremst Claude aus",
+     "url": "https://www.golem.de/news/ki-sicherheit-anthropic-bremst-claude-aus-2612-216575.html"
+    },
+    {
+     "name": "Android Headlines",
+     "title": "Anthropic Restricts AI Research on Next Claude Opus Model and Sparks #DeClaude Backlash",
+     "url": "https://www.androidheadlines.com/2026/12/anthropic-claude-opus-restricts-ai-block-declaude.html"
+    }
+   ],
+   "publishedAt": "2026-12-20T11:04:06Z",
+   "relevance": 96,
+   "size": "hero"
+  },
+  {
+   "id": "openai-bsd-vermutung",
+   "topic": "ki",
+   "kicker": "OpenAI",
+   "headline": "OpenAI beansprucht KI-Beweis für Teil eines Millennium-Problems",
+   "teaser": "Ein internes Modell soll den Rang-Teil der Birch-und-Swinnerton-Dyer-Vermutung bewiesen haben. Unabhängig geprüft ist das fast 900 Seiten lange Werk noch nicht.",
+   "body": [
+    "OpenAI hat am 19. Dezember einen Preprint veröffentlicht, laut dem ein unveröffentlichtes internes Modell den Rang-Teil der Birch-und-Swinnerton-Dyer-Vermutung für alle elliptischen Kurven über den rationalen Zahlen bewiesen hat. Die Vermutung gehört zu den sieben Millennium-Problemen, für deren Lösung je eine Million Dollar ausgelobt ist. Der Hauptteil des Beweises umfasst laut Berichten rund 896 Seiten.",
+    "Vollständig gelöst wäre das Problem selbst dann nicht: Die Formel für den Leitkoeffizienten bleibt allgemein offen. Beim Stand der Prüfung widersprechen sich die Berichte. Ein Bericht schreibt, der MIT-Mathematiker Andrew Sutherland habe eine formale Lean-Version bestätigt; ein anderer, früherer meldet, die Lean-Fassung sei noch nicht als kompilierbar nachgewiesen. Einig sind sich die Quellen, dass kein externer Mathematiker das schriftliche Argument bislang geprüft hat. OpenAI selbst bezeichnet die Papiere als grobe Forschungsnotizen."
+   ],
+   "keyPoints": [
+    "Behaupteter Beweis des Rang-Teils der BSD-Vermutung.",
+    "Rund 896 Seiten, OpenAI spricht von Forschungsnotizen.",
+    "Lean-Prüfung umstritten, externe Prüfung steht aus."
+   ],
+   "whyItMatters": "Wenn sich der Beweis hält, wäre das einer der größten Erfolge von KI in der Grundlagenforschung – und ein Kontrast zu Anthropics Entscheidung, Claude in der KI-Forschung zu bremsen.",
+   "image": {
+    "url": "https://api.alphaxiv.org/open-graph/v1/paper/2612.birch-and-swinnerton-dyer-rank-conjecture.png?v=2",
+    "alt": "Titelgrafik des Preprints auf alphaXiv",
+    "credit": "alphaXiv"
+   },
+   "sources": [
+    {
+     "name": "alphaXiv",
+     "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+     "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+    },
+    {
+     "name": "The Next Web",
+     "title": "OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture",
+     "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
+    },
+    {
+     "name": "Crypto Briefing",
+     "title": "OpenAI posts claimed proof of Birch and Swinnerton-Dyer rank conjecture",
+     "url": "https://cryptobriefing.com/openai-proof-birch-swinnerton-dyer/"
+    }
+   ],
+   "publishedAt": "2026-12-20T00:59:15Z",
+   "relevance": 88,
+   "size": "large"
+  },
+  {
+   "id": "1password-fake-interview",
+   "topic": "tech",
+   "kicker": "Sicherheit",
+   "headline": "1Password: Ein gefälschtes Jobinterview öffnete Angreifern die Tür",
+   "teaser": "Ein Entwickler führte die Coding-Aufgabe eines falschen Recruiters aus. Jetzt mustert 1Password seine Linux-Firmenrechner aus.",
+   "body": [
+    "1Password hat die Ursache seines Sicherheitsvorfalls vom November offengelegt: Am 14. November führte ein Entwickler auf einem privaten Rechner die Coding-Aufgabe eines angeblichen Recruiters aus, der ihn über LinkedIn kontaktiert hatte. Die Aufgabe installierte Schadsoftware. Von dort gelangte der Angreifer per SSH auf den Linux-Firmenrechner des Entwicklers, stahl ein OAuth-Token für die Kommandozeile und nutzte ein zu weitreichendes GitHub-Token, um einen Workflow zu verändern und Geheimnisse ins Log zu schreiben.",
+    "Betroffen waren laut Berichten ausgewählte Datensätze aus zwei Tabellen eines Produktionsdienstes in den USA, nicht aber die verschlüsselten Tresore der Kunden. Die Umgebungen in Kanada und Europa laufen auf getrennter Infrastruktur. 1Password blockiert nun eingehende Fernzugriffe auf Firmengeräte, verschärft Freigaben für Releases und will Linux-Rechner aus seiner internen Geräteflotte entfernen. CrowdStrike prüft die Erkenntnisse noch."
+   ],
+   "keyPoints": [
+    "Einstieg über eine präparierte Coding-Aufgabe eines Fake-Recruiters.",
+    "Tresore der Kunden laut Berichten nicht betroffen.",
+    "1Password entfernt Linux-Geräte aus der Firmenflotte."
+   ],
+   "whyItMatters": "Präparierte Coding-Aufgaben in Fake-Bewerbungen zielen gezielt auf Entwickler – und können selbst einen Passwortmanager-Anbieter treffen.",
+   "image": {
+    "url": "https://image.theregister.com/5265729.jpg?imageId=5265729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "alt": "Symbolbild 1Password",
+    "credit": "The Register"
+   },
+   "sources": [
+    {
+     "name": "The Register",
+     "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+     "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+    },
+    {
+     "name": "BleepingComputer",
+     "title": "1Password links November security breach to fake job interview",
+     "url": "https://bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview"
+    },
+    {
+     "name": "SecurityWeek",
+     "title": "Fake job interview led to 1Password data breach",
+     "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/amp/"
+    }
+   ],
+   "publishedAt": "2026-12-19T15:15:45Z",
+   "relevance": 78,
+   "size": "large"
+  },
+  {
+   "id": "darts-clemens-greaves-heute",
+   "topic": "darts",
+   "kicker": "Darts-WM",
+   "headline": "Clemens als Außenseiter gegen Shootingstar Greaves",
+   "teaser": "Heute Abend trifft der Saarländer in Runde zwei auf die Nummer eins der Frauen. Auch Luke Littler greift ein.",
+   "body": [
+    "Gabriel Clemens geht laut Sportschau als Außenseiter in sein Zweitrundenspiel gegen Beau Greaves. Die 22-jährige Engländerin ist bei den Frauen seit Jahren die unangefochtene Nummer eins und hatte zum Auftakt James Wade mit 3:0 geschlagen. Clemens selbst hatte sich in Runde eins nur knapp mit 3:2 gegen Mal Cuming durchgesetzt. Die Abendsession beginnt um 20 Uhr, Sport1 überträgt im Free-TV.",
+    "Am selben Abend greift auch Titelverteidiger Luke Littler gegen Adam Sevada ins Turnier ein. Sechs Deutsche stehen in Runde zwei – so viele wie nie zuvor bei einer WM."
+   ],
+   "keyPoints": [
+    "Clemens – Greaves heute ab 20 Uhr.",
+    "Greaves schlug James Wade 3:0.",
+    "Littler gegen Sevada am selben Abend."
+   ],
+   "whyItMatters": "Das wohl meistbeachtete Spiel der zweiten Runde – mit deutscher Beteiligung.",
+   "image": {
+    "url": "https://images.sportschau.de/image/488a9665-6af9-439b-8caa-3768aac2e7c7/AAABopJeac8/AAABnSSvrFg/16x9-big/sr-collage-dartspielen-gabriel-josef-clemens-ger-und-beau-greaves-eng-100.jpg?width=1920",
+    "alt": "Gabriel Clemens und Beau Greaves",
+    "credit": "Sportschau"
+   },
+   "sources": [
+    {
+     "name": "Sportschau (SR)",
+     "title": "Clemens bei Darts-WM in Außenseiterrolle gegen Shootingstar Greaves",
+     "url": "https://www.sportschau.de/regional/sr/sr-clemens-bei-darts-wm-in-aussenseiterrolle-gegen-shootingstar-greaves-102.html"
+    },
+    {
+     "name": "Sportschau",
+     "title": "Beau Greaves trifft nach Sensationssieg jetzt auf Gabriel Clemens",
+     "url": "https://www.sportschau.de/darts/greaves-gewinnt-als-zweite-frau-ein-wm-spiel-und-trifft-jetzt-auf-clemens,greaves-wade-darts-wm-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-20T09:10:34Z",
+   "relevance": 80,
+   "size": "large"
+  },
+  {
+   "id": "nauctis-commander-decks",
+   "topic": "mtg",
+   "kicker": "Nauctis",
+   "headline": "Nauctis-Commander-Decks: Lohnen sich die Unterwasser-Precons?",
+   "teaser": "Draftsim analysiert die vollständigen Decklisten, neue Karten und den Wert der Reprints.",
+   "body": [
+    "Mit Nauctis: The Sunken Realm geht Magic erstmals vollständig unter Wasser. Draftsim hat die Commander-Decks zum Set unter die Lupe genommen: mit vollständigen Decklisten, einer Analyse der neuen Karten, einer Einschätzung des Reprint-Werts und einem Fazit, ob sich der Kauf lohnt.",
+    "Das Set erscheint am 5. Februar 2027, die Prerelease-Events laufen ab dem 29. Januar. Wer schon jetzt planen will, welches Precon zum eigenen Spielstil passt, findet in der Übersicht eine gute Grundlage."
+   ],
+   "keyPoints": [
+    "Vollständige Decklisten der Nauctis-Commander-Decks.",
+    "Analyse neuer Karten und Reprint-Wert.",
+    "Release am 5. Februar 2027."
+   ],
+   "whyItMatters": "Hilft dir zu entscheiden, welches Nauctis-Precon du dir holen willst.",
+   "image": {
+    "url": "https://draftsim.com/wp-content/uploads/2026/11/Nauctis-Art-Illustration-by-Oliver-Brenard.png",
+    "alt": "Illustration aus Nauctis",
+    "credit": "Draftsim"
+   },
+   "sources": [
+    {
+     "name": "Draftsim",
+     "title": "Nauctis: The Sunken Realm Commander Decks: Are They Worth It?",
+     "url": "https://draftsim.com/mtg-nauctis-commander-decks/"
+    },
+    {
+     "name": "Wizards of the Coast",
+     "title": "Collecting Nauctis: The Sunken Realm",
+     "url": "https://magic.wizards.com/en/news/feature/collecting-nauctis-the-sunken-realm"
+    }
+   ],
+   "publishedAt": "2026-12-20T04:04:46Z",
+   "relevance": 70,
+   "size": "normal"
+  },
+  {
+   "id": "einzelhandel-weihnachtsgeschaeft",
+   "topic": "neues-thema-y5x",
+   "kicker": "Handel",
+   "headline": "Weihnachtsgeschäft enttäuscht den Einzelhandel erneut",
+   "teaser": "Für viele Händler ist die wichtigste Zeit des Jahres schwächer als erhofft. Einige setzen noch auf Last-Minute-Käufe.",
+   "body": [
+    "Viele Händler in Deutschland sind laut Tagesschau auch in diesem Jahr vom Weihnachtsgeschäft enttäuscht. Für den Einzelhandel ist es die umsatzstärkste Zeit des Jahres. Einige hoffen noch auf Käufe in letzter Minute vor den Feiertagen.",
+    "Auch die Weihnachtsmärkte stehen unter Druck: Glühwein und Bratwurst lassen die Kassen zwar klingeln, doch die Gewinnmargen schrumpfen, berichtet die Tagesschau."
+   ],
+   "keyPoints": [
+    "Einzelhandel erneut vom Weihnachtsgeschäft enttäuscht.",
+    "Hoffnung auf Last-Minute-Käufe.",
+    "Weihnachtsmärkte mit schrumpfenden Margen."
+   ],
+   "whyItMatters": "Der private Konsum ist ein wichtiger Gradmesser für die Konjunktur – und damit auch für die Börse.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/27008c38-26f9-49b1-a826-9cc788d8639c/AAABopNmLQo/AAABnSSvrFg/16x9-big/einzelhandel-weihnachten-112.jpg?width=1920",
+    "alt": "Weihnachtseinkauf in einer Innenstadt",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html"
+    },
+    {
+     "name": "tagesschau",
+     "title": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-20T12:21:16Z",
+   "relevance": 54,
+   "size": "normal"
+  }
+ ],
+ "quickHits": [
+  {
+   "topic": "tech",
+   "text": "Colin McDonnell sieht in der neuen Content-Mapper-API von TypeScript einen großen Schritt für die Sprache.",
+   "source": "colinhacks.com",
+   "url": "https://colinhacks.com/essays/typescript-content-mappers"
+  },
+  {
+   "topic": "mtg",
+   "text": "Draftsim nennt die sieben besten Wege, eine Magic-Sammlung zu verkaufen.",
+   "source": "Draftsim",
+   "url": "https://draftsim.com/sell-mtg-collection/"
+  },
+  {
+   "topic": "games",
+   "text": "Die Macher von Command & Conquer: Renegade X haben einen kostenlosen Nachfolger im Stil von Tiberian Sun veröffentlicht.",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/"
+  },
+  {
+   "topic": "welt",
+   "text": "Nach erneuten schweren Ausschreitungen bei Protesten der rechten Opposition in Israel wächst die Kritik an Ex-Premier Netanjahu.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html"
+  },
+  {
+   "topic": "welt",
+   "text": "Die Ukraine hat nach russischen Angaben die Krim-Brücke erneut angegriffen – mit 200 Drohnen und Raketen.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
+  },
+  {
+   "topic": "welt",
+   "text": "Verkehrsminister Bilger zeigt sich offen für Ticketschranken an Bahnsteigen nach französischem und britischem Vorbild.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
+  },
+  {
+   "topic": "welt",
+   "text": "Das US-Militär hat erneut ein mutmaßliches Drogenschmuggler-Boot vor Südamerika angegriffen und vier Menschen getötet.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html"
+  },
+  {
+   "topic": "sport",
+   "text": "Handball: Die DHB-Frauen spielen heute im EM-Finale gegen Frankreich um den ersten Titel.",
+   "source": "Sportschau",
+   "url": "https://www.sportschau.de/handball/frauen-em/dhb-frauen-im-em-finale-gegen-frankreich,norwegen-frankreich-deutscher-finalgegner-100.html"
+  }
+ ]
 }

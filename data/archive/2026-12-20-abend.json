@@ -43,7 +43,11 @@
     "Umfang des Boykotts unklar."
    ],
    "whyItMatters": "Die Debatte betrifft direkt, wie du Claude für Entwicklung und Forschung nutzen kannst – und sie wird das Vertrauen in Anthropic in den nächsten Wochen prägen.",
-   "image": null,
+   "image": {
+    "url": "https://www.trendingtopics.eu/wp-content/uploads/2026/12/anthropic-founders-declaude-social.jpg",
+    "alt": "#DeClaude: Forscher und Entwickler rebellieren gegen Anthropics Forschungssperre",
+    "credit": "Trending Topics"
+   },
    "sources": [
     {
      "name": "Trending Topics",
