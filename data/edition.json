@@ -1,234 +1,202 @@
 {
-  "id": "2026-12-20-morgen",
-  "label": "Morgenausgabe",
-  "generatedAt": "2026-12-20T07:15:00+01:00",
+  "id": "2026-12-20-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2026-12-20T19:05:00+01:00",
   "briefing": {
-    "title": "Rekord bei der Darts-WM: Sechs Deutsche in Runde zwei – heute Clemens gegen Greaves",
-    "text": "Ricardo Pietreczko hat das deutsche Duell gegen Daniel Klose gewonnen, damit stehen erstmals sechs Deutsche in der zweiten Runde einer Darts-WM. Heute Abend trifft Gabriel Clemens auf Beau Greaves. Berlin hat der Opfer des Anschlags am Breitscheidplatz vor zehn Jahren gedacht. In Frankreich gingen erneut Zehntausende gegen hohe Lebenshaltungskosten auf die Straße, in Israel mobilisiert der abgewählte Premier Netanjahu gegen die neue Regierung. Am Sonntag ist die KI-Nachrichtenlage ruhig.",
+    "title": "#DeClaude: Proteststurm gegen Anthropic, OpenAI beansprucht Beweis eines Millennium-Problems",
+    "text": "Anthropics Ankündigung, das nächste Claude Opus für Vortraining-Forschung zu sperren – mit Ausnahme der eigenen Labore –, löst unter Forschern und Entwicklern einen Boykottaufruf unter dem Hashtag #DeClaude aus. OpenAI will mit einem internen Modell den Rang-Teil der Birch-und-Swinnerton-Dyer-Vermutung bewiesen haben; unabhängig geprüft ist das noch nicht. 1Password erklärt, wie ein gefälschtes Bewerbungsgespräch zum Einbruch führte. Und heute Abend spielt Gabriel Clemens gegen Beau Greaves.",
     "points": [
-      { "text": "Pietreczko gewinnt das deutsche Duell 3:0 – sechs Deutsche in Runde zwei.", "article": "darts-pietreczko-rekord" },
-      { "text": "Berlin gedenkt der Opfer vom Breitscheidplatz, Steinmeier kritisiert fehlende Hilfe damals.", "article": "breitscheidplatz-gedenken" },
-      { "text": "Frankreich: Fast 700 Festnahmen bei Protesten gegen hohe Preise.", "article": "frankreich-proteste-preise" },
-      { "text": "Israel: Netanjahu ruft zum Sturz der neuen Regierung auf, Gewalt bei Protesten.", "article": "israel-netanjahu-proteste" }
+      { "text": "#DeClaude: LeCun, Sweeney und andere kritisieren Anthropics Forschungssperre scharf.", "article": "declaude-protest-anthropic" },
+      { "text": "OpenAI: Beweis der BSD-Rangvermutung behauptet – unabhängige Prüfung steht aus.", "article": "openai-bsd-vermutung" },
+      { "text": "1Password: Fake-Jobinterview führte zum Einbruch, Firma verbannt Linux-Geräte.", "article": "1password-fake-interview" },
+      { "text": "Darts-WM: Clemens als Außenseiter gegen Greaves.", "article": "darts-clemens-greaves-heute" }
     ]
   },
   "articles": [
     {
-      "id": "darts-pietreczko-rekord",
-      "topic": "darts",
-      "kicker": "Darts-WM",
-      "headline": "Neun Matchdarts bis zum Rekord: Sechs Deutsche stehen in Runde zwei",
-      "teaser": "Ricardo Pietreczko gewinnt das deutsche Duell gegen Daniel Klose 3:0 – braucht aber neun Anläufe zum Sieg. Heute Abend ist Gabriel Clemens gegen Beau Greaves dran.",
+      "id": "declaude-protest-anthropic",
+      "topic": "ki",
+      "kicker": "Anthropic",
+      "headline": "#DeClaude: Forscher und Entwickler rebellieren gegen Anthropics Forschungssperre",
+      "teaser": "Dass das nächste Claude Opus bei Vortraining-Forschung nicht mehr helfen soll, die eigenen Labore aber ausgenommen sind, empört die KI-Szene.",
       "body": [
-        "Ricardo Pietreczko hat das deutsche Erstrundenduell bei der Darts-WM gegen Daniel Klose mit 3:0 gewonnen. Ganz so glatt, wie das Ergebnis klingt, lief es nicht: Erst der neunte Matchdart, ausgerechnet auf die Doppel-1, brachte die Entscheidung. Pietreczko spielte einen Average von 92,34, Klose kam auf 89,43. In der zweiten Runde wartet nun Rob Cross.",
-        "Mit Pietreczko stehen sechs deutsche Spieler in Runde zwei – laut Sport1 so viele wie nie zuvor bei einer WM. Neben ihm sind das unter anderem Martin Schindler, Niko Springer und Gabriel Clemens. Es war zudem erst das dritte rein deutsche Duell der WM-Geschichte.",
-        "Heute Abend ab 20 Uhr folgt das meistbeachtete Spiel der Runde: Gabriel Clemens trifft auf Beau Greaves. Die 22-jährige Engländerin hatte James Wade 3:0 geschlagen und ist nach Fallon Sherrock erst die zweite Frau, die ein WM-Spiel gewonnen hat. Clemens hatte sich in Runde eins 3:2 gegen Mal Cuming durchgezittert."
+        "Anthropics Ankündigung vom 18. Dezember hat einen Proteststurm ausgelöst. Das nächste Claude Opus soll Anfragen zu Trainingsdaten, Tokenizern, Architekturen, Optimierern und Skalierung blockieren und auf ein älteres Modell ausweichen. Der größte Stein des Anstoßes: Anthropics interne Forschungsmodelle sind von der Sperre ausgenommen. Unter dem Hashtag #DeClaude rufen Entwickler und Forscher seither zum Wechsel zu anderen Modellen auf.",
+        "Auslöser war laut Trending Topics ein Beitrag von Metas früherem KI-Chef Yann LeCun: „Time to declaude.“ Der Forscher Nathan Lambert sieht hinter der Regel die Haltung, nur Anthropic könne man diese Ideen anvertrauen. Hugging-Face-Mitgründer Thomas Wolf brachte eine Open-Source-Lizenz ins Spiel, die Anthropic-Mitarbeiter ausschließt. Epic-Chef Tim Sweeney nannte das Vorgehen eine „völlig irre“ Geschäftspraxis.",
+        "Anthropic-Mitgründer Sam McCandlish begründet den Schritt damit, dass Anthropic Entdeckungen in eigenen Systemen schützen, damit gebaute Modelle testen und notfalls bremsen könne. Er räumte zudem ein, dass Anthropic früher eine Schutzmaßnahme eingesetzt hatte, die Claudes Antworten zur KI-Forschung unbemerkt verschlechterte. Wie viele Nutzer tatsächlich kündigen, lässt sich unabhängig nicht beziffern. Brisant ist der Zeitpunkt: Morgen zieht Anthropic in den Nasdaq-100 ein."
       ],
       "keyPoints": [
-        "Pietreczko – Klose 3:0, Sieg im neunten Matchdart.",
-        "Rekord: sechs Deutsche in Runde zwei.",
-        "Nächster Gegner: Rob Cross.",
-        "Heute 20 Uhr: Clemens gegen Greaves."
+        "Kritik vor allem an der Ausnahme für Anthropics eigene Labore.",
+        "LeCun, Lambert, Wolf und Sweeney äußern sich scharf.",
+        "Anthropic räumt frühere stille Drosselung bei KI-Forschungsfragen ein.",
+        "Umfang des Boykotts unklar."
       ],
-      "whyItMatters": "So viele Deutsche waren noch nie so weit – und heute Abend steht mit Clemens gegen Greaves das nächste Highlight an.",
-      "image": {
-        "url": "https://images.sportschau.de/image/df305c5c-c830-4549-b9a6-269b6c2caffe/AAABom6jAx8/AAABnSSvrFg/16x9-big/hr-karneval-party-darts-sport-im-ally-pally-100.jpg?width=1920",
-        "alt": "Fans im Alexandra Palace",
-        "credit": "Sportschau"
-      },
+      "whyItMatters": "Die Debatte betrifft direkt, wie du Claude für Entwicklung und Forschung nutzen kannst – und sie wird das Vertrauen in Anthropic in den nächsten Wochen prägen.",
+      "image": null,
       "sources": [
-        { "name": "SPORT1", "title": "„Pikachu“ gewinnt deutsches Duell und sorgt für Rekord", "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-pikachu-gewinnt-deutsches-duell-und-sorgt-fuer-rekord" },
-        { "name": "ZDFheute", "title": "Erst der neunte Matchdart bringt Pietreczko in Runde zwei", "url": "https://www.zdfheute.de/sport/darts-wm-ricardo-pietreczko-daniel-klose-100.html" },
-        { "name": "Sportschau", "title": "Beau Greaves trifft nach Sensationssieg jetzt auf Gabriel Clemens", "url": "https://www.sportschau.de/darts/greaves-gewinnt-als-zweite-frau-ein-wm-spiel-und-trifft-jetzt-auf-clemens,greaves-wade-darts-wm-100.html" }
+        { "name": "Trending Topics", "title": "#DeClaude: Anthropic Restricts AI Research, and the Community Revolts", "url": "https://www.trendingtopics.eu/declaude-anthropic-ai-research-backlash/" },
+        { "name": "Golem", "title": "KI-Sicherheit: Anthropic bremst Claude aus", "url": "https://www.golem.de/news/ki-sicherheit-anthropic-bremst-claude-aus-2612-216575.html" },
+        { "name": "Android Headlines", "title": "Anthropic Restricts AI Research on Next Claude Opus Model and Sparks #DeClaude Backlash", "url": "https://www.androidheadlines.com/2026/12/anthropic-claude-opus-restricts-ai-block-declaude.html" }
       ],
-      "publishedAt": "2026-12-19T22:30:00Z",
-      "relevance": 88,
+      "publishedAt": "2026-12-20T11:04:06Z",
+      "relevance": 96,
       "size": "hero"
     },
     {
-      "id": "breitscheidplatz-gedenken",
-      "topic": "welt",
-      "kicker": "Berlin",
-      "headline": "Zehn Jahre nach dem Anschlag: Berlin gedenkt der Opfer vom Breitscheidplatz",
-      "teaser": "Bei der Gedenkfeier fanden die Redner berührende Worte. Der Bundespräsident kritisierte, dass Betroffene damals kaum Hilfe bekamen.",
+      "id": "openai-bsd-vermutung",
+      "topic": "ki",
+      "kicker": "OpenAI",
+      "headline": "OpenAI beansprucht KI-Beweis für Teil eines Millennium-Problems",
+      "teaser": "Ein internes Modell soll den Rang-Teil der Birch-und-Swinnerton-Dyer-Vermutung bewiesen haben. Unabhängig geprüft ist das fast 900 Seiten lange Werk noch nicht.",
       "body": [
-        "Berlin hat am Samstag der Opfer des Terroranschlags auf den Weihnachtsmarkt am Breitscheidplatz gedacht. Am 19. Dezember 2016 war ein Islamist mit einem Lkw in den Markt an der Gedächtniskirche gefahren; zwölf Menschen starben damals, ein weiteres Opfer erlag später seinen Verletzungen. Bei der Gedenkfeier fanden die Redner laut Tagesschau berührende Worte.",
-        "Bundespräsident Frank-Walter Steinmeier kritisierte den damaligen Mangel an Hilfsangeboten für Opfer und Angehörige. In der Nacht vor dem Jahrestag hatte die Berliner Polizei einen 23-jährigen islamistischen Gefährder vorsorglich festgenommen, weil er gegen Auflagen verstoßen haben soll."
+        "OpenAI hat am 19. Dezember einen Preprint veröffentlicht, laut dem ein unveröffentlichtes internes Modell den Rang-Teil der Birch-und-Swinnerton-Dyer-Vermutung für alle elliptischen Kurven über den rationalen Zahlen bewiesen hat. Die Vermutung gehört zu den sieben Millennium-Problemen, für deren Lösung je eine Million Dollar ausgelobt ist. Der Hauptteil des Beweises umfasst laut Berichten rund 896 Seiten.",
+        "Vollständig gelöst wäre das Problem selbst dann nicht: Die Formel für den Leitkoeffizienten bleibt allgemein offen. Beim Stand der Prüfung widersprechen sich die Berichte. Ein Bericht schreibt, der MIT-Mathematiker Andrew Sutherland habe eine formale Lean-Version bestätigt; ein anderer, früherer meldet, die Lean-Fassung sei noch nicht als kompilierbar nachgewiesen. Einig sind sich die Quellen, dass kein externer Mathematiker das schriftliche Argument bislang geprüft hat. OpenAI selbst bezeichnet die Papiere als grobe Forschungsnotizen."
       ],
       "keyPoints": [
-        "Gedenken zum zehnten Jahrestag des Anschlags.",
-        "Steinmeier kritisiert fehlende Hilfe für Betroffene damals.",
-        "Vorsorgliche Festnahme eines Gefährders in der Nacht davor."
+        "Behaupteter Beweis des Rang-Teils der BSD-Vermutung.",
+        "Rund 896 Seiten, OpenAI spricht von Forschungsnotizen.",
+        "Lean-Prüfung umstritten, externe Prüfung steht aus."
       ],
-      "whyItMatters": "Der Jahrestag erinnert an den schwersten islamistischen Anschlag in Deutschland – und an Lehren für den Umgang mit Opfern.",
+      "whyItMatters": "Wenn sich der Beweis hält, wäre das einer der größten Erfolge von KI in der Grundlagenforschung – und ein Kontrast zu Anthropics Entscheidung, Claude in der KI-Forschung zu bremsen.",
       "image": {
-        "url": "https://images.tagesschau.de/image/5354c1bb-22c0-477a-88f6-7e986fe51711/AAABoo_p-Ok/AAABnSSvrFg/16x9-big/breitscheidplatz-gedenken-104.jpg?width=1920",
-        "alt": "Gedenken am Breitscheidplatz",
-        "credit": "tagesschau"
+        "url": "https://api.alphaxiv.org/open-graph/v1/paper/2612.birch-and-swinnerton-dyer-rank-conjecture.png?v=2",
+        "alt": "Titelgrafik des Preprints auf alphaXiv",
+        "credit": "alphaXiv"
       },
       "sources": [
-        { "name": "tagesschau", "title": "Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz", "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html" },
-        { "name": "tagesschau", "title": "Berliner Polizei nimmt islamistischen Gefährder vorsorglich fest", "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html" }
+        { "name": "alphaXiv", "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q", "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture" },
+        { "name": "The Next Web", "title": "OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture", "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof" },
+        { "name": "Crypto Briefing", "title": "OpenAI posts claimed proof of Birch and Swinnerton-Dyer rank conjecture", "url": "https://cryptobriefing.com/openai-proof-birch-swinnerton-dyer/" }
       ],
-      "publishedAt": "2026-12-19T20:06:45Z",
-      "relevance": 66,
+      "publishedAt": "2026-12-20T00:59:15Z",
+      "relevance": 88,
       "size": "large"
     },
     {
-      "id": "frankreich-proteste-preise",
-      "topic": "welt",
-      "kicker": "Frankreich",
-      "headline": "Zehntausende protestieren in Frankreich gegen hohe Preise – fast 700 Festnahmen",
-      "teaser": "70.000 Polizisten und Gendarmen waren im Einsatz. Die Protestwelle gegen soziale Ungleichheit dauert seit Monaten an.",
+      "id": "1password-fake-interview",
+      "topic": "tech",
+      "kicker": "Sicherheit",
+      "headline": "1Password: Ein gefälschtes Jobinterview öffnete Angreifern die Tür",
+      "teaser": "Ein Entwickler führte die Coding-Aufgabe eines falschen Recruiters aus. Jetzt mustert 1Password seine Linux-Firmenrechner aus.",
       "body": [
-        "In Frankreich sind erneut Zehntausende gegen soziale Ungleichheit und hohe Lebenshaltungskosten auf die Straße gegangen. Landesweit waren laut ZEIT ONLINE 70.000 Polizisten und Gendarmen im Einsatz. Innenminister Laurent Nuñez sprach laut Tagesschau von fast 700 Festnahmen.",
-        "Die Proteste ziehen sich seit dem Herbst hin. Sie hatten Ende September unter Schülern in Vororten im Norden von Paris begonnen und sich dann auf Fragen von Lebensstandard und öffentlichen Ausgaben ausgeweitet. Im Oktober hatte es bei einem Protesttag bereits rund 1.200 Festnahmen gegeben."
+        "1Password hat die Ursache seines Sicherheitsvorfalls vom November offengelegt: Am 14. November führte ein Entwickler auf einem privaten Rechner die Coding-Aufgabe eines angeblichen Recruiters aus, der ihn über LinkedIn kontaktiert hatte. Die Aufgabe installierte Schadsoftware. Von dort gelangte der Angreifer per SSH auf den Linux-Firmenrechner des Entwicklers, stahl ein OAuth-Token für die Kommandozeile und nutzte ein zu weitreichendes GitHub-Token, um einen Workflow zu verändern und Geheimnisse ins Log zu schreiben.",
+        "Betroffen waren laut Berichten ausgewählte Datensätze aus zwei Tabellen eines Produktionsdienstes in den USA, nicht aber die verschlüsselten Tresore der Kunden. Die Umgebungen in Kanada und Europa laufen auf getrennter Infrastruktur. 1Password blockiert nun eingehende Fernzugriffe auf Firmengeräte, verschärft Freigaben für Releases und will Linux-Rechner aus seiner internen Geräteflotte entfernen. CrowdStrike prüft die Erkenntnisse noch."
       ],
       "keyPoints": [
-        "Zehntausende demonstrieren gegen hohe Preise.",
-        "Fast 700 Festnahmen, 70.000 Sicherheitskräfte.",
-        "Protestwelle seit Ende September."
+        "Einstieg über eine präparierte Coding-Aufgabe eines Fake-Recruiters.",
+        "Tresore der Kunden laut Berichten nicht betroffen.",
+        "1Password entfernt Linux-Geräte aus der Firmenflotte."
       ],
-      "whyItMatters": "Die anhaltenden Unruhen im Nachbarland setzen die französische Regierung zunehmend unter Druck.",
+      "whyItMatters": "Präparierte Coding-Aufgaben in Fake-Bewerbungen zielen gezielt auf Entwickler – und können selbst einen Passwortmanager-Anbieter treffen.",
       "image": {
-        "url": "https://images.tagesschau.de/image/21d05be0-61dd-4e46-a377-22ea6a36232b/AAABoo_uKfk/AAABnSSvrFg/16x9-big/frankreich-protest-128.jpg?width=1920",
-        "alt": "Protest in Frankreich",
-        "credit": "tagesschau"
+        "url": "https://image.theregister.com/5265729.jpg?imageId=5265729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+        "alt": "Symbolbild 1Password",
+        "credit": "The Register"
       },
       "sources": [
-        { "name": "tagesschau", "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich", "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html" },
-        { "name": "ZEIT ONLINE", "title": "Zehntausende protestieren in Frankreich", "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-frankreich-paris-lebenshaltungskosten-schueler-ausschreitungen" },
-        { "name": "Euronews", "title": "Hundreds held, dozens wounded as protests over conditions in French schools escalate", "url": "https://euronews.com/2026/10/01/hundreds-held-dozens-wounded-as-protests-over-conditions-in-french-schools-escalate" }
+        { "name": "The Register", "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach", "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662" },
+        { "name": "BleepingComputer", "title": "1Password links November security breach to fake job interview", "url": "https://bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview" },
+        { "name": "SecurityWeek", "title": "Fake job interview led to 1Password data breach", "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/amp/" }
       ],
-      "publishedAt": "2026-12-19T20:11:20Z",
-      "relevance": 60,
-      "size": "normal"
+      "publishedAt": "2026-12-19T15:15:45Z",
+      "relevance": 78,
+      "size": "large"
     },
     {
-      "id": "israel-netanjahu-proteste",
-      "topic": "welt",
-      "kicker": "Israel",
-      "headline": "Netanjahu mobilisiert gegen die neue Regierung – Gewalt bei Protesten",
-      "teaser": "Der abgewählte Premier ruft zum Sturz der Regierung auf. In Tel Aviv demonstrieren Tausende, die Angst vor einem politischen Attentat wächst.",
+      "id": "darts-clemens-greaves-heute",
+      "topic": "darts",
+      "kicker": "Darts-WM",
+      "headline": "Clemens als Außenseiter gegen Shootingstar Greaves",
+      "teaser": "Heute Abend trifft der Saarländer in Runde zwei auf die Nummer eins der Frauen. Auch Luke Littler greift ein.",
       "body": [
-        "In Israel spitzt sich die Lage nach dem Regierungswechsel zu. Der abgewählte frühere Ministerpräsident Benjamin Netanjahu ruft seine Anhänger zum Sturz der neuen Regierung auf. Bei Protesten in Tel Aviv kam es laut ZEIT ONLINE erneut zu Gewalt. „Sie werden uns nicht zum Schweigen bringen“, sagte Netanjahu laut Handelsblatt.",
-        "Die neue Regierung wird von Gadi Eisenkot geführt und ist eine Minderheitsregierung. Laut Handelsblatt wächst die Angst vor einem politischen Attentat. Die Tagesschau berichtete bereits zuvor, dass bei Protesten des rechten Lagers Parolen wie „Tod den Arabern“ gerufen wurden und arabische Israelis in Angst vor Gewalt leben."
+        "Gabriel Clemens geht laut Sportschau als Außenseiter in sein Zweitrundenspiel gegen Beau Greaves. Die 22-jährige Engländerin ist bei den Frauen seit Jahren die unangefochtene Nummer eins und hatte zum Auftakt James Wade mit 3:0 geschlagen. Clemens selbst hatte sich in Runde eins nur knapp mit 3:2 gegen Mal Cuming durchgesetzt. Die Abendsession beginnt um 20 Uhr, Sport1 überträgt im Free-TV.",
+        "Am selben Abend greift auch Titelverteidiger Luke Littler gegen Adam Sevada ins Turnier ein. Sechs Deutsche stehen in Runde zwei – so viele wie nie zuvor bei einer WM."
       ],
       "keyPoints": [
-        "Netanjahu ruft zum Sturz der neuen Regierung auf.",
-        "Erneut Gewalt bei Protesten in Tel Aviv.",
-        "Minderheitsregierung unter Gadi Eisenkot."
+        "Clemens – Greaves heute ab 20 Uhr.",
+        "Greaves schlug James Wade 3:0.",
+        "Littler gegen Sevada am selben Abend."
       ],
-      "whyItMatters": "Die innenpolitische Krise in Israel hat Folgen für die gesamte Region.",
+      "whyItMatters": "Das wohl meistbeachtete Spiel der zweiten Runde – mit deutscher Beteiligung.",
       "image": {
-        "url": "https://images.handelsblatt.com/P-fQOb6nBVoK/cover/900/506/0/0/225/226/0.5/0.5/19.12.2026-israel-tel-aviv-rechte-demonstranten-blockieren-bei-einer-protestkundgebung-gegen-die.jpg",
-        "alt": "Rechte Demonstranten in Tel Aviv",
-        "credit": "Handelsblatt"
+        "url": "https://images.sportschau.de/image/488a9665-6af9-439b-8caa-3768aac2e7c7/AAABopJeac8/AAABnSSvrFg/16x9-big/sr-collage-dartspielen-gabriel-josef-clemens-ger-und-beau-greaves-eng-100.jpg?width=1920",
+        "alt": "Gabriel Clemens und Beau Greaves",
+        "credit": "Sportschau"
       },
       "sources": [
-        { "name": "Handelsblatt", "title": "Netanjahu bei Protest: „Sie werden uns nicht zum Schweigen bringen“", "url": "https://www.handelsblatt.com/politik/international/israel-netanjahu-bei-protest-sie-werden-uns-nicht-zum-schweigen-bringen/100279151.html" },
-        { "name": "ZEIT ONLINE", "title": "Tausende demonstrieren in Tel Aviv erneut gegen neue Regierung", "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-israel-gadi-eisenkot-minderheitsregierung-benjamin-netanjahu-ayalon-tel-aviv" },
-        { "name": "tagesschau", "title": "Angst vor neuer Gewalt bei Protesten des rechten Lagers", "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html" }
+        { "name": "Sportschau (SR)", "title": "Clemens bei Darts-WM in Außenseiterrolle gegen Shootingstar Greaves", "url": "https://www.sportschau.de/regional/sr/sr-clemens-bei-darts-wm-in-aussenseiterrolle-gegen-shootingstar-greaves-102.html" },
+        { "name": "Sportschau", "title": "Beau Greaves trifft nach Sensationssieg jetzt auf Gabriel Clemens", "url": "https://www.sportschau.de/darts/greaves-gewinnt-als-zweite-frau-ein-wm-spiel-und-trifft-jetzt-auf-clemens,greaves-wade-darts-wm-100.html" }
       ],
-      "publishedAt": "2026-12-19T23:26:08Z",
-      "relevance": 58,
-      "size": "normal"
+      "publishedAt": "2026-12-20T09:10:34Z",
+      "relevance": 80,
+      "size": "large"
     },
     {
-      "id": "bauzinsen-nach-ezb",
-      "topic": "neues-thema-y5x",
-      "kicker": "Immobilien",
-      "headline": "Leitzins steigt, Bauzinsen sinken: Was die EZB-Erhöhung für Hauskäufer bedeutet",
-      "teaser": "Trotz der dritten Zinserhöhung sind die Finanzierungskonditionen für Immobilien zuletzt gesunken. Das Handelsblatt sieht einen Käufermarkt in Sicht.",
-      "body": [
-        "Die EZB hat ihren Einlagensatz am Donnerstag auf 2,75 Prozent angehoben – trotzdem sind die Konditionen für Immobilienkredite zuletzt wieder gesunken. Das Handelsblatt erklärt, warum sich Leitzins und Bauzinsen gerade auseinanderbewegen und für Käufer Gelegenheiten entstehen.",
-        "Bauzinsen hängen nicht direkt am Leitzins, sondern vor allem an den Zinsen für langfristige Anleihen. Worauf Käufer jetzt achten sollten, beschreibt das Handelsblatt ausführlich."
-      ],
-      "keyPoints": [
-        "EZB-Einlagensatz bei 2,75 Prozent.",
-        "Bauzinsen zuletzt gesunken.",
-        "Handelsblatt sieht Käufermarkt in Sicht."
-      ],
-      "whyItMatters": "Falls du über eine Immobilie oder Anschlussfinanzierung nachdenkst, ist das ein wichtiger Hintergrund.",
-      "image": {
-        "url": "https://images.handelsblatt.com/JaXPGA6jrUZz/cover/900/506/0/0/185/186/0.5/0.5/archiv-20.05.2020-bayern-kaufbeuren-auch-wenn-eine-immobilie-erst-kuerzlich-gebaut-wurde-kann-s.jpg",
-        "alt": "Neubau-Einfamilienhäuser",
-        "credit": "Handelsblatt"
-      },
-      "sources": [
-        { "name": "Handelsblatt", "title": "Käufermarkt in Sicht: Das bedeutet die EZB-Zinserhöhung für die Bauzinsen", "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-fuer-hauskaeufer-ergeben-sich-gelegenheiten/100277615.html" },
-        { "name": "cash-online", "title": "EZB erhöht Leitzins zum dritten Mal", "url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/" }
-      ],
-      "publishedAt": "2026-12-18T12:31:14Z",
-      "relevance": 58,
-      "size": "normal"
-    },
-    {
-      "id": "mtg-beste-allies",
+      "id": "nauctis-commander-decks",
       "topic": "mtg",
-      "kicker": "Deckbau",
-      "headline": "Die 36 besten Allies in Magic – alte Klassiker und neue Avatar-Karten",
-      "teaser": "Draftsim bewertet alte und neue Allies neu und sortiert die stärksten Karten.",
+      "kicker": "Nauctis",
+      "headline": "Nauctis-Commander-Decks: Lohnen sich die Unterwasser-Precons?",
+      "teaser": "Draftsim analysiert die vollständigen Decklisten, neue Karten und den Wert der Reprints.",
       "body": [
-        "Allies waren lange vor allem mit dem Zendikar-Block verbunden. Weil Kreaturen in Magic immer stärker werden, hat Draftsim neu bewertet, wie alte und neue Allies zusammenpassen, und eine Rangliste der 36 besten erstellt. Als Titelbild dient Sokka aus dem Avatar-Crossover.",
-        "Für Commander-Spieler bietet die Liste eine Grundlage für ein Ally-Typal-Deck. Passend dazu erklärt Draftsim in einem weiteren Artikel die Avatar-Mechanik Earthbending, mit der Länder zu kämpfenden Kreaturen werden."
+        "Mit Nauctis: The Sunken Realm geht Magic erstmals vollständig unter Wasser. Draftsim hat die Commander-Decks zum Set unter die Lupe genommen: mit vollständigen Decklisten, einer Analyse der neuen Karten, einer Einschätzung des Reprint-Werts und einem Fazit, ob sich der Kauf lohnt.",
+        "Das Set erscheint am 5. Februar 2027, die Prerelease-Events laufen ab dem 29. Januar. Wer schon jetzt planen will, welches Precon zum eigenen Spielstil passt, findet in der Übersicht eine gute Grundlage."
       ],
       "keyPoints": [
-        "Rangliste der 36 besten Allies.",
-        "Neue Avatar-Karten im Vergleich mit Klassikern.",
-        "Grundlage für Ally-Typal im Commander."
+        "Vollständige Decklisten der Nauctis-Commander-Decks.",
+        "Analyse neuer Karten und Reprint-Wert.",
+        "Release am 5. Februar 2027."
       ],
-      "whyItMatters": "Deckbau-Futter für die Feiertage, falls du ein Typal-Deck planst.",
+      "whyItMatters": "Hilft dir zu entscheiden, welches Nauctis-Precon du dir holen willst.",
       "image": {
-        "url": "https://draftsim.com/wp-content/uploads/2023/03/Sokka-Tenacious-Tactician-Illustration-by-Robin-Har.png",
-        "alt": "Kartenillustration Sokka, Tenacious Tactician",
+        "url": "https://draftsim.com/wp-content/uploads/2026/11/Nauctis-Art-Illustration-by-Oliver-Brenard.png",
+        "alt": "Illustration aus Nauctis",
         "credit": "Draftsim"
       },
       "sources": [
-        { "name": "Draftsim", "title": "The 36 Best Allies in Magic Ranked", "url": "https://draftsim.com/mtg-ally/" },
-        { "name": "Draftsim", "title": "Earthbending in MTG: Rules, History, and Best Cards", "url": "https://draftsim.com/mtg-earthbending/" }
+        { "name": "Draftsim", "title": "Nauctis: The Sunken Realm Commander Decks: Are They Worth It?", "url": "https://draftsim.com/mtg-nauctis-commander-decks/" },
+        { "name": "Wizards of the Coast", "title": "Collecting Nauctis: The Sunken Realm", "url": "https://magic.wizards.com/en/news/feature/collecting-nauctis-the-sunken-realm" }
       ],
-      "publishedAt": "2026-12-19T09:11:00Z",
-      "relevance": 56,
+      "publishedAt": "2026-12-20T04:04:46Z",
+      "relevance": 70,
       "size": "normal"
     },
     {
-      "id": "freie-waehler-neue-spitze",
-      "topic": "welt",
-      "kicker": "Bayern",
-      "headline": "Nach Aiwangers Tod: Freie Wähler wählen Doppelspitze",
-      "teaser": "Digitalminister Fabian Mehring und Landrätin Rahm führen künftig die Partei in Bayern.",
+      "id": "einzelhandel-weihnachtsgeschaeft",
+      "topic": "neues-thema-y5x",
+      "kicker": "Handel",
+      "headline": "Weihnachtsgeschäft enttäuscht den Einzelhandel erneut",
+      "teaser": "Für viele Händler ist die wichtigste Zeit des Jahres schwächer als erhofft. Einige setzen noch auf Last-Minute-Käufe.",
       "body": [
-        "Gut sechs Wochen nach dem plötzlichen Tod ihres langjährigen Vorsitzenden Hubert Aiwanger haben die Freien Wähler in Bayern eine neue Landesspitze gewählt, berichtet die Tagesschau. Bayerns Digitalminister Fabian Mehring und Landrätin Rahm bilden künftig eine Doppelspitze.",
-        "Aiwanger hatte die Freien Wähler über viele Jahre geprägt und war als stellvertretender Ministerpräsident Teil der Koalition mit der CSU."
+        "Viele Händler in Deutschland sind laut Tagesschau auch in diesem Jahr vom Weihnachtsgeschäft enttäuscht. Für den Einzelhandel ist es die umsatzstärkste Zeit des Jahres. Einige hoffen noch auf Käufe in letzter Minute vor den Feiertagen.",
+        "Auch die Weihnachtsmärkte stehen unter Druck: Glühwein und Bratwurst lassen die Kassen zwar klingeln, doch die Gewinnmargen schrumpfen, berichtet die Tagesschau."
       ],
       "keyPoints": [
-        "Neue Doppelspitze: Mehring und Rahm.",
-        "Wahl sechs Wochen nach Aiwangers Tod.",
-        "Freie Wähler regieren in Bayern mit der CSU."
+        "Einzelhandel erneut vom Weihnachtsgeschäft enttäuscht.",
+        "Hoffnung auf Last-Minute-Käufe.",
+        "Weihnachtsmärkte mit schrumpfenden Margen."
       ],
-      "whyItMatters": "Ein Umbruch in einer der beiden bayerischen Regierungsparteien.",
+      "whyItMatters": "Der private Konsum ist ein wichtiger Gradmesser für die Konjunktur – und damit auch für die Börse.",
       "image": {
-        "url": "https://images.tagesschau.de/image/c68d1d64-90a2-4c29-a13e-5793775f7aa6/AAABoo9UKeI/AAABnSSvrFg/16x9-big/freie-waehler-148.jpg?width=1920",
-        "alt": "Parteitag der Freien Wähler",
+        "url": "https://images.tagesschau.de/image/27008c38-26f9-49b1-a826-9cc788d8639c/AAABopNmLQo/AAABnSSvrFg/16x9-big/einzelhandel-weihnachten-112.jpg?width=1920",
+        "alt": "Weihnachtseinkauf in einer Innenstadt",
         "credit": "tagesschau"
       },
       "sources": [
-        { "name": "tagesschau", "title": "Bayern: Neue Doppelspitze der Freien Wähler", "url": "https://www.tagesschau.de/inland/regional/bayern-freie-waehler-neue-spitze-100.html" }
+        { "name": "tagesschau", "title": "Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut", "url": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html" },
+        { "name": "tagesschau", "title": "Wie wirtschaftlich sind Weihnachtsmärkte noch?", "url": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html" }
       ],
-      "publishedAt": "2026-12-19T17:23:07Z",
-      "relevance": 50,
+      "publishedAt": "2026-12-20T12:21:16Z",
+      "relevance": 54,
       "size": "normal"
     }
   ],
   "quickHits": [
-    { "topic": "tech", "text": "GitHub erklärt, wie man eigene CodeQL-Abfragen im erweiterten Setup in Code Scanning einbindet.", "source": "GitHub Blog", "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/" },
-    { "topic": "games", "text": "Ken Levine ist am BioShock-Remake „nicht maßgeblich beteiligt“, freut sich aber darauf.", "source": "PC Gamer", "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/" },
-    { "topic": "games", "text": "Persona 4 Revival setzt für die neue Grafik auf deutlich höhere Hardware-Empfehlungen.", "source": "PC Gamer", "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/" },
-    { "topic": "welt", "text": "US-Vizepräsident JD Vance wurde auf der konservativen Jugendkonferenz von Turning Point USA ausgebuht.", "source": "ZEIT ONLINE", "url": "https://www.zeit.de/news/2026-12/20/jd-vance-auf-konservativer-jugendkonferenz-ausgebuht" },
-    { "topic": "welt", "text": "Bei Überschwemmungen in Ecuador sind im Zuge von El Niño weitere zwölf Menschen gestorben.", "source": "ZEIT ONLINE", "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/ueberschwemmungen-ecuador-el-nino-san-vicente-manta" },
-    { "topic": "sport", "text": "Bundesliga: Leverkusen siegt 4:1 gegen Frankfurt und geht als Tabellenführer in die Winterpause, Dortmund verliert 0:2 in Leipzig.", "source": "kicker", "url": "https://www.kicker.de/martinez-zur-weihnachtsmeisterschaft-das-bedeutet-nichts-1282706/video" },
-    { "topic": "sport", "text": "Handball: Die DHB-Frauen spielen heute im EM-Finale gegen Frankreich um Gold.", "source": "tagesschau", "url": "https://www.tagesschau.de/sport/handball-em-frauen-finale-102.html" },
-    { "topic": "mtg", "text": "Draftsim erklärt die Avatar-Mechanik Earthbending samt den besten Karten.", "source": "Draftsim", "url": "https://draftsim.com/mtg-earthbending/" }
+    { "topic": "tech", "text": "Colin McDonnell sieht in der neuen Content-Mapper-API von TypeScript einen großen Schritt für die Sprache.", "source": "colinhacks.com", "url": "https://colinhacks.com/essays/typescript-content-mappers" },
+    { "topic": "mtg", "text": "Draftsim nennt die sieben besten Wege, eine Magic-Sammlung zu verkaufen.", "source": "Draftsim", "url": "https://draftsim.com/sell-mtg-collection/" },
+    { "topic": "games", "text": "Die Macher von Command & Conquer: Renegade X haben einen kostenlosen Nachfolger im Stil von Tiberian Sun veröffentlicht.", "source": "PC Gamer", "url": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/" },
+    { "topic": "welt", "text": "Nach erneuten schweren Ausschreitungen bei Protesten der rechten Opposition in Israel wächst die Kritik an Ex-Premier Netanjahu.", "source": "tagesschau", "url": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html" },
+    { "topic": "welt", "text": "Die Ukraine hat nach russischen Angaben die Krim-Brücke erneut angegriffen – mit 200 Drohnen und Raketen.", "source": "tagesschau", "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html" },
+    { "topic": "welt", "text": "Verkehrsminister Bilger zeigt sich offen für Ticketschranken an Bahnsteigen nach französischem und britischem Vorbild.", "source": "tagesschau", "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html" },
+    { "topic": "welt", "text": "Das US-Militär hat erneut ein mutmaßliches Drogenschmuggler-Boot vor Südamerika angegriffen und vier Menschen getötet.", "source": "tagesschau", "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html" },
+    { "topic": "sport", "text": "Handball: Die DHB-Frauen spielen heute im EM-Finale gegen Frankreich um den ersten Titel.", "source": "Sportschau", "url": "https://www.sportschau.de/handball/frauen-em/dhb-frauen-im-em-finale-gegen-frankreich,norwegen-frankreich-deutscher-finalgegner-100.html" }
   ]
 }

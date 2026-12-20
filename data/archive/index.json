@@ -1,5 +1,12 @@
 [
  {
+  "id": "2026-12-20-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2026-12-20T19:05:00+01:00",
+  "count": 6,
+  "headline": "#DeClaude: Forscher und Entwickler rebellieren gegen Anthropics Forschungssperre"
+ },
+ {
   "id": "2026-12-20-morgen",
   "label": "Morgenausgabe",
   "generatedAt": "2026-12-20T07:15:00+01:00",
