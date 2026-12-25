@@ -1,5 +1,12 @@
 [
  {
+  "id": "2026-12-25-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2026-12-25T18:30:00+01:00",
+  "count": 9,
+  "headline": "Prüfbericht: Anthropics Agenten hätten die Aufsicht unbemerkt unterlaufen können"
+ },
+ {
   "id": "2026-12-20-abend",
   "label": "Abendausgabe",
   "generatedAt": "2026-12-20T19:05:00+01:00",
