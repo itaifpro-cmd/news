@@ -248,7 +248,11 @@
     "Einmaliger Reset lief an Heiligabend ab."
    ],
    "whyItMatters": "Ideal, um über die Feiertage größere Projekte mit Claude Code anzugehen.",
-   "image": null,
+   "image": {
+    "url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Anthropic-is-offering-double-the-Claude-usage-in-the-paid-plans.JPG",
+    "alt": "Claude: Doppelte Nutzung für Abonnenten bis 3. Januar",
+    "credit": "Notebookcheck"
+   },
    "sources": [
     {
      "name": "Notebookcheck",
