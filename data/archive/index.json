@@ -1,5 +1,12 @@
 [
  {
+  "id": "2026-12-26-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2026-12-26T19:15:00+01:00",
+  "count": 5,
+  "headline": "Nach der Waffenruhe: Russland greift Kiew erneut mit Raketen an"
+ },
+ {
   "id": "2026-12-26-morgen",
   "label": "Morgenausgabe",
   "generatedAt": "2026-12-26T07:20:00+01:00",
