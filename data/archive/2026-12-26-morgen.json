@@ -1,0 +1,292 @@
+{
+ "id": "2026-12-26-morgen",
+ "label": "Morgenausgabe",
+ "generatedAt": "2026-12-26T07:20:00+01:00",
+ "briefing": {
+  "title": "Hintertür in anacron entdeckt, Waffenruhe in der Ukraine vorbei",
+  "text": "In Debian testing und Ubuntu 26.10 steckte über ein Jahr lang eine Hintertür im Zeitplaner anacron; ein Fix steht bereit. Die Weihnachts-Waffenruhe im Ukraine-Krieg ist ausgelaufen, kurz danach meldete Kiew Explosionen. Außerdem: Die To-do-App Things spricht jetzt per MCP mit Claude und ChatGPT, und EDHREC kürt die Commander-Karten des Jahres.",
+  "points": [
+   {
+    "text": "anacron: Hintertür in Debian testing und Ubuntu 26.10 – jetzt aktualisieren.",
+    "article": "anacron-hintertuer"
+   },
+   {
+    "text": "Ukraine: Waffenruhe ausgelaufen, Explosionen in Kiew gemeldet.",
+    "article": "ukraine-waffenruhe-ende"
+   },
+   {
+    "text": "Things 3.26 bringt offizielle MCP-Anbindung für Claude und ChatGPT.",
+    "article": "things-mcp"
+   },
+   {
+    "text": "EDHREC: Die 50 Commander-Karten, die 2026 am stärksten zulegten.",
+    "article": "edhrec-hottest-cards-2026"
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "anacron-hintertuer",
+   "topic": "tech",
+   "kicker": "Linux-Sicherheit",
+   "headline": "Hintertür in anacron: Debian testing und Ubuntu 26.10 betroffen",
+   "teaser": "Rund ein Jahr lang steckte Schadcode im Zeitplaner, der Angreifern Root-Rechte verschaffen konnte. Debian stable ist nicht betroffen.",
+   "body": [
+    "Bei einer Prüfung von Debian-Paketen ist eine Hintertür im Zeitplaner anacron entdeckt worden. Laut heise gelangte der Schadcode über einen manipulierten Patch in Debian testing und Ubuntu 26.10 und konnte Angreifern volle Systemrechte verschaffen. Betroffen sind die Paketversionen 2.3-46 bis 2.3-53; in Ubuntu 26.10 die Version 2.3-50ubuntu1. Die Meldung wurde am 24. Dezember auf der Mailingliste oss-security veröffentlicht.",
+    "Die Hintertür erlaubt es, eine bestimmte Nutzlast mit root-Rechten auszuführen, sofern sie einem festgelegten SHA-256-Hash entspricht. Debians Sicherheitsteam hat sie in Version 2.3-53.1 entfernt, die zunächst im Zweig unstable (Sid) bereitsteht. Debian 13 „Trixie“ liefert standardmäßig Version 2.3-43 aus und liegt damit außerhalb des betroffenen Bereichs.",
+    "Empfohlen wird, anacron auf Version 2.3-53.1 oder neuer zu aktualisieren und die Integrität betroffener Systeme zu prüfen."
+   ],
+   "keyPoints": [
+    "Betroffen: anacron 2.3-46 bis 2.3-53, u. a. in Debian testing und Ubuntu 26.10.",
+    "Ermöglicht Ausführung von Code mit Root-Rechten.",
+    "Fix in Version 2.3-53.1; Debian 13 stable nicht betroffen.",
+    "Systeme nach dem Update auf Integrität prüfen."
+   ],
+   "whyItMatters": "Nach xz zeigt der Fall erneut, wie Hintertüren über die Lieferkette in Distributionen gelangen können – wer Debian testing oder Ubuntu 26.10 nutzt, sollte sofort aktualisieren.",
+   "image": {
+    "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/1/4/4/shutterstock_606174707-7e979a9851d2af69.jpeg",
+    "alt": "Symbolbild Linux-Sicherheit",
+    "credit": "heise online"
+   },
+   "sources": [
+    {
+     "name": "heise online",
+     "title": "Linux: Hintertür in Debian und Ubuntu nach einem Jahr geschlossen",
+     "url": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html"
+    },
+    {
+     "name": "oss-security",
+     "title": "Backdoor in upstream anacron since Dec 2025",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+    },
+    {
+     "name": "RuntimeWire",
+     "title": "Debian ships Anacron backdoor fix for Sid",
+     "url": "https://runtimewire.com/article/debian-ships-anacron-backdoor-fix-for-sid"
+    }
+   ],
+   "publishedAt": "2026-12-25T13:38:00Z",
+   "relevance": 92,
+   "size": "hero"
+  },
+  {
+   "id": "ukraine-waffenruhe-ende",
+   "topic": "welt",
+   "kicker": "Ukraine",
+   "headline": "Weihnachts-Waffenruhe ausgelaufen – Explosionen in Kiew",
+   "teaser": "Die Feuerpause brachte dem Hinterland weitgehend Ruhe. Kurz nach ihrem Ende rief Kiews Bürgermeister zum Schutzsuchen auf.",
+   "body": [
+    "Die befristete Weihnachts-Waffenruhe im Krieg gegen die Ukraine ist am Abend ausgelaufen. Laut Tagesschau brachte sie dem Hinterland der Ukraine weitgehend Ruhe; viele Menschen erlebten ein Weihnachtsfest ohne Angst vor Luftangriffen. An der Front war es allerdings sporadisch zu Kämpfen gekommen.",
+    "Kurz nach dem Ende der Feuerpause meldete Kiews Bürgermeister Vitali Klitschko laut BBC Explosionen in der Stadt und rief die Bewohner auf, Schutz zu suchen. Schon unmittelbar vor Beginn der Waffenruhe hatte Russland Kiew und andere Städte mit Raketen und Drohnen angegriffen und dabei zahlreiche Menschen getötet."
+   ],
+   "keyPoints": [
+    "Waffenruhe am Abend des 25. Dezember ausgelaufen.",
+    "Hinterland blieb an Weihnachten weitgehend ruhig.",
+    "Klitschko meldet Explosionen in Kiew."
+   ],
+   "whyItMatters": "Die Hoffnung, die Feuerpause könnte in eine längere Waffenruhe übergehen, hat sich vorerst nicht erfüllt.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/117bc881-8d77-40af-aeca-428f8cf387d5/AAABoq8d_hw/AAABnSSvrFg/16x9-big/ukraine-kiew-220.jpg?width=1920",
+    "alt": "Kiew",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html"
+    },
+    {
+     "name": "BBC News",
+     "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+    }
+   ],
+   "publishedAt": "2026-12-26T02:03:46Z",
+   "relevance": 85,
+   "size": "large"
+  },
+  {
+   "id": "things-mcp",
+   "topic": "ki",
+   "kicker": "MCP",
+   "headline": "Things 3.26: To-do-App spricht jetzt offiziell mit Claude und ChatGPT",
+   "teaser": "Cultured Code liefert zwei eigene MCP-Server – einen lokalen auf dem Mac und einen in Things Cloud.",
+   "body": [
+    "Mit Version 3.26 hat Cultured Code seiner To-do-App Things eine öffentliche Beta für das Model Context Protocol (MCP) spendiert. Nutzer können ihren KI-Assistenten nun Aufgaben anlegen, Projekte organisieren und ihren Zeitplan verwalten lassen. Die Funktion ist standardmäßig ausgeschaltet.",
+    "Es gibt zwei Server: einen lokalen, der in Things für den Mac läuft, und einen in Things Cloud, der laut Berichten auch mit Grok funktioniert. Bestehende Listen lesen und umsortieren kann die KI vorerst nur über den lokalen Server auf dem Mac; auf iPhone und iPad kann sie nur Neues anlegen. Die Einrichtung erfolgt manuell; für Claude gibt es eine installierbare Erweiterung.",
+    "Cultured Code warnt: Wer den lokalen Server aktiviert, gibt der KI-App und ihrem Anbieter vollen Zugriff auf seine Things-Daten. Inoffizielle MCP-Server, die die Datenbank direkt bearbeiten, hätten Datenbanken beschädigt; man solle auf den offiziellen Server wechseln."
+   ],
+   "keyPoints": [
+    "Offizielle MCP-Beta in Things 3.26.",
+    "Lokaler Mac-Server mit Lese- und Schreibzugriff, Cloud-Server für neue Einträge.",
+    "Warnung vor inoffiziellen MCP-Servern."
+   ],
+   "whyItMatters": "Ein weiteres Beispiel, wie MCP zum Standard wird – wer Things mit Claude nutzt, sollte auf den offiziellen Server umsteigen.",
+   "image": {
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+    "alt": "Things mit MCP-Anbindung",
+    "credit": "Things / TechCrunch"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "title": "Popular to-do app Things now works with ChatGPT and Claude",
+     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    }
+   ],
+   "publishedAt": "2026-12-24T15:00:00Z",
+   "relevance": 78,
+   "size": "large"
+  },
+  {
+   "id": "edhrec-hottest-cards-2026",
+   "topic": "mtg",
+   "kicker": "Commander",
+   "headline": "Die heißesten Commander-Karten 2026",
+   "teaser": "EDHREC listet die 50 Karten, deren Spielrate in diesem Jahr am stärksten gewachsen ist.",
+   "body": [
+    "EDHREC hat ausgewertet, welche Commander-Karten 2026 am stärksten zugelegt haben. Die Liste umfasst die 50 Karten, deren Anteil in Decks am meisten gewachsen ist – von Neuauflagen der Shocklands bis zu neuen Staples, die sich auf Anhieb durchgesetzt haben.",
+    "Ergänzend zeigt EDHREC, wie sich ein klassisches Precon modernisieren lässt: Commander 2016s Open Hostility wird rund um Saskia the Unyielding zu einem Vierfarben-Deck umgebaut, das zwei Spieler gleichzeitig trifft."
+   ],
+   "keyPoints": [
+    "Top 50 der Karten mit dem stärksten Zuwachs 2026.",
+    "Shockland-Reprints und neue Staples vorne.",
+    "Bonus: Open Hostility als modernisiertes Saskia-Deck."
+   ],
+   "whyItMatters": "Zeigt, welche Karten sich gerade als neue Standards etablieren – hilfreich beim Aufrüsten eigener Decks.",
+   "image": {
+    "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/12/ecl-317-hexing-squelcher.jpg",
+    "alt": "Kartenillustration",
+    "credit": "EDHREC"
+   },
+   "sources": [
+    {
+     "name": "EDHREC",
+     "title": "What Were the Hottest Cards in 2026? | Fire and Ice",
+     "url": "https://edhrec.com/articles/what-were-the-hottest-cards-in-2026-fire-and-ice/"
+    },
+    {
+     "name": "EDHREC",
+     "title": "Open Hostility | Precon Remastered",
+     "url": "https://edhrec.com/articles/open-hostility-precon-remastered/"
+    }
+   ],
+   "publishedAt": "2026-12-25T11:30:43Z",
+   "relevance": 70,
+   "size": "large"
+  },
+  {
+   "id": "finnland-luftraum",
+   "topic": "welt",
+   "kicker": "Finnland",
+   "headline": "Finnland meldet erneut mutmaßliche Luftraumverletzung durch Russland",
+   "teaser": "Wenige Tage nach dem Abschuss eines russischen Marschflugkörpers soll ein Militärflugzeug eingedrungen sein.",
+   "body": [
+    "Ein russisches Militärflugzeug ist offenbar in den finnischen Luftraum eingedrungen, berichtet ZEIT ONLINE. Erst am Mittwoch war ein russischer Marschflugkörper über finnischem Gebiet abgeschossen worden.",
+    "Finnland meldet damit binnen weniger Tage eine weitere mutmaßliche Verletzung seines Luftraums."
+   ],
+   "keyPoints": [
+    "Mutmaßliche Luftraumverletzung durch russisches Militärflugzeug.",
+    "Am Mittwoch zuvor Abschuss eines Marschflugkörpers."
+   ],
+   "whyItMatters": "Die Vorfälle an der NATO-Ostflanke häufen sich.",
+   "image": {
+    "url": "https://img.zeit.de/politik/ausland/2026-12/luftraumverletzung-finnland-russland-militaerflugzeug-antti-hakkanen-foto-1/original__640x360",
+    "alt": "Symbolbild Finnland",
+    "credit": "ZEIT ONLINE"
+   },
+   "sources": [
+    {
+     "name": "ZEIT ONLINE",
+     "title": "Finnland: Russisches Militärflugzeug drang offenbar in Finnlands Luftraum ein",
+     "url": "https://www.zeit.de/politik/ausland/2026-12/luftraumverletzung-finnland-russland-militaerflugzeug-antti-hakkanen"
+    }
+   ],
+   "publishedAt": "2026-12-26T01:18:15Z",
+   "relevance": 62,
+   "size": "normal"
+  },
+  {
+   "id": "gastforscher-china",
+   "topic": "welt",
+   "kicker": "Wissenschaft",
+   "headline": "Bund sieht Sicherheitsrisiko bei chinesischen Gastforschern",
+   "teaser": "Die Bundesregierung fürchtet den Abfluss sicherheitsrelevanter Forschung nach China.",
+   "body": [
+    "Die Bundesregierung sieht laut Handelsblatt ein Sicherheitsrisiko durch chinesische Gastforscher. Sie fürchtet, dass sicherheitsrelevante Forschungserkenntnisse nach China abfließen.",
+    "Die Regierung schließt nicht aus, Forschungsgelder künftig an Sicherheitsauflagen zu knüpfen."
+   ],
+   "keyPoints": [
+    "Sorge vor Abfluss sicherheitsrelevanter Forschung.",
+    "Forschungsgelder könnten an Sicherheitsauflagen gekoppelt werden."
+   ],
+   "whyItMatters": "Betrifft Hochschulen und Forschungseinrichtungen – gerade in Bereichen wie KI und Halbleitern.",
+   "image": {
+    "url": "https://images.handelsblatt.com/yI5GrfClS0AS/cover/900/506/0/0/64/137/0.5/0.5/archiv-19.06.2023-berlin-die-flaggen-von-deutschland-und-china-wehen-zum-auftakt-des-damaligen-d.jpg",
+    "alt": "Flaggen von Deutschland und China",
+    "credit": "Handelsblatt"
+   },
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "title": "Wissenschaftsspionage: Bund sieht Sicherheitsrisiko bei chinesischen Gastforschern",
+     "url": "https://www.handelsblatt.com/politik/deutschland/wissenschaftsspionage-bund-sieht-sicherheitsrisiko-bei-chinesischen-gastforschern/100280252.html"
+    }
+   ],
+   "publishedAt": "2026-12-26T02:00:00Z",
+   "relevance": 56,
+   "size": "normal"
+  }
+ ],
+ "quickHits": [
+  {
+   "topic": "darts",
+   "text": "Darts-WM: Keiner der drei verbliebenen Deutschen spielt vor dem 29. Dezember; Martin Schindler trifft in Runde drei auf Krzysztof Ratajski.",
+   "source": "SPORT1",
+   "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-spielplan-der-dritten-runde-mit-schindler-springer-hopp-steht-fest"
+  },
+  {
+   "topic": "welt",
+   "text": "Bis zu einem Meter Neuschnee und hohe Lawinengefahr: In Österreich sind einige Orte nicht mehr mit dem Auto erreichbar.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html"
+  },
+  {
+   "topic": "welt",
+   "text": "2027 wird in Frankreich, Italien und Polen gewählt – Brüssel rechnet mit starken EU-kritischen Stimmen.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html"
+  },
+  {
+   "topic": "welt",
+   "text": "Stürme an der US-Ostküste: Stromausfälle und mehr als tausend gestrichene Flüge.",
+   "source": "ZEIT ONLINE",
+   "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-usa-stromausfaelle-flugausfaelle-maine-nordosten-buffalo"
+  },
+  {
+   "topic": "neues-thema-y5x",
+   "text": "Verbraucherzentralen erwarten, dass auch 2027 ein teures Jahr wird.",
+   "source": "ZEIT ONLINE",
+   "url": "https://www.zeit.de/news/2026-12/26/verbraucherzentralen-auch-2027-ein-teures-jahr"
+  },
+  {
+   "topic": "sport",
+   "text": "NBA-Christmas-Game: Die Spurs gewinnen die Finals-Neuauflage bei den Knicks, Victor Wembanyama überragt.",
+   "source": "kicker",
+   "url": "https://www.kicker.de/new-york-gegen-san-antonio-2026-nba-5259528/spielbericht"
+  },
+  {
+   "topic": "games",
+   "text": "Polygon stellt sechs kommende Steam-Spiele für die Wunschliste nach Weihnachten vor.",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/wishlister-dec-25/"
+  },
+  {
+   "topic": "mtg",
+   "text": "Draftsim listet Alternativen zu allen 59 Commander-Game-Changern.",
+   "source": "Draftsim",
+   "url": "https://draftsim.com/mtg-game-changer-alternatives/"
+  }
+ ]
+}

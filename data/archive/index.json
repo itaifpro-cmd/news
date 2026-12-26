@@ -1,5 +1,12 @@
 [
  {
+  "id": "2026-12-26-morgen",
+  "label": "Morgenausgabe",
+  "generatedAt": "2026-12-26T07:20:00+01:00",
+  "count": 6,
+  "headline": "Hintertür in anacron: Debian testing und Ubuntu 26.10 betroffen"
+ },
+ {
   "id": "2026-12-25-abend",
   "label": "Abendausgabe",
   "generatedAt": "2026-12-25T18:30:00+01:00",
