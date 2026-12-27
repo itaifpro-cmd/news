@@ -38,7 +38,11 @@
     "Meta: keine Weitergabe an das Werbesystem."
    ],
    "whyItMatters": "Persönliche Agenten mit Langzeitgedächtnis werfen neue Datenschutzfragen auf – auch für Menschen, die solche Dienste bewusst nicht nutzen.",
-   "image": null,
+   "image": {
+    "url": "https://cdn.mos.cms.futurecdn.net/7yAVMgm86KMvkYzL5ZVBee-1672-80.png",
+    "alt": "Meta Muse: KI-Agent führt Akten auch über Menschen ohne Konto",
+    "credit": "Tom's Guide"
+   },
    "sources": [
     {
      "name": "Tom's Guide",
