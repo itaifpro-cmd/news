@@ -1,5 +1,12 @@
 [
  {
+  "id": "2026-12-27-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2026-12-27T19:10:00+01:00",
+  "count": 5,
+  "headline": "Meta Muse: KI-Agent führt Akten auch über Menschen ohne Konto"
+ },
+ {
   "id": "2026-12-27-morgen",
   "label": "Morgenausgabe",
   "generatedAt": "2026-12-27T07:15:00+01:00",

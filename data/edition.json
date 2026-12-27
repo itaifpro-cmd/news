@@ -1,195 +1,156 @@
 {
-  "id": "2026-12-27-morgen",
-  "label": "Morgenausgabe",
-  "generatedAt": "2026-12-27T07:15:00+01:00",
+  "id": "2026-12-27-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2026-12-27T19:10:00+01:00",
   "briefing": {
-    "title": "Claude stößt in Apollo-8-Fotos auf chinesischen Atomtest, Israel greift nahe Beirut an",
-    "text": "Ein Nutzer ist mit Hilfe von Claude auf Apollo-8-Aufnahmen gestoßen, die einen chinesischen Wasserstoffbombentest von 1968 zeigen könnten – bestätigt ist das noch nicht. Israel hat erstmals seit Monaten wieder nahe Beirut angegriffen, Ziel war laut Armee der Stabschef der Hisbollah. Selenskyj warnt vor massiven russischen Angriffen zum Jahresende. Und bei der Darts-WM spielen heute Abend Beau Greaves und Luke Littler.",
+    "title": "Metas KI-Agent führt Akten über Menschen, die ihn nie genutzt haben",
+    "text": "Interne Anweisungen zeigen, dass Metas KI-Agent Muse Informationen über das soziale Umfeld seiner Nutzer sammelt – auch über Menschen ohne eigenes Konto. Im Kongo breitet sich Ebola schneller aus, als Maßnahmen greifen: mehr als 14.000 bestätigte Fälle. Und vor Silvester fordert die Bundesärztekammer, dass Länder eigene Böllerverbote erlassen dürfen.",
     "points": [
-      { "text": "Apollo 8: Claude-Suche bringt möglichen Atomtest-Blitz ans Licht.", "article": "claude-apollo-8" },
-      { "text": "Israel: Luftangriff nahe Beirut galt dem Hisbollah-Stabschef.", "article": "israel-angriff-beirut" },
-      { "text": "Selenskyj: Russland sammelt Raketen für Angriffe zum Jahresende.", "article": "selenskyj-warnung" },
-      { "text": "Darts-WM: Greaves gegen Drayton und Littler gegen Williams heute Abend.", "article": "darts-greaves-littler-heute" }
+      { "text": "Meta Muse: KI-Agent sammelt Infos über Freunde und Familie seiner Nutzer.", "article": "meta-muse-dossiers" },
+      { "text": "Ebola im Kongo: über 14.000 Fälle, mehr als 7.000 Tote.", "article": "ebola-kongo" },
+      { "text": "Silvester: Ärzte wollen Böllerverbote auf Landesebene ermöglichen.", "article": "boellerverbot-laender" }
     ]
   },
   "articles": [
     {
-      "id": "claude-apollo-8",
+      "id": "meta-muse-dossiers",
       "topic": "ki",
-      "kicker": "Claude",
-      "headline": "58 Jahre übersehen: Claude findet in Apollo-8-Fotos möglichen chinesischen Atomtest",
-      "teaser": "Die Aufnahmen könnten das einzige öffentliche Foto eines nuklearen Feuerballs aus dem All sein. Experten prüfen die These noch.",
+      "kicker": "Datenschutz",
+      "headline": "Meta Muse: KI-Agent führt Akten auch über Menschen ohne Konto",
+      "teaser": "Ausgelesene interne Anweisungen zeigen, wie Metas persönlicher Agent das soziale Umfeld seiner Nutzer erfasst.",
       "body": [
-        "Anthropics KI-Modell Claude hat in historischen Aufnahmen der Apollo-8-Mission Hinweise auf einen chinesischen Atomwaffentest von 1968 gefunden, berichtet t3n. Auslöser war laut Berichten eine Anfrage des Nutzers Nitarshan Rajkumar auf X: Er hatte Claude nach Fotos von Atomtests aus dem Weltraum gefragt, und das Modell stieß auf die NASA-Aufnahmen AS08-16-2650 bis -2652.",
-        "Der Test, bekannt als CHIC-8, war eine Wasserstoffbombe mit rund drei Megatonnen Sprengkraft, gezündet über dem Testgelände Lop Nor am 27. Dezember 1968 – dem Tag, an dem die Apollo-8-Crew vom Mond zurückkehrte. Die Fotos waren jahrzehntelang öffentlich zugänglich. Hinweise, dass die Crew von dem Test wusste oder die Kamera gezielt auf China richtete, gibt es laut Berichten nicht.",
-        "Bestätigt ist die Zuordnung bislang nicht: Keine Raumfahrtbehörde oder wissenschaftliche Stelle hat sie offiziell geprüft, unabhängige Fachleute untersuchen die Bilder noch."
+        "Metas persönlicher KI-Agent Muse kann Informationen über Menschen speichern, die ihn selbst nie genutzt haben. Laut Tom's Guide hat ein Forscher die internen Anweisungen des Agenten ausgelesen. Sie zeigen, dass Muse Informationen über Personen im Leben seiner Nutzer organisiert. Wer Muse nie installiert hat, kann trotzdem in den Dateien eines anderen Nutzers landen – etwa wenn jemand seinem Agenten von ihm erzählt.",
+        "Laut einer von AI Weekly zusammengefassten Analyse des Magazins TIME aktualisiert Muse diese Profile stündlich; erfasst werden etwa gemeinsame Interessen, Streitigkeiten und Bündnisse innerhalb eines Freundeskreises. Cybernews berichtet unter Berufung auf Wired, der Agent könne auch öffentlich verfügbare Informationen nutzen, etwa wo Menschen wohnen und welche Daten ihnen wichtig sind.",
+        "Ein Meta-Sprecher sagte, Muse merke sich, was Nutzern am wichtigsten sei, einschließlich Informationen über andere. Die Profile würden weder an Metas Werbesystem weitergegeben noch mit anderen Muse-Agenten geteilt. Einschränkend merken Analysten an, die Anweisungen belegten zunächst einen Arbeitsablauf, nicht zwingend fertige Dossiers über alle Kontakte."
       ],
       "keyPoints": [
-        "NASA-Aufnahmen AS08-16-2650 bis -2652 im Fokus.",
-        "Möglicher Blitz des chinesischen Tests CHIC-8 vom 27. Dezember 1968.",
-        "Zuordnung noch nicht offiziell bestätigt."
+        "Muse erfasst Informationen über das Umfeld seiner Nutzer.",
+        "Auch Menschen ohne Muse-Konto können betroffen sein.",
+        "Meta: keine Weitergabe an das Werbesystem."
       ],
-      "whyItMatters": "Ein schönes Beispiel, wie KI in alten, frei zugänglichen Archiven Zusammenhänge findet, die Jahrzehnte übersehen wurden – sofern sich die These bestätigt.",
-      "image": {
-        "url": "https://cdn.t3n.de/news/wp-content/uploads/2026/10/claude-app-1.jpg?class=hero",
-        "alt": "Claude-App auf einem Smartphone",
-        "credit": "t3n"
-      },
+      "whyItMatters": "Persönliche Agenten mit Langzeitgedächtnis werfen neue Datenschutzfragen auf – auch für Menschen, die solche Dienste bewusst nicht nutzen.",
+      "image": null,
       "sources": [
-        { "name": "t3n", "title": "58 Jahre unentdeckt: Claude findet in Apollo-8-Fotos Hinweise auf chinesischen Atomwaffentest", "url": "https://t3n.de/news/claude-apollo-8-atomwaffentest-1780011/" },
-        { "name": "Dallas Express", "title": "Did Apollo 8 photograph China's nuclear blast? A Texas paper holds a clue", "url": "https://dallasexpress.com/health/did-apollo-8-photograph-chinas-nuclear-blast-a-texas-paper-holds-a-clue/" }
+        { "name": "Tom's Guide", "title": "Meta Muse can keep files on people who have never used it — here's what I found", "url": "https://www.tomsguide.com/ai/meta-muse-can-keep-files-on-people-who-have-never-used-it-heres-what-i-found" },
+        { "name": "Gizmodo", "title": "Meta's Muse is collecting information on everyone in your life", "url": "https://gizmodo.com/metas-muse-is-collecting-information-on-everyone-in-your-life-2000821697" },
+        { "name": "Cybernews", "title": "Meta’s agent Muse may be spying on you whether you use it or not", "url": "https://cybernews.com/ai-news/meta-muse-privacy/" }
       ],
-      "publishedAt": "2026-12-26T18:06:03Z",
-      "relevance": 86,
+      "publishedAt": "2026-12-27T09:01:07Z",
+      "relevance": 84,
       "size": "hero"
     },
     {
-      "id": "israel-angriff-beirut",
+      "id": "ebola-kongo",
       "topic": "welt",
-      "kicker": "Nahost",
-      "headline": "Erstmals seit Monaten: Israel greift nahe Beirut an",
-      "teaser": "Ziel war laut israelischer Armee der Stabschef der Hisbollah. Sein Tod ist noch nicht bestätigt.",
+      "kicker": "Gesundheit",
+      "headline": "Ebola im Kongo: Mehr als 14.000 bestätigte Fälle",
+      "teaser": "Die Epidemie breitet sich schneller aus, als die Maßnahmen sie eindämmen können. Mehr als 7.000 Menschen sind gestorben.",
       "body": [
-        "Israel hat erstmals seit Monaten wieder nahe der libanesischen Hauptstadt Beirut angegriffen. Der Luftangriff fand laut Tagesschau nur wenige Kilometer südlich von Beirut statt und galt laut israelischer Armee dem Stabschef der Hisbollah. Ob das hochrangige Mitglied der Miliz getötet wurde, war zunächst nicht bestätigt.",
-        "Laut BBC ist es der bedeutendste israelische Angriff auf die Hisbollah, seit Gadi Eisenkot Anfang des Monats Ministerpräsident wurde. In Israel gab es unterdessen erneut Proteste gegen die Regierung, bei denen es zu Ausschreitungen kam."
+        "Die Ebola-Epidemie in der Demokratischen Republik Kongo breitet sich laut ZEIT ONLINE schneller aus, als die bisherigen Maßnahmen sie eindämmen können. Bislang wurden mehr als 14.000 Fälle bestätigt.",
+        "Mehr als 7.000 Menschen sind laut der Regierung an dem Virus gestorben."
       ],
       "keyPoints": [
-        "Angriff wenige Kilometer südlich von Beirut.",
-        "Ziel laut Armee: Stabschef der Hisbollah.",
-        "Bedeutendster Angriff auf die Hisbollah unter Premier Eisenkot."
+        "Über 14.000 bestätigte Fälle.",
+        "Mehr als 7.000 Tote laut Regierung.",
+        "Eindämmung hält mit der Ausbreitung nicht Schritt."
       ],
-      "whyItMatters": "Der Angriff könnte die fragile Lage an der israelisch-libanesischen Grenze erneut verschärfen.",
+      "whyItMatters": "Es ist eine der schwersten Ebola-Epidemien – mit Risiken weit über das Land hinaus.",
       "image": {
-        "url": "https://images.tagesschau.de/image/00def3cc-6711-4496-85e9-10e4ef8407ba/AAABorSdhmQ/AAABnSSvrFg/16x9-big/libanon-angriff-118.jpg?width=1920",
-        "alt": "Rauch nach dem Luftangriff im Libanon",
-        "credit": "tagesschau"
+        "url": "https://img.zeit.de/gesundheit/2026-12/ebola-epidemie-kongo-demokratische-republik-virus-tote-gxe-foto-1/original__640x360",
+        "alt": "Gesundheitspersonal im Kongo",
+        "credit": "ZEIT ONLINE"
       },
       "sources": [
-        { "name": "tagesschau", "title": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut", "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html" },
-        { "name": "BBC News", "title": "Hezbollah's top military commander targeted in air strike, Israel says", "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o" }
+        { "name": "ZEIT ONLINE", "title": "Ebola-Epidemie im Kongo: Mehr als 14.000 Ebola-Fälle bisher in DR Kongo bestätigt", "url": "https://www.zeit.de/gesundheit/2026-12/ebola-epidemie-kongo-demokratische-republik-virus-tote-gxe" }
       ],
-      "publishedAt": "2026-12-27T00:38:41Z",
-      "relevance": 82,
-      "size": "large"
-    },
-    {
-      "id": "selenskyj-warnung",
-      "topic": "welt",
-      "kicker": "Ukraine",
-      "headline": "Selenskyj warnt vor massiven Angriffen zum Jahresende",
-      "teaser": "Russland sammle derzeit Raketen für weitere Attacken in den letzten Tagen des Jahres, sagt der ukrainische Präsident.",
-      "body": [
-        "Kurz nach Ablauf der Weihnachts-Waffenruhe hatte Russland die Ukraine erneut angegriffen; in Kiew wurde dabei ein Heizkraftwerk getroffen. Präsident Selenskyj warnt nun laut Tagesschau vor weiteren massiven Angriffen in den letzten Tagen des Jahres.",
-        "Russland sammle dafür aktuell Raketen an, so Selenskyj."
-      ],
-      "keyPoints": [
-        "Neue Angriffe direkt nach der Waffenruhe.",
-        "Selenskyj erwartet massive Attacken zum Jahresende.",
-        "Russland soll Raketen sammeln."
-      ],
-      "whyItMatters": "Die Energieversorgung der Ukraine bleibt mitten im Winter das Hauptziel.",
-      "image": {
-        "url": "https://images.tagesschau.de/image/c86dcb8d-6d54-4096-8698-a779ea0aa5dd/AAABorMRWQY/AAABnSSvrFg/16x9-big/ukraine-kiew-224.jpg?width=1920",
-        "alt": "Kiew",
-        "credit": "tagesschau"
-      },
-      "sources": [
-        { "name": "tagesschau", "title": "Selenskyj warnt vor neuen russischen Angriffen", "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html" }
-      ],
-      "publishedAt": "2026-12-26T19:15:12Z",
+      "publishedAt": "2026-12-27T10:59:36Z",
       "relevance": 74,
       "size": "large"
     },
     {
-      "id": "darts-greaves-littler-heute",
-      "topic": "darts",
-      "kicker": "Darts-WM",
-      "headline": "Heute Abend: Greaves und Littler in Runde drei",
-      "teaser": "Beau Greaves will gegen Jack Drayton ihren historischen Lauf fortsetzen, Titelverteidiger Littler trifft auf Scott Williams.",
+      "id": "boellerverbot-laender",
+      "topic": "welt",
+      "kicker": "Silvester",
+      "headline": "Ärztepräsident dringt auf Böllerverbote der Länder",
+      "teaser": "Ein bundesweites Verbot gibt es vorerst nicht. Die Bundesärztekammer will deshalb das Sprengstoffrecht ändern.",
       "body": [
-        "Die Darts-WM geht heute mit der dritten Runde weiter. Beau Greaves, die nach Fallon Sherrock als zweite Frau überhaupt Runde drei erreicht hat, trifft laut ran-Liveticker um 21:45 Uhr auf den Debütanten Jack Drayton. Danach, gegen 23:15 Uhr, steht Titelverteidiger Luke Littler gegen Scott Williams am Board.",
-        "Die drei verbliebenen Deutschen – Martin Schindler, Niko Springer und Max Hopp – greifen laut SPORT1 erst ab dem 29. Dezember ein. Schindler trifft dann auf Krzysztof Ratajski."
+        "Bundesweit wird es zu Silvester wohl vorerst kein Böllerverbot geben. Unter anderem die Bundesärztekammer fordert deshalb laut Tagesschau, dass die Bundesländer eigene Verbote erlassen dürfen.",
+        "Dafür wäre eine Änderung im Sprengstoffrecht nötig."
       ],
       "keyPoints": [
-        "21:45 Uhr: Greaves gegen Drayton.",
-        "Gegen 23:15 Uhr: Littler gegen Williams.",
-        "Deutsche erst ab 29. Dezember."
+        "Kein bundesweites Böllerverbot in Sicht.",
+        "Bundesärztekammer will Länderverbote ermöglichen.",
+        "Nötig wäre eine Änderung des Sprengstoffrechts."
       ],
-      "whyItMatters": "Greaves’ Lauf ist eine der großen Geschichten dieser WM.",
+      "whyItMatters": "Die Debatte kehrt jedes Jahr wieder – diesmal mit der Forderung nach mehr Spielraum für die Länder.",
       "image": {
-        "url": "https://images.sportschau.de/image/df305c5c-c830-4549-b9a6-269b6c2caffe/AAABom6jAx8/AAABnSSvrFg/16x9-big/hr-karneval-party-darts-sport-im-ally-pally-100.jpg?width=1920",
-        "alt": "Stimmung im Alexandra Palace",
-        "credit": "Sportschau"
+        "url": "https://images.tagesschau.de/image/f031bbf7-bd31-486e-a7a6-48dc99bd4afd/AAABm3RLriM/AAABnSSvrFg/16x9-big/sicherheit-berlin-silvester-102.jpg?width=1920",
+        "alt": "Silvester in Berlin",
+        "credit": "tagesschau"
       },
       "sources": [
-        { "name": "ran", "title": "Liveticker: Beau Greaves – Jack Drayton", "url": "https://ran.joyn.de/sports/ticker/ma12731439-beau-greaves-jack-drayton" },
-        { "name": "ran", "title": "Liveticker: Luke Littler – Scott Williams", "url": "https://ran.joyn.de/sports/ticker/ma12731442-luke-littler-scott-williams" },
-        { "name": "Sportschau", "title": "Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?", "url": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html" }
+        { "name": "tagesschau", "title": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene", "url": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html" }
       ],
-      "publishedAt": "2026-12-24T07:20:35Z",
-      "relevance": 76,
+      "publishedAt": "2026-12-27T11:02:27Z",
+      "relevance": 62,
       "size": "large"
     },
     {
-      "id": "lokale-ki-tools",
-      "topic": "ki",
-      "kicker": "Lokale KI",
-      "headline": "Lokale KI ohne Cloud: Vier Tools im Überblick",
-      "teaser": "t3n zeigt, mit welchen Werkzeugen Einsteiger und Fortgeschrittene Sprachmodelle auf dem eigenen Rechner laufen lassen.",
+      "id": "libreoffice-schleswig-holstein",
+      "topic": "tech",
+      "kicker": "Digitale Souveränität",
+      "headline": "Schleswig-Holstein: LibreOffice überall, Linux fast nirgends",
+      "teaser": "183 Fachverfahren brauchen noch Microsoft Office. Golem analysiert, warum der Abschied von Microsoft so schwer ist.",
       "body": [
-        "Kleinere Aufgaben lassen sich heute auch mit lokalen KI-Modellen erledigen, ganz ohne Cloud. t3n stellt vier Werkzeuge vor, mit denen sich Sprachmodelle auf dem eigenen Rechner betreiben lassen: Ollama, LM Studio, Jan und Osaurus.",
-        "Der Überblick richtet sich an Einsteiger ebenso wie an Fortgeschrittene."
+        "Schleswig-Holstein will sich von Microsoft lösen – doch der Umstieg ist schwieriger als gedacht. Laut einer Analyse von Golem setzen noch 183 Fachverfahren Microsoft Office voraus.",
+        "Der Beitrag beleuchtet, warum der Wechsel so zäh verläuft und was IT-Verantwortliche aus dem Umstieg lernen können."
       ],
       "keyPoints": [
-        "Ollama, LM Studio, Jan und Osaurus im Vergleich.",
-        "Für kleinere Aufgaben ohne Cloud geeignet."
+        "183 Fachverfahren hängen noch an Microsoft Office.",
+        "LibreOffice weit verbreitet, Linux kaum.",
+        "Lehren für andere IT-Verantwortliche."
       ],
-      "whyItMatters": "Lokale Modelle sind eine Option für Aufgaben, bei denen Daten den Rechner nicht verlassen sollen.",
-      "image": {
-        "url": "https://cdn.t3n.de/news/wp-content/uploads/2026/07/lokale-ki.jpeg?class=hero",
-        "alt": "Symbolbild lokale KI",
-        "credit": "t3n"
-      },
+      "whyItMatters": "Das Projekt gilt als Vorbild für digitale Souveränität in der Verwaltung – seine Hürden zeigen, wo es bei anderen haken wird.",
+      "image": null,
       "sources": [
-        { "name": "t3n", "title": "Lokale KI ohne Cloud: Diese 4 Tools bringen Sprachmodelle auf deinen Rechner", "url": "https://t3n.de/news/okale-ki-modelle-tools-ollama-lm-studio-jan-osaurus-1751464/" }
+        { "name": "Golem", "title": "Digitale Souveränität: Libreoffice überall, Linux fast nirgends", "url": "https://www.golem.de/news/digitale-souveraenitaet-libreoffice-ueberall-linux-fast-nirgends-2612-216696.html" }
       ],
-      "publishedAt": "2026-12-26T12:00:00Z",
-      "relevance": 60,
+      "publishedAt": "2026-12-27T09:00:08Z",
+      "relevance": 58,
       "size": "normal"
     },
     {
-      "id": "vinyl-gpt-astra",
-      "topic": "tech",
-      "kicker": "Experiment",
-      "headline": "Schallplatte ohne Plattenspieler: iPhone-Kamera und KI lassen Vinyl klingen",
-      "teaser": "Ein Entwickler hat eine Platte per Foto und GPT-6.3 Astra hörbar gemacht. Die Idee ist schon über 20 Jahre alt.",
+      "id": "facharzttermine",
+      "topic": "welt",
+      "kicker": "Gesundheit",
+      "headline": "Krankenkassen: Facharzt-Garantie reicht nicht",
+      "teaser": "Gesundheitsminister Linnemann will Termine in dringenden Fällen binnen sieben Werktagen. Den Kassen ist das zu wenig.",
       "body": [
-        "Ein Entwickler hat eine Vinyl-Schallplatte mit einer iPhone-Kamera und dem KI-Modell GPT-6.3 Astra zum Klingen gebracht, berichtet t3n. Das Ergebnis lässt sich anhören.",
-        "Neu ist die Idee allerdings nicht: Das Verfahren, Rillen optisch auszulesen und in Ton zu verwandeln, ist laut t3n schon über 20 Jahre alt."
+        "Gesundheitsminister Linnemann will, dass Kassenpatienten schneller an Facharzttermine kommen – in dringenden Fällen innerhalb von sieben Werktagen. Das berichtet die Tagesschau.",
+        "Dem Spitzenverband der gesetzlichen Krankenkassen reicht das nicht; er hat eigene Vorschläge vorgelegt."
       ],
       "keyPoints": [
-        "Vinyl per iPhone-Foto und GPT-6.3 Astra abgespielt.",
-        "Grundidee über 20 Jahre alt."
+        "Plan: dringende Facharzttermine binnen sieben Werktagen.",
+        "Krankenkassen halten das für unzureichend."
       ],
-      "whyItMatters": "Ein unterhaltsames Beispiel, was sich mit aktuellen Modellen in einem Wochenendprojekt umsetzen lässt.",
+      "whyItMatters": "Lange Wartezeiten auf Facharzttermine betreffen Millionen Kassenpatienten.",
       "image": {
-        "url": "https://cdn.t3n.de/news/wp-content/uploads/2020/11/schallplatte.jpg?class=hero",
-        "alt": "Schallplatte",
-        "credit": "t3n"
+        "url": "https://images.tagesschau.de/image/63505315-880b-4e9c-9b75-d7e003182a0c/AAABoIpiGSs/AAABnSSvrFg/16x9-big/wartezimmer-arztpraxis-106.jpg?width=1920",
+        "alt": "Wartezimmer einer Arztpraxis",
+        "credit": "tagesschau"
       },
       "sources": [
-        { "name": "t3n", "title": "Ohne Plattenspieler: Entwickler bringt Vinyl-Album per iPhone-Kamera und GPT-6.3 Astra zum Klingen", "url": "https://t3n.de/news/vinyl-iphone-gpt-6-3-astra-1780017/" }
+        { "name": "tagesschau", "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend", "url": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html" }
       ],
-      "publishedAt": "2026-12-26T19:15:06Z",
-      "relevance": 55,
+      "publishedAt": "2026-12-27T09:13:39Z",
+      "relevance": 52,
       "size": "normal"
     }
   ],
   "quickHits": [
-    { "topic": "welt", "text": "Die USA haben mehrere Tankflugzeuge nach Florida verlegt – das schürt Sorgen vor einem Militäreinsatz auf Kuba.", "source": "ZEIT ONLINE", "url": "https://www.zeit.de/politik/ausland/2026-12/us-tankflugzeuge-florida-kuba-luftwaffe" },
-    { "topic": "welt", "text": "In Nigeria sind beim Gedränge an Lebensmittelausgaben zu Weihnachten insgesamt etwa 40 Menschen ums Leben gekommen.", "source": "tagesschau", "url": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html" },
-    { "topic": "welt", "text": "Der Chef der Bundesnetzagentur kritisiert, die Bahn informiere nicht rechtzeitig über Baustellen.", "source": "ZEIT ONLINE", "url": "https://www.zeit.de/mobilitaet/2026-12/deutsche-bahn-baustellen-management-it-probleme" },
-    { "topic": "sport", "text": "Basketball-Sensation: Aufsteiger Phoenix Hagen schlägt Tabellenführer FC Bayern.", "source": "kicker", "url": "https://www.kicker.de/hagen-gegen-bayern-2026-bbl-5254087/spielbericht" },
-    { "topic": "games", "text": "„Avengers: Doomsday“ dominiert die Weihnachts-Kinokassen.", "source": "Polygon", "url": "https://www.polygon.com/avengers-doomsday-wins-christmas-box-office/" }
+    { "topic": "welt", "text": "Bei der Präsidentschaftswahl in Serbien gibt es einen klaren Favoriten – ZEIT ONLINE fragt, ob die Ära der Autokraten endet.", "source": "ZEIT ONLINE", "url": "https://www.zeit.de/politik/2026-12/praesidentschaftswahl-serbien-studentenbewegung-aleksandar-vucic-nachrichtenpodcast" },
+    { "topic": "welt", "text": "Die Verlegung von US-Tankflugzeugen nahe Kuba befeuert Spekulationen über einen Militäreinsatz.", "source": "tagesschau", "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html" },
+    { "topic": "sport", "text": "Cooper Flagg schreibt gegen die Phoenix Suns erneut NBA-Geschichte.", "source": "kicker", "url": "https://www.kicker.de/flagg-schreibt-wieder-nba-geschichte-und-findet-das-haar-in-der-suppe-1284336/artikel" },
+    { "topic": "sport", "text": "Basketball: Der FC Bayern ist nach der Niederlage beim Aufsteiger Phoenix Hagen ratlos.", "source": "kicker", "url": "https://www.kicker.de/verdient-bayern-ratlos-nach-blamage-bei-aufsteiger-hagen-1284311/artikel" }
   ]
 }
