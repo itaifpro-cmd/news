@@ -1,5 +1,12 @@
 [
  {
+  "id": "2026-12-27-morgen",
+  "label": "Morgenausgabe",
+  "generatedAt": "2026-12-27T07:15:00+01:00",
+  "count": 6,
+  "headline": "58 Jahre übersehen: Claude findet in Apollo-8-Fotos möglichen chinesischen Atomtest"
+ },
+ {
   "id": "2026-12-26-abend",
   "label": "Abendausgabe",
   "generatedAt": "2026-12-26T19:15:00+01:00",

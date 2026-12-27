@@ -1,0 +1,272 @@
+{
+ "id": "2026-12-27-morgen",
+ "label": "Morgenausgabe",
+ "generatedAt": "2026-12-27T07:15:00+01:00",
+ "briefing": {
+  "title": "Claude stößt in Apollo-8-Fotos auf chinesischen Atomtest, Israel greift nahe Beirut an",
+  "text": "Ein Nutzer ist mit Hilfe von Claude auf Apollo-8-Aufnahmen gestoßen, die einen chinesischen Wasserstoffbombentest von 1968 zeigen könnten – bestätigt ist das noch nicht. Israel hat erstmals seit Monaten wieder nahe Beirut angegriffen, Ziel war laut Armee der Stabschef der Hisbollah. Selenskyj warnt vor massiven russischen Angriffen zum Jahresende. Und bei der Darts-WM spielen heute Abend Beau Greaves und Luke Littler.",
+  "points": [
+   {
+    "text": "Apollo 8: Claude-Suche bringt möglichen Atomtest-Blitz ans Licht.",
+    "article": "claude-apollo-8"
+   },
+   {
+    "text": "Israel: Luftangriff nahe Beirut galt dem Hisbollah-Stabschef.",
+    "article": "israel-angriff-beirut"
+   },
+   {
+    "text": "Selenskyj: Russland sammelt Raketen für Angriffe zum Jahresende.",
+    "article": "selenskyj-warnung"
+   },
+   {
+    "text": "Darts-WM: Greaves gegen Drayton und Littler gegen Williams heute Abend.",
+    "article": "darts-greaves-littler-heute"
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "claude-apollo-8",
+   "topic": "ki",
+   "kicker": "Claude",
+   "headline": "58 Jahre übersehen: Claude findet in Apollo-8-Fotos möglichen chinesischen Atomtest",
+   "teaser": "Die Aufnahmen könnten das einzige öffentliche Foto eines nuklearen Feuerballs aus dem All sein. Experten prüfen die These noch.",
+   "body": [
+    "Anthropics KI-Modell Claude hat in historischen Aufnahmen der Apollo-8-Mission Hinweise auf einen chinesischen Atomwaffentest von 1968 gefunden, berichtet t3n. Auslöser war laut Berichten eine Anfrage des Nutzers Nitarshan Rajkumar auf X: Er hatte Claude nach Fotos von Atomtests aus dem Weltraum gefragt, und das Modell stieß auf die NASA-Aufnahmen AS08-16-2650 bis -2652.",
+    "Der Test, bekannt als CHIC-8, war eine Wasserstoffbombe mit rund drei Megatonnen Sprengkraft, gezündet über dem Testgelände Lop Nor am 27. Dezember 1968 – dem Tag, an dem die Apollo-8-Crew vom Mond zurückkehrte. Die Fotos waren jahrzehntelang öffentlich zugänglich. Hinweise, dass die Crew von dem Test wusste oder die Kamera gezielt auf China richtete, gibt es laut Berichten nicht.",
+    "Bestätigt ist die Zuordnung bislang nicht: Keine Raumfahrtbehörde oder wissenschaftliche Stelle hat sie offiziell geprüft, unabhängige Fachleute untersuchen die Bilder noch."
+   ],
+   "keyPoints": [
+    "NASA-Aufnahmen AS08-16-2650 bis -2652 im Fokus.",
+    "Möglicher Blitz des chinesischen Tests CHIC-8 vom 27. Dezember 1968.",
+    "Zuordnung noch nicht offiziell bestätigt."
+   ],
+   "whyItMatters": "Ein schönes Beispiel, wie KI in alten, frei zugänglichen Archiven Zusammenhänge findet, die Jahrzehnte übersehen wurden – sofern sich die These bestätigt.",
+   "image": {
+    "url": "https://cdn.t3n.de/news/wp-content/uploads/2026/10/claude-app-1.jpg?class=hero",
+    "alt": "Claude-App auf einem Smartphone",
+    "credit": "t3n"
+   },
+   "sources": [
+    {
+     "name": "t3n",
+     "title": "58 Jahre unentdeckt: Claude findet in Apollo-8-Fotos Hinweise auf chinesischen Atomwaffentest",
+     "url": "https://t3n.de/news/claude-apollo-8-atomwaffentest-1780011/"
+    },
+    {
+     "name": "Dallas Express",
+     "title": "Did Apollo 8 photograph China's nuclear blast? A Texas paper holds a clue",
+     "url": "https://dallasexpress.com/health/did-apollo-8-photograph-chinas-nuclear-blast-a-texas-paper-holds-a-clue/"
+    }
+   ],
+   "publishedAt": "2026-12-26T18:06:03Z",
+   "relevance": 86,
+   "size": "hero"
+  },
+  {
+   "id": "israel-angriff-beirut",
+   "topic": "welt",
+   "kicker": "Nahost",
+   "headline": "Erstmals seit Monaten: Israel greift nahe Beirut an",
+   "teaser": "Ziel war laut israelischer Armee der Stabschef der Hisbollah. Sein Tod ist noch nicht bestätigt.",
+   "body": [
+    "Israel hat erstmals seit Monaten wieder nahe der libanesischen Hauptstadt Beirut angegriffen. Der Luftangriff fand laut Tagesschau nur wenige Kilometer südlich von Beirut statt und galt laut israelischer Armee dem Stabschef der Hisbollah. Ob das hochrangige Mitglied der Miliz getötet wurde, war zunächst nicht bestätigt.",
+    "Laut BBC ist es der bedeutendste israelische Angriff auf die Hisbollah, seit Gadi Eisenkot Anfang des Monats Ministerpräsident wurde. In Israel gab es unterdessen erneut Proteste gegen die Regierung, bei denen es zu Ausschreitungen kam."
+   ],
+   "keyPoints": [
+    "Angriff wenige Kilometer südlich von Beirut.",
+    "Ziel laut Armee: Stabschef der Hisbollah.",
+    "Bedeutendster Angriff auf die Hisbollah unter Premier Eisenkot."
+   ],
+   "whyItMatters": "Der Angriff könnte die fragile Lage an der israelisch-libanesischen Grenze erneut verschärfen.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/00def3cc-6711-4496-85e9-10e4ef8407ba/AAABorSdhmQ/AAABnSSvrFg/16x9-big/libanon-angriff-118.jpg?width=1920",
+    "alt": "Rauch nach dem Luftangriff im Libanon",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+    },
+    {
+     "name": "BBC News",
+     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+    }
+   ],
+   "publishedAt": "2026-12-27T00:38:41Z",
+   "relevance": 82,
+   "size": "large"
+  },
+  {
+   "id": "selenskyj-warnung",
+   "topic": "welt",
+   "kicker": "Ukraine",
+   "headline": "Selenskyj warnt vor massiven Angriffen zum Jahresende",
+   "teaser": "Russland sammle derzeit Raketen für weitere Attacken in den letzten Tagen des Jahres, sagt der ukrainische Präsident.",
+   "body": [
+    "Kurz nach Ablauf der Weihnachts-Waffenruhe hatte Russland die Ukraine erneut angegriffen; in Kiew wurde dabei ein Heizkraftwerk getroffen. Präsident Selenskyj warnt nun laut Tagesschau vor weiteren massiven Angriffen in den letzten Tagen des Jahres.",
+    "Russland sammle dafür aktuell Raketen an, so Selenskyj."
+   ],
+   "keyPoints": [
+    "Neue Angriffe direkt nach der Waffenruhe.",
+    "Selenskyj erwartet massive Attacken zum Jahresende.",
+    "Russland soll Raketen sammeln."
+   ],
+   "whyItMatters": "Die Energieversorgung der Ukraine bleibt mitten im Winter das Hauptziel.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/c86dcb8d-6d54-4096-8698-a779ea0aa5dd/AAABorMRWQY/AAABnSSvrFg/16x9-big/ukraine-kiew-224.jpg?width=1920",
+    "alt": "Kiew",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Selenskyj warnt vor neuen russischen Angriffen",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"
+    }
+   ],
+   "publishedAt": "2026-12-26T19:15:12Z",
+   "relevance": 74,
+   "size": "large"
+  },
+  {
+   "id": "darts-greaves-littler-heute",
+   "topic": "darts",
+   "kicker": "Darts-WM",
+   "headline": "Heute Abend: Greaves und Littler in Runde drei",
+   "teaser": "Beau Greaves will gegen Jack Drayton ihren historischen Lauf fortsetzen, Titelverteidiger Littler trifft auf Scott Williams.",
+   "body": [
+    "Die Darts-WM geht heute mit der dritten Runde weiter. Beau Greaves, die nach Fallon Sherrock als zweite Frau überhaupt Runde drei erreicht hat, trifft laut ran-Liveticker um 21:45 Uhr auf den Debütanten Jack Drayton. Danach, gegen 23:15 Uhr, steht Titelverteidiger Luke Littler gegen Scott Williams am Board.",
+    "Die drei verbliebenen Deutschen – Martin Schindler, Niko Springer und Max Hopp – greifen laut SPORT1 erst ab dem 29. Dezember ein. Schindler trifft dann auf Krzysztof Ratajski."
+   ],
+   "keyPoints": [
+    "21:45 Uhr: Greaves gegen Drayton.",
+    "Gegen 23:15 Uhr: Littler gegen Williams.",
+    "Deutsche erst ab 29. Dezember."
+   ],
+   "whyItMatters": "Greaves’ Lauf ist eine der großen Geschichten dieser WM.",
+   "image": {
+    "url": "https://images.sportschau.de/image/df305c5c-c830-4549-b9a6-269b6c2caffe/AAABom6jAx8/AAABnSSvrFg/16x9-big/hr-karneval-party-darts-sport-im-ally-pally-100.jpg?width=1920",
+    "alt": "Stimmung im Alexandra Palace",
+    "credit": "Sportschau"
+   },
+   "sources": [
+    {
+     "name": "ran",
+     "title": "Liveticker: Beau Greaves – Jack Drayton",
+     "url": "https://ran.joyn.de/sports/ticker/ma12731439-beau-greaves-jack-drayton"
+    },
+    {
+     "name": "ran",
+     "title": "Liveticker: Luke Littler – Scott Williams",
+     "url": "https://ran.joyn.de/sports/ticker/ma12731442-luke-littler-scott-williams"
+    },
+    {
+     "name": "Sportschau",
+     "title": "Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
+     "url": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-24T07:20:35Z",
+   "relevance": 76,
+   "size": "large"
+  },
+  {
+   "id": "lokale-ki-tools",
+   "topic": "ki",
+   "kicker": "Lokale KI",
+   "headline": "Lokale KI ohne Cloud: Vier Tools im Überblick",
+   "teaser": "t3n zeigt, mit welchen Werkzeugen Einsteiger und Fortgeschrittene Sprachmodelle auf dem eigenen Rechner laufen lassen.",
+   "body": [
+    "Kleinere Aufgaben lassen sich heute auch mit lokalen KI-Modellen erledigen, ganz ohne Cloud. t3n stellt vier Werkzeuge vor, mit denen sich Sprachmodelle auf dem eigenen Rechner betreiben lassen: Ollama, LM Studio, Jan und Osaurus.",
+    "Der Überblick richtet sich an Einsteiger ebenso wie an Fortgeschrittene."
+   ],
+   "keyPoints": [
+    "Ollama, LM Studio, Jan und Osaurus im Vergleich.",
+    "Für kleinere Aufgaben ohne Cloud geeignet."
+   ],
+   "whyItMatters": "Lokale Modelle sind eine Option für Aufgaben, bei denen Daten den Rechner nicht verlassen sollen.",
+   "image": {
+    "url": "https://cdn.t3n.de/news/wp-content/uploads/2026/07/lokale-ki.jpeg?class=hero",
+    "alt": "Symbolbild lokale KI",
+    "credit": "t3n"
+   },
+   "sources": [
+    {
+     "name": "t3n",
+     "title": "Lokale KI ohne Cloud: Diese 4 Tools bringen Sprachmodelle auf deinen Rechner",
+     "url": "https://t3n.de/news/okale-ki-modelle-tools-ollama-lm-studio-jan-osaurus-1751464/"
+    }
+   ],
+   "publishedAt": "2026-12-26T12:00:00Z",
+   "relevance": 60,
+   "size": "normal"
+  },
+  {
+   "id": "vinyl-gpt-astra",
+   "topic": "tech",
+   "kicker": "Experiment",
+   "headline": "Schallplatte ohne Plattenspieler: iPhone-Kamera und KI lassen Vinyl klingen",
+   "teaser": "Ein Entwickler hat eine Platte per Foto und GPT-6.3 Astra hörbar gemacht. Die Idee ist schon über 20 Jahre alt.",
+   "body": [
+    "Ein Entwickler hat eine Vinyl-Schallplatte mit einer iPhone-Kamera und dem KI-Modell GPT-6.3 Astra zum Klingen gebracht, berichtet t3n. Das Ergebnis lässt sich anhören.",
+    "Neu ist die Idee allerdings nicht: Das Verfahren, Rillen optisch auszulesen und in Ton zu verwandeln, ist laut t3n schon über 20 Jahre alt."
+   ],
+   "keyPoints": [
+    "Vinyl per iPhone-Foto und GPT-6.3 Astra abgespielt.",
+    "Grundidee über 20 Jahre alt."
+   ],
+   "whyItMatters": "Ein unterhaltsames Beispiel, was sich mit aktuellen Modellen in einem Wochenendprojekt umsetzen lässt.",
+   "image": {
+    "url": "https://cdn.t3n.de/news/wp-content/uploads/2020/11/schallplatte.jpg?class=hero",
+    "alt": "Schallplatte",
+    "credit": "t3n"
+   },
+   "sources": [
+    {
+     "name": "t3n",
+     "title": "Ohne Plattenspieler: Entwickler bringt Vinyl-Album per iPhone-Kamera und GPT-6.3 Astra zum Klingen",
+     "url": "https://t3n.de/news/vinyl-iphone-gpt-6-3-astra-1780017/"
+    }
+   ],
+   "publishedAt": "2026-12-26T19:15:06Z",
+   "relevance": 55,
+   "size": "normal"
+  }
+ ],
+ "quickHits": [
+  {
+   "topic": "welt",
+   "text": "Die USA haben mehrere Tankflugzeuge nach Florida verlegt – das schürt Sorgen vor einem Militäreinsatz auf Kuba.",
+   "source": "ZEIT ONLINE",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/us-tankflugzeuge-florida-kuba-luftwaffe"
+  },
+  {
+   "topic": "welt",
+   "text": "In Nigeria sind beim Gedränge an Lebensmittelausgaben zu Weihnachten insgesamt etwa 40 Menschen ums Leben gekommen.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html"
+  },
+  {
+   "topic": "welt",
+   "text": "Der Chef der Bundesnetzagentur kritisiert, die Bahn informiere nicht rechtzeitig über Baustellen.",
+   "source": "ZEIT ONLINE",
+   "url": "https://www.zeit.de/mobilitaet/2026-12/deutsche-bahn-baustellen-management-it-probleme"
+  },
+  {
+   "topic": "sport",
+   "text": "Basketball-Sensation: Aufsteiger Phoenix Hagen schlägt Tabellenführer FC Bayern.",
+   "source": "kicker",
+   "url": "https://www.kicker.de/hagen-gegen-bayern-2026-bbl-5254087/spielbericht"
+  },
+  {
+   "topic": "games",
+   "text": "„Avengers: Doomsday“ dominiert die Weihnachts-Kinokassen.",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/avengers-doomsday-wins-christmas-box-office/"
+  }
+ ]
+}
