@@ -1,5 +1,12 @@
 [
  {
+  "id": "2026-12-28-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2026-12-28T19:10:00+01:00",
+  "count": 7,
+  "headline": "USA greifen militärische Ziele in Kuba an"
+ },
+ {
   "id": "2026-12-28-morgen",
   "label": "Morgenausgabe",
   "generatedAt": "2026-12-28T07:15:00+01:00",
