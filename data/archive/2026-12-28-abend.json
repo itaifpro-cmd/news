@@ -92,7 +92,11 @@
     "Umfang der tatsächlichen Datenerhebung unklar."
    ],
    "whyItMatters": "Wer Claude Desktop nutzt, sollte auf die aktuelle Version aktualisieren – und der Fall reiht sich ein in eine Serie von Vertrauensfragen rund um Anthropic in diesem Monat.",
-   "image": null,
+   "image": {
+    "url": "https://s.yimg.com/lo/mysterio/api/b4740e110455c57e5ee6f0afa796fc895242caa6be8b0e72ee8575d7d95cf9ff/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftoms_hardware_319%2F7ae387c25251a4686d2e7f0b246366ed.jpg",
+    "alt": "Anthropic bestätigt versteckte Geräteprüfung in Claude Desktop – und schaltet sie ab",
+    "credit": "Yahoo Tech"
+   },
    "sources": [
     {
      "name": "Golem",

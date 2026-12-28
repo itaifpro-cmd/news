@@ -1,320 +1,324 @@
 {
-  "id": "2026-12-28-abend",
-  "label": "Abendausgabe",
-  "generatedAt": "2026-12-28T19:10:00+01:00",
-  "briefing": {
-    "title": "USA greifen Kuba an, Anthropic schaltet versteckte Geräteprüfung in Claude Desktop ab",
-    "text": "Die USA haben militärische Ziele in Kuba angegriffen; getroffen wurden laut Tagesschau Anlagen im Hafen von Havanna. Havanna spricht von Völkerrechtsbruch, will aber eine Eskalation vermeiden. Anthropic hat eine versteckte Geräteprüfung in Claude Desktop bestätigt und abgeschaltet. Google legt seinen KI-Modellen freiwillige Sicherheitsrichtlinien auf. Und die Bundesagentur für Arbeit rechnet 2027 mit drei Millionen Arbeitssuchenden.",
-    "points": [
-      {
-        "text": "Kuba: US-Angriff auf militärische Anlagen in Havanna.",
-        "article": "usa-angriff-kuba"
-      },
-      {
-        "text": "Claude Desktop: Anthropic bestätigt und stoppt versteckten Gerätetest.",
-        "article": "claude-desktop-geraetepruefung"
-      },
-      {
-        "text": "Gemini: Auch Google gibt sich freiwillige KI-Leitplanken.",
-        "article": "gemini-guardrails"
-      },
-      {
-        "text": "Arbeitsmarkt: Nahles erwartet drei Millionen Arbeitssuchende.",
-        "article": "arbeitsmarkt-2027"
-      }
-    ]
-  },
-  "articles": [
-    {
-      "id": "usa-angriff-kuba",
-      "topic": "welt",
-      "kicker": "Kuba",
-      "headline": "USA greifen militärische Ziele in Kuba an",
-      "teaser": "Im Hafen von Havanna wurden laut Berichten militärische Anlagen getroffen. Trump begründet den Schlag mit Kubas Raketen- und Drohnenarsenal.",
-      "body": [
-        "Nach tagelangen Spekulationen haben die USA Kuba angegriffen. Im Hafen von Havanna seien militärische Anlagen getroffen worden, berichtet die Tagesschau. Zuvor hatte die US-Luftwaffe Tankflugzeuge nach Florida verlegt. Die kubanische Regierung wirft den USA einen Bruch des Völkerrechts vor.",
-        "US-Präsident Trump begründete den Militärschlag offiziell mit Kubas Raketen- und Drohnenarsenal; laut Außenminister Rubio richtete sich der Angriff gegen ein Drohnenprogramm. Zwischen Washington und Havanna gibt es allerdings noch weitere Streitpunkte. Kubas Präsident Díaz-Canel wies die US-Begründung zurück, will aber nach eigenen Worten eine militärische Eskalation vermeiden.",
-        "An den Finanzmärkten blieb der DAX laut Tagesschau vergleichsweise robust, Kryptowährungen gerieten dagegen unter Druck."
-      ],
-      "keyPoints": [
-        "US-Angriff auf militärische Anlagen im Hafen von Havanna.",
-        "Begründung: Kubas Raketen- und Drohnenarsenal.",
-        "Havanna spricht von Völkerrechtsbruch, will Eskalation vermeiden.",
-        "DAX robust, Kryptowährungen unter Druck."
-      ],
-      "whyItMatters": "Ein direkter US-Militärschlag gegen Kuba ist eine schwere Eskalation in der Karibik – mit offenen Folgen für die Region und die Weltpolitik.",
-      "image": {
-        "url": "https://images.tagesschau.de/image/3c02cac8-bcc6-42e6-b503-f1ec009cc34d/AAABorvFUxs/AAABnSSvrFg/16x9-big/kuba-havana-hafenanlage-100.jpg?width=1920",
-        "alt": "Hafenanlage in Havanna",
-        "credit": "tagesschau"
-      },
-      "sources": [
-        {
-          "name": "tagesschau",
-          "title": "US-Militär hat Ziele in Kuba angegriffen – Militärische Anlagen getroffen",
-          "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html"
-        },
-        {
-          "name": "tagesschau",
-          "title": "Angriffe der USA: Was Trump von Kuba verlangt",
-          "url": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html"
-        },
-        {
-          "name": "tagesschau",
-          "title": "Liveblog zum US-Angriff: Kuba will militärische Eskalation vermeiden",
-          "url": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html"
-        },
-        {
-          "name": "tagesschau",
-          "title": "Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet",
-          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html"
-        }
-      ],
-      "publishedAt": "2026-12-28T11:22:49Z",
-      "relevance": 95,
-      "size": "hero"
-    },
-    {
-      "id": "claude-desktop-geraetepruefung",
-      "topic": "ki",
-      "kicker": "Claude Desktop",
-      "headline": "Anthropic bestätigt versteckte Geräteprüfung in Claude Desktop – und schaltet sie ab",
-      "teaser": "Ein verschlüsseltes Modul konnte umfangreiche Systemdaten erfassen. Anthropic spricht von einem Test gegen Account-Missbrauch.",
-      "body": [
-        "Anthropic hat eingeräumt, in Claude Desktop für Windows und macOS eine versteckte Komponente eingesetzt zu haben, die diverse Informationen an das Unternehmen senden konnte, berichtet Golem. Laut Anthropic handelte es sich um einen Test, der inzwischen abgeschaltet ist.",
-        "Ein Sicherheitsforscher hatte das verschlüsselte Modul mit dem Namen „Umber Finch“ analysiert. Es konnte laut Berichten einen Bericht mit 136 Feldern erstellen – darunter Hardware-Kennungen, Status des Sicherheitschips, Proxy- und Port-Daten sowie eine Zählung von Tastatur- und Mauseingaben. Anthropic zufolge sollte der Test Account-Farmen und Wiederverkäufer aufspüren; Chats seien nicht gelesen worden.",
-        "Offen bleibt, welche Daten tatsächlich übermittelt wurden und wie viele Konten betroffen waren. Die Prüfung ist in Anthropics Datenschutzerklärung nicht ausdrücklich genannt. In neueren Versionen der App ist die Datei laut Berichten nicht mehr enthalten."
-      ],
-      "keyPoints": [
-        "Verstecktes Modul „Umber Finch“ in Claude Desktop.",
-        "Konnte Hardware-, Netzwerk- und Eingabedaten erfassen.",
-        "Anthropic: Test gegen Account-Missbrauch, inzwischen abgeschaltet.",
-        "Umfang der tatsächlichen Datenerhebung unklar."
-      ],
-      "whyItMatters": "Wer Claude Desktop nutzt, sollte auf die aktuelle Version aktualisieren – und der Fall reiht sich ein in eine Serie von Vertrauensfragen rund um Anthropic in diesem Monat.",
-      "image": null,
-      "sources": [
-        {
-          "name": "Golem",
-          "title": "Windows, MacOS: Anthropic gibt zu, Trojaner in Claude Desktop eingebaut zu haben",
-          "url": "https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html"
-        },
-        {
-          "name": "Yahoo Tech",
-          "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations",
-          "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-disables-hidden-claude-desktop-150500060.html"
-        },
-        {
-          "name": "XenoSpectrum",
-          "title": "Anthropic Confirms Device-Check Test in Claude Desktop, Which Reportedly Ran Even With Telemetry Opted Out",
-          "url": "https://xenospectrum.com/en/claude-desktop-device-check-test/"
-        }
-      ],
-      "publishedAt": "2026-12-28T10:15:09Z",
-      "relevance": 90,
-      "size": "large"
-    },
-    {
-      "id": "gemini-guardrails",
-      "topic": "ki",
-      "kicker": "Google",
-      "headline": "Nach Anthropic und OpenAI: Auch Google legt Gemini freiwillige Leitplanken auf",
-      "teaser": "Die neuen Sicherheitsrichtlinien drehen sich vor allem um Verschlüsselung.",
-      "body": [
-        "Nach Anthropic und OpenAI hat sich nun auch Google freiwillige Sicherheitsrichtlinien für seine KI-Modelle auferlegt, berichtet t3n.",
-        "Dabei geht es vor allem um Verschlüsselung."
-      ],
-      "keyPoints": [
-        "Google ergänzt Gemini um freiwillige Guardrails.",
-        "Schwerpunkt: Verschlüsselung.",
-        "Folgt ähnlichen Schritten von Anthropic und OpenAI."
-      ],
-      "whyItMatters": "Die großen Anbieter setzen auf freiwillige Selbstbeschränkung – noch bevor es eine verbindliche Regulierung gibt.",
-      "image": {
-        "url": "https://cdn.t3n.de/news/wp-content/uploads/2026/11/hey-gemini.jpg?class=hero",
-        "alt": "Gemini auf einem Smartphone",
-        "credit": "t3n"
-      },
-      "sources": [
-        {
-          "name": "t3n",
-          "title": "Gemini: Auch Google verpasst seiner KI zusätzliche Guardrails",
-          "url": "https://t3n.de/news/gemini-google-ki-guardrails-1780078/"
-        }
-      ],
-      "publishedAt": "2026-12-28T11:30:53Z",
-      "relevance": 72,
-      "size": "large"
-    },
-    {
-      "id": "arbeitsmarkt-2027",
-      "topic": "neues-thema-y5x",
-      "kicker": "Konjunktur",
-      "headline": "Nahles: Arbeitsmarkt bleibt 2027 angespannt",
-      "teaser": "Die Bundesagentur für Arbeit rechnet mit drei Millionen Arbeitssuchenden.",
-      "body": [
-        "Der Arbeitsmarkt in Deutschland bleibt laut der Chefin der Bundesagentur für Arbeit, Andrea Nahles, auch 2027 angespannt. Gründe seien der Stellenabbau in der Industrie und zu wenige Ausbildungsplätze, berichtet die Tagesschau. Die Bundesagentur rechnet mit drei Millionen Arbeitssuchenden.",
-        "Auch die jährliche Verbandsumfrage des Instituts der deutschen Wirtschaft zeichnet ein gemischtes Bild: Viele Branchen erwarten mehr Produktion, aber mit weniger Beschäftigten."
-      ],
-      "keyPoints": [
-        "Drei Millionen Arbeitssuchende erwartet.",
-        "Stellenabbau in der Industrie, zu wenige Ausbildungsplätze.",
-        "IW: mehr Produktion, weniger Jobs."
-      ],
-      "whyItMatters": "Ein schwacher Arbeitsmarkt dämpft Konsum und Konjunktur – und damit auch die Aussichten für deutsche Aktien.",
-      "image": {
-        "url": "https://images.tagesschau.de/image/644a6b12-45fb-4df6-a290-6d775054d747/AAABorwf_OE/AAABnSSvrFg/16x9-big/nahles-418.jpg?width=1920",
-        "alt": "BA-Chefin Andrea Nahles",
-        "credit": "tagesschau"
-      },
-      "sources": [
-        {
-          "name": "tagesschau",
-          "title": "BA-Chefin Nahles: Arbeitsmarkt bleibt 2027 angespannt",
-          "url": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html"
-        },
-        {
-          "name": "tagesschau",
-          "title": "IW-Verbandsumfrage: Mehr Produktion erwartet – mit weniger Jobs",
-          "url": "https://www.tagesschau.de/wirtschaft/konjunktur/iw-verbandsumfrage-100.html"
-        }
-      ],
-      "publishedAt": "2026-12-28T10:09:19Z",
-      "relevance": 64,
-      "size": "large"
-    },
-    {
-      "id": "windows-31-quellcode",
-      "topic": "tech",
-      "kicker": "Microsoft",
-      "headline": "Quellcode von Windows 3.1 offenbar online aufgetaucht",
-      "teaser": "Der Code enthält derbe Kommentare – und Witze über Donald Trump und Bill Gates.",
-      "body": [
-        "Der Quellcode von Windows 3.1 ist offenbar online aufgetaucht, berichtet Golem. Er enthält derbe Kommentare der damaligen Entwickler sowie Witze über Donald Trump und Bill Gates.",
-        "Windows 3.1 erschien Anfang der 1990er-Jahre; für heutige Systeme dürfte der Code vor allem historischen Wert haben."
-      ],
-      "keyPoints": [
-        "Quellcode von Windows 3.1 offenbar geleakt.",
-        "Derbe Entwicklerkommentare und Witze über Trump und Gates."
-      ],
-      "whyItMatters": "Ein seltener Einblick in die Entwicklungskultur bei Microsoft vor über 30 Jahren.",
-      "image": null,
-      "sources": [
-        {
-          "name": "Golem",
-          "title": "Microsoft: Windows-Quellcode mit Flüchen und Trump-Witzen aufgetaucht",
-          "url": "https://www.golem.de/news/microsoft-windows-quellcode-mit-fluechen-und-trump-witzen-aufgetaucht-2612-216752.html"
-        }
-      ],
-      "publishedAt": "2026-12-28T07:17:03Z",
-      "relevance": 56,
-      "size": "normal"
-    },
-    {
-      "id": "macos-raspberry-pi",
-      "topic": "tech",
-      "kicker": "Hardware",
-      "headline": "GitHub-Projekt startet macOS 27 nativ auf dem Raspberry Pi 5",
-      "teaser": "Der Port läuft ohne virtuelle Maschine, aber mit deutlichen Einschränkungen.",
-      "body": [
-        "Entwickler haben nach eigenen Angaben macOS 27.2.1 auf einem Raspberry Pi 5 zum Laufen gebracht, berichtet heise. Der Port läuft ohne virtuelle Maschine.",
-        "Allerdings gibt es deutliche Einschränkungen."
-      ],
-      "keyPoints": [
-        "macOS 27.2.1 läuft nativ auf dem Raspberry Pi 5.",
-        "Keine VM, aber deutliche Einschränkungen."
-      ],
-      "whyItMatters": "Ein beeindruckendes Bastelprojekt – für den Alltag aber kaum geeignet.",
-      "image": {
-        "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/5/2/6/pi_5_hero-ed3e48222b71f8f3-a339946ccd573717.jpeg",
-        "alt": "Raspberry Pi 5",
-        "credit": "heise online"
-      },
-      "sources": [
-        {
-          "name": "heise online",
-          "title": "GitHub-Projekt startet macOS 27 nativ auf dem Raspberry Pi 5",
-          "url": "https://www.heise.de/news/GitHub-Projekt-startet-macOS-27-nativ-auf-dem-Raspberry-Pi-5-11572479.html"
-        }
-      ],
-      "publishedAt": "2026-12-28T12:38:00Z",
-      "relevance": 52,
-      "size": "normal"
-    },
-    {
-      "id": "edhrec-griselbrand-reaktion",
-      "topic": "mtg",
-      "kicker": "Commander",
-      "headline": "Griselbrand ist zurück: EDHREC ordnet das Commander-Update ein",
-      "teaser": "Zwei Wochen nach den Unbans bewertet EDHREC Griselbrand, Sylvan Primordial, Jeweled Lotus und die neuen Brackets.",
-      "body": [
-        "Zwei Wochen nach dem Commander-Update vom 14. Dezember, mit dem Griselbrand und Sylvan Primordial als Game Changer zurückkehrten, zieht EDHREC eine Zwischenbilanz. Der Beitrag bewertet die beiden Unbans, beleuchtet die Lage rund um Jeweled Lotus und erklärt, was die neuen Commander-Brackets richtig machen.",
-        "Außerdem listet EDHREC im zweiten Teil seines Jahresrückblicks die meistgespielten Karten des Jahres 2026."
-      ],
-      "keyPoints": [
-        "Einordnung der Griselbrand- und Sylvan-Primordial-Unbans.",
-        "Diskussion um Jeweled Lotus.",
-        "Lob für die neuen Commander-Brackets."
-      ],
-      "whyItMatters": "Hilft bei der Entscheidung, ob und in welchem Bracket sich die Rückkehrer lohnen.",
-      "image": {
-        "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/12/grisel.png",
-        "alt": "Griselbrand",
-        "credit": "EDHREC"
-      },
-      "sources": [
-        {
-          "name": "EDHREC",
-          "title": "Griselbrand Is Back: Reacting to the Commander Update",
-          "url": "https://edhrec.com/articles/griselbrand-is-back-reacting-to-the-commander-update/"
-        },
-        {
-          "name": "EDHREC",
-          "title": "The Top 20 Most-Played Cards from 2026: Part 2",
-          "url": "https://edhrec.com/articles/the-top-20-most-played-cards-from-2026-part-2/"
-        }
-      ],
-      "publishedAt": "2026-12-28T11:30:23Z",
-      "relevance": 60,
-      "size": "normal"
-    }
-  ],
-  "quickHits": [
-    {
-      "topic": "darts",
-      "text": "„Es war geil“: Martin Schindler fehlen nach Neundarter und Achtelfinaleinzug selbst die Worte.",
-      "source": "Sportschau",
-      "url": "https://www.sportschau.de/regional/hr/hr-es-war-geil-martin-schindler-begeistert-bei-der-darts-wm-100.html"
-    },
-    {
-      "topic": "welt",
-      "text": "Nach der Explosion in Jülich hat die Polizei Sprengstoff im Wohnhaus gefunden; der 18-jährige Sohn wird unter den Trümmern vermutet.",
-      "source": "tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/explosion-in-juelich-100.html"
-    },
-    {
-      "topic": "welt",
-      "text": "Im Norden Mosambiks sind bei einem Angriff islamistischer Terroristen 34 Christen ermordet worden.",
-      "source": "tagesschau",
-      "url": "https://www.tagesschau.de/ausland/afrika/massaker-mosambik-kirche-100.html"
-    },
-    {
-      "topic": "sport",
-      "text": "Die Vierschanzentournee beginnt in Oberstdorf – erstmals mit einem Wettkampftag der Frauen.",
-      "source": "kicker",
-      "url": "https://www.kicker.de/live-auftakt-in-oberstdorf-frauen-eroeffnen-historische-tournee-mit-der-qualifikation-1284499/artikel"
-    },
-    {
-      "topic": "games",
-      "text": "Saber Interactive zeigt nach dem KOTOR-Remake Interesse an einer Wiederbelebung von Mass Effect.",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/saber-interactive-mass-effect-revival-kotor-remake-devs/"
-    },
-    {
-      "topic": "tech",
-      "text": "PC Gamer kürt die AMD Radeon RX 9070 GRE zur besten Grafikkarte des Jahres 2026.",
-      "source": "PC Gamer",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre/"
-    }
+ "id": "2026-12-28-abend",
+ "label": "Abendausgabe",
+ "generatedAt": "2026-12-28T19:10:00+01:00",
+ "briefing": {
+  "title": "USA greifen Kuba an, Anthropic schaltet versteckte Geräteprüfung in Claude Desktop ab",
+  "text": "Die USA haben militärische Ziele in Kuba angegriffen; getroffen wurden laut Tagesschau Anlagen im Hafen von Havanna. Havanna spricht von Völkerrechtsbruch, will aber eine Eskalation vermeiden. Anthropic hat eine versteckte Geräteprüfung in Claude Desktop bestätigt und abgeschaltet. Google legt seinen KI-Modellen freiwillige Sicherheitsrichtlinien auf. Und die Bundesagentur für Arbeit rechnet 2027 mit drei Millionen Arbeitssuchenden.",
+  "points": [
+   {
+    "text": "Kuba: US-Angriff auf militärische Anlagen in Havanna.",
+    "article": "usa-angriff-kuba"
+   },
+   {
+    "text": "Claude Desktop: Anthropic bestätigt und stoppt versteckten Gerätetest.",
+    "article": "claude-desktop-geraetepruefung"
+   },
+   {
+    "text": "Gemini: Auch Google gibt sich freiwillige KI-Leitplanken.",
+    "article": "gemini-guardrails"
+   },
+   {
+    "text": "Arbeitsmarkt: Nahles erwartet drei Millionen Arbeitssuchende.",
+    "article": "arbeitsmarkt-2027"
+   }
   ]
+ },
+ "articles": [
+  {
+   "id": "usa-angriff-kuba",
+   "topic": "welt",
+   "kicker": "Kuba",
+   "headline": "USA greifen militärische Ziele in Kuba an",
+   "teaser": "Im Hafen von Havanna wurden laut Berichten militärische Anlagen getroffen. Trump begründet den Schlag mit Kubas Raketen- und Drohnenarsenal.",
+   "body": [
+    "Nach tagelangen Spekulationen haben die USA Kuba angegriffen. Im Hafen von Havanna seien militärische Anlagen getroffen worden, berichtet die Tagesschau. Zuvor hatte die US-Luftwaffe Tankflugzeuge nach Florida verlegt. Die kubanische Regierung wirft den USA einen Bruch des Völkerrechts vor.",
+    "US-Präsident Trump begründete den Militärschlag offiziell mit Kubas Raketen- und Drohnenarsenal; laut Außenminister Rubio richtete sich der Angriff gegen ein Drohnenprogramm. Zwischen Washington und Havanna gibt es allerdings noch weitere Streitpunkte. Kubas Präsident Díaz-Canel wies die US-Begründung zurück, will aber nach eigenen Worten eine militärische Eskalation vermeiden.",
+    "An den Finanzmärkten blieb der DAX laut Tagesschau vergleichsweise robust, Kryptowährungen gerieten dagegen unter Druck."
+   ],
+   "keyPoints": [
+    "US-Angriff auf militärische Anlagen im Hafen von Havanna.",
+    "Begründung: Kubas Raketen- und Drohnenarsenal.",
+    "Havanna spricht von Völkerrechtsbruch, will Eskalation vermeiden.",
+    "DAX robust, Kryptowährungen unter Druck."
+   ],
+   "whyItMatters": "Ein direkter US-Militärschlag gegen Kuba ist eine schwere Eskalation in der Karibik – mit offenen Folgen für die Region und die Weltpolitik.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/3c02cac8-bcc6-42e6-b503-f1ec009cc34d/AAABorvFUxs/AAABnSSvrFg/16x9-big/kuba-havana-hafenanlage-100.jpg?width=1920",
+    "alt": "Hafenanlage in Havanna",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "US-Militär hat Ziele in Kuba angegriffen – Militärische Anlagen getroffen",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html"
+    },
+    {
+     "name": "tagesschau",
+     "title": "Angriffe der USA: Was Trump von Kuba verlangt",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html"
+    },
+    {
+     "name": "tagesschau",
+     "title": "Liveblog zum US-Angriff: Kuba will militärische Eskalation vermeiden",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html"
+    },
+    {
+     "name": "tagesschau",
+     "title": "Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-28T11:22:49Z",
+   "relevance": 95,
+   "size": "hero"
+  },
+  {
+   "id": "claude-desktop-geraetepruefung",
+   "topic": "ki",
+   "kicker": "Claude Desktop",
+   "headline": "Anthropic bestätigt versteckte Geräteprüfung in Claude Desktop – und schaltet sie ab",
+   "teaser": "Ein verschlüsseltes Modul konnte umfangreiche Systemdaten erfassen. Anthropic spricht von einem Test gegen Account-Missbrauch.",
+   "body": [
+    "Anthropic hat eingeräumt, in Claude Desktop für Windows und macOS eine versteckte Komponente eingesetzt zu haben, die diverse Informationen an das Unternehmen senden konnte, berichtet Golem. Laut Anthropic handelte es sich um einen Test, der inzwischen abgeschaltet ist.",
+    "Ein Sicherheitsforscher hatte das verschlüsselte Modul mit dem Namen „Umber Finch“ analysiert. Es konnte laut Berichten einen Bericht mit 136 Feldern erstellen – darunter Hardware-Kennungen, Status des Sicherheitschips, Proxy- und Port-Daten sowie eine Zählung von Tastatur- und Mauseingaben. Anthropic zufolge sollte der Test Account-Farmen und Wiederverkäufer aufspüren; Chats seien nicht gelesen worden.",
+    "Offen bleibt, welche Daten tatsächlich übermittelt wurden und wie viele Konten betroffen waren. Die Prüfung ist in Anthropics Datenschutzerklärung nicht ausdrücklich genannt. In neueren Versionen der App ist die Datei laut Berichten nicht mehr enthalten."
+   ],
+   "keyPoints": [
+    "Verstecktes Modul „Umber Finch“ in Claude Desktop.",
+    "Konnte Hardware-, Netzwerk- und Eingabedaten erfassen.",
+    "Anthropic: Test gegen Account-Missbrauch, inzwischen abgeschaltet.",
+    "Umfang der tatsächlichen Datenerhebung unklar."
+   ],
+   "whyItMatters": "Wer Claude Desktop nutzt, sollte auf die aktuelle Version aktualisieren – und der Fall reiht sich ein in eine Serie von Vertrauensfragen rund um Anthropic in diesem Monat.",
+   "image": {
+    "url": "https://s.yimg.com/lo/mysterio/api/b4740e110455c57e5ee6f0afa796fc895242caa6be8b0e72ee8575d7d95cf9ff/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftoms_hardware_319%2F7ae387c25251a4686d2e7f0b246366ed.jpg",
+    "alt": "Anthropic bestätigt versteckte Geräteprüfung in Claude Desktop – und schaltet sie ab",
+    "credit": "Yahoo Tech"
+   },
+   "sources": [
+    {
+     "name": "Golem",
+     "title": "Windows, MacOS: Anthropic gibt zu, Trojaner in Claude Desktop eingebaut zu haben",
+     "url": "https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html"
+    },
+    {
+     "name": "Yahoo Tech",
+     "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations",
+     "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-disables-hidden-claude-desktop-150500060.html"
+    },
+    {
+     "name": "XenoSpectrum",
+     "title": "Anthropic Confirms Device-Check Test in Claude Desktop, Which Reportedly Ran Even With Telemetry Opted Out",
+     "url": "https://xenospectrum.com/en/claude-desktop-device-check-test/"
+    }
+   ],
+   "publishedAt": "2026-12-28T10:15:09Z",
+   "relevance": 90,
+   "size": "large"
+  },
+  {
+   "id": "gemini-guardrails",
+   "topic": "ki",
+   "kicker": "Google",
+   "headline": "Nach Anthropic und OpenAI: Auch Google legt Gemini freiwillige Leitplanken auf",
+   "teaser": "Die neuen Sicherheitsrichtlinien drehen sich vor allem um Verschlüsselung.",
+   "body": [
+    "Nach Anthropic und OpenAI hat sich nun auch Google freiwillige Sicherheitsrichtlinien für seine KI-Modelle auferlegt, berichtet t3n.",
+    "Dabei geht es vor allem um Verschlüsselung."
+   ],
+   "keyPoints": [
+    "Google ergänzt Gemini um freiwillige Guardrails.",
+    "Schwerpunkt: Verschlüsselung.",
+    "Folgt ähnlichen Schritten von Anthropic und OpenAI."
+   ],
+   "whyItMatters": "Die großen Anbieter setzen auf freiwillige Selbstbeschränkung – noch bevor es eine verbindliche Regulierung gibt.",
+   "image": {
+    "url": "https://cdn.t3n.de/news/wp-content/uploads/2026/11/hey-gemini.jpg?class=hero",
+    "alt": "Gemini auf einem Smartphone",
+    "credit": "t3n"
+   },
+   "sources": [
+    {
+     "name": "t3n",
+     "title": "Gemini: Auch Google verpasst seiner KI zusätzliche Guardrails",
+     "url": "https://t3n.de/news/gemini-google-ki-guardrails-1780078/"
+    }
+   ],
+   "publishedAt": "2026-12-28T11:30:53Z",
+   "relevance": 72,
+   "size": "large"
+  },
+  {
+   "id": "arbeitsmarkt-2027",
+   "topic": "neues-thema-y5x",
+   "kicker": "Konjunktur",
+   "headline": "Nahles: Arbeitsmarkt bleibt 2027 angespannt",
+   "teaser": "Die Bundesagentur für Arbeit rechnet mit drei Millionen Arbeitssuchenden.",
+   "body": [
+    "Der Arbeitsmarkt in Deutschland bleibt laut der Chefin der Bundesagentur für Arbeit, Andrea Nahles, auch 2027 angespannt. Gründe seien der Stellenabbau in der Industrie und zu wenige Ausbildungsplätze, berichtet die Tagesschau. Die Bundesagentur rechnet mit drei Millionen Arbeitssuchenden.",
+    "Auch die jährliche Verbandsumfrage des Instituts der deutschen Wirtschaft zeichnet ein gemischtes Bild: Viele Branchen erwarten mehr Produktion, aber mit weniger Beschäftigten."
+   ],
+   "keyPoints": [
+    "Drei Millionen Arbeitssuchende erwartet.",
+    "Stellenabbau in der Industrie, zu wenige Ausbildungsplätze.",
+    "IW: mehr Produktion, weniger Jobs."
+   ],
+   "whyItMatters": "Ein schwacher Arbeitsmarkt dämpft Konsum und Konjunktur – und damit auch die Aussichten für deutsche Aktien.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/644a6b12-45fb-4df6-a290-6d775054d747/AAABorwf_OE/AAABnSSvrFg/16x9-big/nahles-418.jpg?width=1920",
+    "alt": "BA-Chefin Andrea Nahles",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "BA-Chefin Nahles: Arbeitsmarkt bleibt 2027 angespannt",
+     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html"
+    },
+    {
+     "name": "tagesschau",
+     "title": "IW-Verbandsumfrage: Mehr Produktion erwartet – mit weniger Jobs",
+     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/iw-verbandsumfrage-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-28T10:09:19Z",
+   "relevance": 64,
+   "size": "large"
+  },
+  {
+   "id": "windows-31-quellcode",
+   "topic": "tech",
+   "kicker": "Microsoft",
+   "headline": "Quellcode von Windows 3.1 offenbar online aufgetaucht",
+   "teaser": "Der Code enthält derbe Kommentare – und Witze über Donald Trump und Bill Gates.",
+   "body": [
+    "Der Quellcode von Windows 3.1 ist offenbar online aufgetaucht, berichtet Golem. Er enthält derbe Kommentare der damaligen Entwickler sowie Witze über Donald Trump und Bill Gates.",
+    "Windows 3.1 erschien Anfang der 1990er-Jahre; für heutige Systeme dürfte der Code vor allem historischen Wert haben."
+   ],
+   "keyPoints": [
+    "Quellcode von Windows 3.1 offenbar geleakt.",
+    "Derbe Entwicklerkommentare und Witze über Trump und Gates."
+   ],
+   "whyItMatters": "Ein seltener Einblick in die Entwicklungskultur bei Microsoft vor über 30 Jahren.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Golem",
+     "title": "Microsoft: Windows-Quellcode mit Flüchen und Trump-Witzen aufgetaucht",
+     "url": "https://www.golem.de/news/microsoft-windows-quellcode-mit-fluechen-und-trump-witzen-aufgetaucht-2612-216752.html"
+    }
+   ],
+   "publishedAt": "2026-12-28T07:17:03Z",
+   "relevance": 56,
+   "size": "normal"
+  },
+  {
+   "id": "macos-raspberry-pi",
+   "topic": "tech",
+   "kicker": "Hardware",
+   "headline": "GitHub-Projekt startet macOS 27 nativ auf dem Raspberry Pi 5",
+   "teaser": "Der Port läuft ohne virtuelle Maschine, aber mit deutlichen Einschränkungen.",
+   "body": [
+    "Entwickler haben nach eigenen Angaben macOS 27.2.1 auf einem Raspberry Pi 5 zum Laufen gebracht, berichtet heise. Der Port läuft ohne virtuelle Maschine.",
+    "Allerdings gibt es deutliche Einschränkungen."
+   ],
+   "keyPoints": [
+    "macOS 27.2.1 läuft nativ auf dem Raspberry Pi 5.",
+    "Keine VM, aber deutliche Einschränkungen."
+   ],
+   "whyItMatters": "Ein beeindruckendes Bastelprojekt – für den Alltag aber kaum geeignet.",
+   "image": {
+    "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/5/2/6/pi_5_hero-ed3e48222b71f8f3-a339946ccd573717.jpeg",
+    "alt": "Raspberry Pi 5",
+    "credit": "heise online"
+   },
+   "sources": [
+    {
+     "name": "heise online",
+     "title": "GitHub-Projekt startet macOS 27 nativ auf dem Raspberry Pi 5",
+     "url": "https://www.heise.de/news/GitHub-Projekt-startet-macOS-27-nativ-auf-dem-Raspberry-Pi-5-11572479.html"
+    }
+   ],
+   "publishedAt": "2026-12-28T12:38:00Z",
+   "relevance": 52,
+   "size": "normal"
+  },
+  {
+   "id": "edhrec-griselbrand-reaktion",
+   "topic": "mtg",
+   "kicker": "Commander",
+   "headline": "Griselbrand ist zurück: EDHREC ordnet das Commander-Update ein",
+   "teaser": "Zwei Wochen nach den Unbans bewertet EDHREC Griselbrand, Sylvan Primordial, Jeweled Lotus und die neuen Brackets.",
+   "body": [
+    "Zwei Wochen nach dem Commander-Update vom 14. Dezember, mit dem Griselbrand und Sylvan Primordial als Game Changer zurückkehrten, zieht EDHREC eine Zwischenbilanz. Der Beitrag bewertet die beiden Unbans, beleuchtet die Lage rund um Jeweled Lotus und erklärt, was die neuen Commander-Brackets richtig machen.",
+    "Außerdem listet EDHREC im zweiten Teil seines Jahresrückblicks die meistgespielten Karten des Jahres 2026."
+   ],
+   "keyPoints": [
+    "Einordnung der Griselbrand- und Sylvan-Primordial-Unbans.",
+    "Diskussion um Jeweled Lotus.",
+    "Lob für die neuen Commander-Brackets."
+   ],
+   "whyItMatters": "Hilft bei der Entscheidung, ob und in welchem Bracket sich die Rückkehrer lohnen.",
+   "image": {
+    "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/12/grisel.png",
+    "alt": "Griselbrand",
+    "credit": "EDHREC"
+   },
+   "sources": [
+    {
+     "name": "EDHREC",
+     "title": "Griselbrand Is Back: Reacting to the Commander Update",
+     "url": "https://edhrec.com/articles/griselbrand-is-back-reacting-to-the-commander-update/"
+    },
+    {
+     "name": "EDHREC",
+     "title": "The Top 20 Most-Played Cards from 2026: Part 2",
+     "url": "https://edhrec.com/articles/the-top-20-most-played-cards-from-2026-part-2/"
+    }
+   ],
+   "publishedAt": "2026-12-28T11:30:23Z",
+   "relevance": 60,
+   "size": "normal"
+  }
+ ],
+ "quickHits": [
+  {
+   "topic": "darts",
+   "text": "„Es war geil“: Martin Schindler fehlen nach Neundarter und Achtelfinaleinzug selbst die Worte.",
+   "source": "Sportschau",
+   "url": "https://www.sportschau.de/regional/hr/hr-es-war-geil-martin-schindler-begeistert-bei-der-darts-wm-100.html"
+  },
+  {
+   "topic": "welt",
+   "text": "Nach der Explosion in Jülich hat die Polizei Sprengstoff im Wohnhaus gefunden; der 18-jährige Sohn wird unter den Trümmern vermutet.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/explosion-in-juelich-100.html"
+  },
+  {
+   "topic": "welt",
+   "text": "Im Norden Mosambiks sind bei einem Angriff islamistischer Terroristen 34 Christen ermordet worden.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/afrika/massaker-mosambik-kirche-100.html"
+  },
+  {
+   "topic": "sport",
+   "text": "Die Vierschanzentournee beginnt in Oberstdorf – erstmals mit einem Wettkampftag der Frauen.",
+   "source": "kicker",
+   "url": "https://www.kicker.de/live-auftakt-in-oberstdorf-frauen-eroeffnen-historische-tournee-mit-der-qualifikation-1284499/artikel"
+  },
+  {
+   "topic": "games",
+   "text": "Saber Interactive zeigt nach dem KOTOR-Remake Interesse an einer Wiederbelebung von Mass Effect.",
+   "source": "Polygon",
+   "url": "https://www.polygon.com/saber-interactive-mass-effect-revival-kotor-remake-devs/"
+  },
+  {
+   "topic": "tech",
+   "text": "PC Gamer kürt die AMD Radeon RX 9070 GRE zur besten Grafikkarte des Jahres 2026.",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre/"
+  }
+ ]
 }
