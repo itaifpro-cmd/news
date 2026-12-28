@@ -1,217 +1,196 @@
 {
- "id": "2026-12-27-abend",
- "label": "Abendausgabe",
- "generatedAt": "2026-12-27T19:10:00+01:00",
- "briefing": {
-  "title": "Metas KI-Agent führt Akten über Menschen, die ihn nie genutzt haben",
-  "text": "Interne Anweisungen zeigen, dass Metas KI-Agent Muse Informationen über das soziale Umfeld seiner Nutzer sammelt – auch über Menschen ohne eigenes Konto. Im Kongo breitet sich Ebola schneller aus, als Maßnahmen greifen: mehr als 14.000 bestätigte Fälle. Und vor Silvester fordert die Bundesärztekammer, dass Länder eigene Böllerverbote erlassen dürfen.",
-  "points": [
-   {
-    "text": "Meta Muse: KI-Agent sammelt Infos über Freunde und Familie seiner Nutzer.",
-    "article": "meta-muse-dossiers"
-   },
-   {
-    "text": "Ebola im Kongo: über 14.000 Fälle, mehr als 7.000 Tote.",
-    "article": "ebola-kongo"
-   },
-   {
-    "text": "Silvester: Ärzte wollen Böllerverbote auf Landesebene ermöglichen.",
-    "article": "boellerverbot-laender"
-   }
+  "id": "2026-12-28-morgen",
+  "label": "Morgenausgabe",
+  "generatedAt": "2026-12-28T07:15:00+01:00",
+  "briefing": {
+    "title": "Historischer Darts-Abend: Schindler wirft Neundarter, Greaves erste Frau im Achtelfinale",
+    "text": "Martin Schindler hat bei der Darts-WM den ersten deutschen Neundarter der WM-Geschichte geworfen und steht im Achtelfinale. Kurz danach schrieb Beau Greaves als erste Frau im WM-Achtelfinale Geschichte. In Serbien gewinnt der Kandidat der Studentenbewegung laut Teilergebnis die Präsidentenwahl. Und der französische KI-Anbieter Mistral meldet einen Sicherheitsvorfall.",
+    "points": [
+      { "text": "Schindler: erster deutscher WM-Neundarter und Achtelfinale.", "article": "darts-schindler-neundarter" },
+      { "text": "Greaves erreicht als erste Frau das WM-Achtelfinale.", "article": "darts-greaves-achtelfinale" },
+      { "text": "Serbien: Saicic gewinnt laut Teilergebnis die Präsidentenwahl.", "article": "serbien-wahl-saicic" },
+      { "text": "Mistral: Zugangsdaten gestohlen, Testumgebungen abgeschaltet.", "article": "mistral-sicherheitsvorfall" }
+    ]
+  },
+  "articles": [
+    {
+      "id": "darts-schindler-neundarter",
+      "topic": "darts",
+      "kicker": "Darts-WM",
+      "headline": "Historisch: Schindler wirft ersten deutschen WM-Neundarter",
+      "teaser": "Gegen Krzysztof Ratajski brachte Martin Schindler den Ally Pally zum Beben – und zog ins Achtelfinale ein.",
+      "body": [
+        "Der erste deutsche Neundarter bei einer Darts-WM ist perfekt: Martin Schindler hat im Londoner Alexandra Palace eine begeisternde Partie gegen den Polen Krzysztof Ratajski gespielt und ist ins Achtelfinale eingezogen, berichtet die Sportschau.",
+        "Ein Neundarter – ein Leg über 501 Punkte mit der kleinstmöglichen Zahl von neun Würfen – gilt als das perfekte Leg im Darts."
+      ],
+      "keyPoints": [
+        "Erster deutscher Neundarter bei einer Darts-WM.",
+        "Schindler schlägt Ratajski und steht im Achtelfinale."
+      ],
+      "whyItMatters": "Ein Moment für die deutschen Darts-Geschichtsbücher .",
+      "image": {
+        "url": "https://images.sportschau.de/image/fc530f7f-b889-4c42-a78e-4f429805413c/AAABorlBMkg/AAABnSSvrFg/16x9-big/schindler-156.jpg?width=1920",
+        "alt": "Martin Schindler jubelt im Alexandra Palace",
+        "credit": "Sportschau"
+      },
+      "sources": [
+        { "name": "Sportschau", "title": "Historischer Neundarter – Schindler lässt Ally Pally beben", "url": "https://www.sportschau.de/darts/historischer-neundarter-schindler-laesst-ally-pally-beben,darts-wm-dritte-runde-schindler-ratajski-100.html" }
+      ],
+      "publishedAt": "2026-12-27T21:19:25Z",
+      "relevance": 92,
+      "size": "hero"
+    },
+    {
+      "id": "darts-greaves-achtelfinale",
+      "topic": "darts",
+      "kicker": "Darts-WM",
+      "headline": "Greaves schreibt Geschichte: Erste Frau im WM-Achtelfinale",
+      "teaser": "Nach dem Sieg gegen Jack Drayton steht die 22-Jährige unter den letzten 16 der PDC-Weltmeisterschaft.",
+      "body": [
+        "Beau Greaves hat bei der Darts-WM Geschichte geschrieben: Als erste Frau überhaupt erreichte die 22 Jahre alte Engländerin das Achtelfinale der PDC-Weltmeisterschaft. In der dritten Runde setzte sie sich gegen den Debütanten Jack Drayton durch.",
+        "Auf dem Weg dorthin hatte Greaves zum Auftakt James Wade mit 3:0 geschlagen und in Runde zwei Gabriel Clemens nach 0:2-Satzrückstand noch mit 3:2 besiegt. Bisher hatte es mit Fallon Sherrock nur eine Frau bis in die dritte Runde geschafft."
+      ],
+      "keyPoints": [
+        "Erste Frau im Achtelfinale der PDC-WM.",
+        "Siege gegen Wade, Clemens und Drayton.",
+        "Greaves ist 22 Jahre alt."
+      ],
+      "whyItMatters": "Greaves’ Lauf gehört schon jetzt zu den großen Geschichten der WM-Historie.",
+      "image": {
+        "url": "https://images.sportschau.de/image/2bd1e465-d965-41da-8a98-dcba6eebe44e/AAABormEE-Y/AAABnSSvrFg/16x9-big/greaves-106.jpg?width=1920",
+        "alt": "Beau Greaves bei der Darts-WM",
+        "credit": "Sportschau"
+      },
+      "sources": [
+        { "name": "Sportschau", "title": "Erste Frau im Achtelfinale – Greaves schreibt Geschichte", "url": "https://www.sportschau.de/darts/erste-frau-im-achtelfinale-greaves-schreibt-geschichte,darts-wm-dritte-runde-greaves-drayton-100.html" }
+      ],
+      "publishedAt": "2026-12-27T22:22:54Z",
+      "relevance": 88,
+      "size": "large"
+    },
+    {
+      "id": "serbien-wahl-saicic",
+      "topic": "welt",
+      "kicker": "Serbien",
+      "headline": "Serbien: Kandidat der Studentenbewegung gewinnt laut Teilergebnis die Präsidentenwahl",
+      "teaser": "Zwei Monate nach dem Triumph bei der Parlamentswahl holt die Studentenliste offenbar auch das höchste Staatsamt.",
+      "body": [
+        "Radomir Saicic hat laut Teilergebnis die Präsidentenwahl in Serbien gewonnen, berichtet die Tagesschau. Er ist der Kandidat der Studentenliste, die vor zwei Monaten bei den Parlamentswahlen über Langzeitmachthaber Aleksandar Vucic triumphiert hatte.",
+        "ZEIT ONLINE hatte im Vorfeld gefragt, ob mit der Wahl das Ende der Autokraten-Ära in Serbien gekommen sei."
+      ],
+      "keyPoints": [
+        "Saicic gewinnt laut Teilergebnis.",
+        "Studentenliste hatte bereits die Parlamentswahl gewonnen.",
+        "Machtwechsel nach der Ära Vucic."
+      ],
+      "whyItMatters": "Serbien steht vor einem politischen Neuanfang – mit Folgen für den Westbalkan und das Verhältnis zur EU.",
+      "image": {
+        "url": "https://images.tagesschau.de/image/bf207a77-7b7d-44aa-beb6-560ca97ea374/AAABorlixGg/AAABnSSvrFg/16x9-big/radomir-saicic-108.jpg?width=1920",
+        "alt": "Radomir Saicic",
+        "credit": "tagesschau"
+      },
+      "sources": [
+        { "name": "tagesschau", "title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl", "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html" },
+        { "name": "ZEIT ONLINE", "title": "Präsidentschaftswahl in Serbien: Das Ende der Autokraten-Ära?", "url": "https://www.zeit.de/politik/2026-12/praesidentschaftswahl-serbien-studentenbewegung-aleksandar-vucic-nachrichtenpodcast" }
+      ],
+      "publishedAt": "2026-12-27T23:36:34Z",
+      "relevance": 76,
+      "size": "large"
+    },
+    {
+      "id": "mistral-sicherheitsvorfall",
+      "topic": "ki",
+      "kicker": "Mistral",
+      "headline": "KI-Anbieter Mistral meldet Sicherheitsvorfall",
+      "teaser": "Gestohlene Zugangsdaten wurden gesperrt, betroffene Testumgebungen abgeschaltet und Kunden informiert.",
+      "body": [
+        "Das französische KI-Start-up Mistral, Partner der Deutschen Telekom, ist von einem Sicherheitsvorfall betroffen, berichtet das Handelsblatt. Gestohlene Zugangsdaten seien gesperrt und die betroffenen Testumgebungen abgeschaltet worden, erklärte das Unternehmen. Zudem habe man die betroffenen Kunden informiert.",
+        "Mistral war bereits im Mai von einem Lieferkettenangriff betroffen, bei dem kurzzeitig manipulierte Versionen seines SDK verbreitet wurden. Ob der aktuelle Vorfall damit zusammenhängt, ist nicht bekannt."
+      ],
+      "keyPoints": [
+        "Zugangsdaten gestohlen, inzwischen gesperrt.",
+        "Betroffene Testumgebungen abgeschaltet.",
+        "Kunden informiert."
+      ],
+      "whyItMatters": "Nach 1Password und Redis zeigt der Fall erneut, wie stark Entwickler- und Testumgebungen ins Visier von Angreifern geraten.",
+      "image": {
+        "url": "https://images.handelsblatt.com/rKvXUJ-rshBq/cover/900/506/0/0/313/312/0.5/0.5/arthur-mensch-mistral-in-conversation-with-sebastian-matthes-handelsblatt.jpg",
+        "alt": "Mistral-Chef Arthur Mensch",
+        "credit": "Handelsblatt"
+      },
+      "sources": [
+        { "name": "Handelsblatt", "title": "Künstliche Intelligenz: Telekom-Partner Mistral von Sicherheitsvorfall betroffen", "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-telekom-partner-mistral-von-sicherheitsvorfall-betroffen/100280486.html" },
+        { "name": "Mistral AI", "title": "TanStack supply chain attack affecting Mistral SDK packages", "url": "https://docs.mistral.ai/resources/security-advisories/mai-2026-002" }
+      ],
+      "publishedAt": "2026-12-28T01:39:28Z",
+      "relevance": 74,
+      "size": "large"
+    },
+    {
+      "id": "ukraine-rakete-neujahr",
+      "topic": "welt",
+      "kicker": "Ukraine",
+      "headline": "Ukraine setzt erstmals eigene ballistische Rakete ein",
+      "teaser": "Bei neuen russischen Angriffen starben mindestens zwölf Menschen. Moskau will an einer Neujahrs-Waffenruhe festhalten.",
+      "body": [
+        "Bei erneuten russischen Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen, berichtet die Tagesschau. Die Ukraine setzte laut Präsident Selenskyj erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+        "Russland bereitet sich laut Handelsblatt zugleich auf die nächste Feuerpause zum Jahreswechsel vor. Außenminister Lawrow bekräftigte den Wunsch nach einem „ewigen“ Frieden – allerdings zu russischen Bedingungen."
+      ],
+      "keyPoints": [
+        "Mindestens zwölf Tote bei neuen Angriffen.",
+        "Erster Einsatz einer eigenen ukrainischen ballistischen Rakete.",
+        "Russland will an Neujahrs-Waffenruhe festhalten."
+      ],
+      "whyItMatters": "Eine eigene ballistische Rakete würde die Ukraine unabhängiger von westlichen Waffenlieferungen machen.",
+      "image": {
+        "url": "https://images.handelsblatt.com/5fV2zUwu64vi/cover/900/506/0/0/106/105/0.5/0.5/winter-in-kiew-archivbild.jpg",
+        "alt": "Winter in Kiew",
+        "credit": "Handelsblatt"
+      },
+      "sources": [
+        { "name": "tagesschau", "title": "Erneut Tote bei russischen Angriffen in der Ukraine", "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html" },
+        { "name": "Handelsblatt", "title": "Ukraine-Krieg: Russland will an Neujahrs-Waffenruhe festhalten", "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-russland-will-an-neujahrs-waffenruhe-festhalten/100280487.html" }
+      ],
+      "publishedAt": "2026-12-28T01:31:35Z",
+      "relevance": 70,
+      "size": "normal"
+    },
+    {
+      "id": "draftsim-tutors",
+      "topic": "mtg",
+      "kicker": "Deckbau",
+      "headline": "Die 62 besten Tutoren in Magic",
+      "teaser": "Draftsim rankt die stärksten Suchkarten – vom 60-Karten-Constructed bis Commander.",
+      "body": [
+        "Tutoren gehören zu den mächtigsten Effekten in Magic: Ob im 60-Karten-Constructed oder im 100-Karten-Singleton-Format Commander – sie machen Decks deutlich konstanter. Draftsim hat die 62 besten Tutoren in einer Rangliste zusammengestellt.",
+        "Die Karten gelten als so stark, dass manche Casual-Commander-Runden sie bewusst meiden."
+      ],
+      "keyPoints": [
+        "Rangliste der 62 besten Tutoren.",
+        "Relevant für Constructed und Commander.",
+        "Manche Casual-Runden verzichten bewusst auf Tutoren."
+      ],
+      "whyItMatters": "Hilfreich, um die eigene Commander-Liste konstanter zu machen – oder bewusst darauf zu verzichten.",
+      "image": {
+        "url": "https://draftsim.com/wp-content/uploads/2024/06/Diabolic-Tutor-Illustration-by-Mark-Winters.png",
+        "alt": "Illustration von Diabolic Tutor",
+        "credit": "Draftsim"
+      },
+      "sources": [
+        { "name": "Draftsim", "title": "The 62 Best Tutors in Magic Ranked", "url": "https://draftsim.com/mtg-tutors/" }
+      ],
+      "publishedAt": "2026-12-27T12:29:06Z",
+      "relevance": 58,
+      "size": "normal"
+    }
+  ],
+  "quickHits": [
+    { "topic": "welt", "text": "Trump will das Gesetz zu KI-Chipexporten laut ZEIT ONLINE weder unterzeichnen noch stoppen.", "source": "ZEIT ONLINE", "url": "https://www.zeit.de/news/2026-12/28/trump-will-chipgesetz-weder-unterzeichnen-noch-stoppen" },
+    { "topic": "welt", "text": "Nach der Tötung des Hisbollah-Militärchefs: Erneut Proteste im Libanon, nächtliche Explosionen in Beirut geben Rätsel auf.", "source": "Handelsblatt", "url": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-explosionen-in-beirut-erneut-hisbollah-proteste/100280484.html" },
+    { "topic": "welt", "text": "Die Krankenkassen erwarten, dass die Krankenhausreform wegen vieler Ausnahmen ihre Ziele verfehlt.", "source": "ZEIT ONLINE", "url": "https://www.zeit.de/politik/deutschland/2026-12/krankenhausreform-gkv-spitzenverband-laender-ausnahmen" },
+    { "topic": "games", "text": "VRChat knackt über die Feiertage einen neuen Rekord bei gleichzeitigen Spielern auf Steam.", "source": "PC Gamer", "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/" },
+    { "topic": "games", "text": "Ein offizieller Prequel-Roman zu Baldur's Gate 3 über Shadowhearts Vergangenheit erscheint 2027.", "source": "Polygon", "url": "https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date/" },
+    { "topic": "tech", "text": "Asahi Linux veröffentlicht seinen Fortschrittsbericht zu Linux 7.4.", "source": "Asahi Linux", "url": "https://asahilinux.org/2026/12/progress-report-7-4/" },
+    { "topic": "sport", "text": "NFL: Die Chiefs überraschen gegen die 49ers – Andy Reid feiert seine 20. Saison mit mindestens zehn Siegen.", "source": "kicker", "url": "https://www.kicker.de/durch-chiefs-ueberraschung-gegen-49ers-reid-schreibt-nfl-geschichte-1284469/artikel" }
   ]
- },
- "articles": [
-  {
-   "id": "meta-muse-dossiers",
-   "topic": "ki",
-   "kicker": "Datenschutz",
-   "headline": "Meta Muse: KI-Agent führt Akten auch über Menschen ohne Konto",
-   "teaser": "Ausgelesene interne Anweisungen zeigen, wie Metas persönlicher Agent das soziale Umfeld seiner Nutzer erfasst.",
-   "body": [
-    "Metas persönlicher KI-Agent Muse kann Informationen über Menschen speichern, die ihn selbst nie genutzt haben. Laut Tom's Guide hat ein Forscher die internen Anweisungen des Agenten ausgelesen. Sie zeigen, dass Muse Informationen über Personen im Leben seiner Nutzer organisiert. Wer Muse nie installiert hat, kann trotzdem in den Dateien eines anderen Nutzers landen – etwa wenn jemand seinem Agenten von ihm erzählt.",
-    "Laut einer von AI Weekly zusammengefassten Analyse des Magazins TIME aktualisiert Muse diese Profile stündlich; erfasst werden etwa gemeinsame Interessen, Streitigkeiten und Bündnisse innerhalb eines Freundeskreises. Cybernews berichtet unter Berufung auf Wired, der Agent könne auch öffentlich verfügbare Informationen nutzen, etwa wo Menschen wohnen und welche Daten ihnen wichtig sind.",
-    "Ein Meta-Sprecher sagte, Muse merke sich, was Nutzern am wichtigsten sei, einschließlich Informationen über andere. Die Profile würden weder an Metas Werbesystem weitergegeben noch mit anderen Muse-Agenten geteilt. Einschränkend merken Analysten an, die Anweisungen belegten zunächst einen Arbeitsablauf, nicht zwingend fertige Dossiers über alle Kontakte."
-   ],
-   "keyPoints": [
-    "Muse erfasst Informationen über das Umfeld seiner Nutzer.",
-    "Auch Menschen ohne Muse-Konto können betroffen sein.",
-    "Meta: keine Weitergabe an das Werbesystem."
-   ],
-   "whyItMatters": "Persönliche Agenten mit Langzeitgedächtnis werfen neue Datenschutzfragen auf – auch für Menschen, die solche Dienste bewusst nicht nutzen.",
-   "image": {
-    "url": "https://cdn.mos.cms.futurecdn.net/7yAVMgm86KMvkYzL5ZVBee-1672-80.png",
-    "alt": "Meta Muse: KI-Agent führt Akten auch über Menschen ohne Konto",
-    "credit": "Tom's Guide"
-   },
-   "sources": [
-    {
-     "name": "Tom's Guide",
-     "title": "Meta Muse can keep files on people who have never used it — here's what I found",
-     "url": "https://www.tomsguide.com/ai/meta-muse-can-keep-files-on-people-who-have-never-used-it-heres-what-i-found"
-    },
-    {
-     "name": "Gizmodo",
-     "title": "Meta's Muse is collecting information on everyone in your life",
-     "url": "https://gizmodo.com/metas-muse-is-collecting-information-on-everyone-in-your-life-2000821697"
-    },
-    {
-     "name": "Cybernews",
-     "title": "Meta’s agent Muse may be spying on you whether you use it or not",
-     "url": "https://cybernews.com/ai-news/meta-muse-privacy/"
-    }
-   ],
-   "publishedAt": "2026-12-27T09:01:07Z",
-   "relevance": 84,
-   "size": "hero"
-  },
-  {
-   "id": "ebola-kongo",
-   "topic": "welt",
-   "kicker": "Gesundheit",
-   "headline": "Ebola im Kongo: Mehr als 14.000 bestätigte Fälle",
-   "teaser": "Die Epidemie breitet sich schneller aus, als die Maßnahmen sie eindämmen können. Mehr als 7.000 Menschen sind gestorben.",
-   "body": [
-    "Die Ebola-Epidemie in der Demokratischen Republik Kongo breitet sich laut ZEIT ONLINE schneller aus, als die bisherigen Maßnahmen sie eindämmen können. Bislang wurden mehr als 14.000 Fälle bestätigt.",
-    "Mehr als 7.000 Menschen sind laut der Regierung an dem Virus gestorben."
-   ],
-   "keyPoints": [
-    "Über 14.000 bestätigte Fälle.",
-    "Mehr als 7.000 Tote laut Regierung.",
-    "Eindämmung hält mit der Ausbreitung nicht Schritt."
-   ],
-   "whyItMatters": "Es ist eine der schwersten Ebola-Epidemien – mit Risiken weit über das Land hinaus.",
-   "image": {
-    "url": "https://img.zeit.de/gesundheit/2026-12/ebola-epidemie-kongo-demokratische-republik-virus-tote-gxe-foto-1/original__640x360",
-    "alt": "Gesundheitspersonal im Kongo",
-    "credit": "ZEIT ONLINE"
-   },
-   "sources": [
-    {
-     "name": "ZEIT ONLINE",
-     "title": "Ebola-Epidemie im Kongo: Mehr als 14.000 Ebola-Fälle bisher in DR Kongo bestätigt",
-     "url": "https://www.zeit.de/gesundheit/2026-12/ebola-epidemie-kongo-demokratische-republik-virus-tote-gxe"
-    }
-   ],
-   "publishedAt": "2026-12-27T10:59:36Z",
-   "relevance": 74,
-   "size": "large"
-  },
-  {
-   "id": "boellerverbot-laender",
-   "topic": "welt",
-   "kicker": "Silvester",
-   "headline": "Ärztepräsident dringt auf Böllerverbote der Länder",
-   "teaser": "Ein bundesweites Verbot gibt es vorerst nicht. Die Bundesärztekammer will deshalb das Sprengstoffrecht ändern.",
-   "body": [
-    "Bundesweit wird es zu Silvester wohl vorerst kein Böllerverbot geben. Unter anderem die Bundesärztekammer fordert deshalb laut Tagesschau, dass die Bundesländer eigene Verbote erlassen dürfen.",
-    "Dafür wäre eine Änderung im Sprengstoffrecht nötig."
-   ],
-   "keyPoints": [
-    "Kein bundesweites Böllerverbot in Sicht.",
-    "Bundesärztekammer will Länderverbote ermöglichen.",
-    "Nötig wäre eine Änderung des Sprengstoffrechts."
-   ],
-   "whyItMatters": "Die Debatte kehrt jedes Jahr wieder – diesmal mit der Forderung nach mehr Spielraum für die Länder.",
-   "image": {
-    "url": "https://images.tagesschau.de/image/f031bbf7-bd31-486e-a7a6-48dc99bd4afd/AAABm3RLriM/AAABnSSvrFg/16x9-big/sicherheit-berlin-silvester-102.jpg?width=1920",
-    "alt": "Silvester in Berlin",
-    "credit": "tagesschau"
-   },
-   "sources": [
-    {
-     "name": "tagesschau",
-     "title": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene",
-     "url": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html"
-    }
-   ],
-   "publishedAt": "2026-12-27T11:02:27Z",
-   "relevance": 62,
-   "size": "large"
-  },
-  {
-   "id": "libreoffice-schleswig-holstein",
-   "topic": "tech",
-   "kicker": "Digitale Souveränität",
-   "headline": "Schleswig-Holstein: LibreOffice überall, Linux fast nirgends",
-   "teaser": "183 Fachverfahren brauchen noch Microsoft Office. Golem analysiert, warum der Abschied von Microsoft so schwer ist.",
-   "body": [
-    "Schleswig-Holstein will sich von Microsoft lösen – doch der Umstieg ist schwieriger als gedacht. Laut einer Analyse von Golem setzen noch 183 Fachverfahren Microsoft Office voraus.",
-    "Der Beitrag beleuchtet, warum der Wechsel so zäh verläuft und was IT-Verantwortliche aus dem Umstieg lernen können."
-   ],
-   "keyPoints": [
-    "183 Fachverfahren hängen noch an Microsoft Office.",
-    "LibreOffice weit verbreitet, Linux kaum.",
-    "Lehren für andere IT-Verantwortliche."
-   ],
-   "whyItMatters": "Das Projekt gilt als Vorbild für digitale Souveränität in der Verwaltung – seine Hürden zeigen, wo es bei anderen haken wird.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Golem",
-     "title": "Digitale Souveränität: Libreoffice überall, Linux fast nirgends",
-     "url": "https://www.golem.de/news/digitale-souveraenitaet-libreoffice-ueberall-linux-fast-nirgends-2612-216696.html"
-    }
-   ],
-   "publishedAt": "2026-12-27T09:00:08Z",
-   "relevance": 58,
-   "size": "normal"
-  },
-  {
-   "id": "facharzttermine",
-   "topic": "welt",
-   "kicker": "Gesundheit",
-   "headline": "Krankenkassen: Facharzt-Garantie reicht nicht",
-   "teaser": "Gesundheitsminister Linnemann will Termine in dringenden Fällen binnen sieben Werktagen. Den Kassen ist das zu wenig.",
-   "body": [
-    "Gesundheitsminister Linnemann will, dass Kassenpatienten schneller an Facharzttermine kommen – in dringenden Fällen innerhalb von sieben Werktagen. Das berichtet die Tagesschau.",
-    "Dem Spitzenverband der gesetzlichen Krankenkassen reicht das nicht; er hat eigene Vorschläge vorgelegt."
-   ],
-   "keyPoints": [
-    "Plan: dringende Facharzttermine binnen sieben Werktagen.",
-    "Krankenkassen halten das für unzureichend."
-   ],
-   "whyItMatters": "Lange Wartezeiten auf Facharzttermine betreffen Millionen Kassenpatienten.",
-   "image": {
-    "url": "https://images.tagesschau.de/image/63505315-880b-4e9c-9b75-d7e003182a0c/AAABoIpiGSs/AAABnSSvrFg/16x9-big/wartezimmer-arztpraxis-106.jpg?width=1920",
-    "alt": "Wartezimmer einer Arztpraxis",
-    "credit": "tagesschau"
-   },
-   "sources": [
-    {
-     "name": "tagesschau",
-     "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html"
-    }
-   ],
-   "publishedAt": "2026-12-27T09:13:39Z",
-   "relevance": 52,
-   "size": "normal"
-  }
- ],
- "quickHits": [
-  {
-   "topic": "welt",
-   "text": "Bei der Präsidentschaftswahl in Serbien gibt es einen klaren Favoriten – ZEIT ONLINE fragt, ob die Ära der Autokraten endet.",
-   "source": "ZEIT ONLINE",
-   "url": "https://www.zeit.de/politik/2026-12/praesidentschaftswahl-serbien-studentenbewegung-aleksandar-vucic-nachrichtenpodcast"
-  },
-  {
-   "topic": "welt",
-   "text": "Die Verlegung von US-Tankflugzeugen nahe Kuba befeuert Spekulationen über einen Militäreinsatz.",
-   "source": "tagesschau",
-   "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
-  },
-  {
-   "topic": "sport",
-   "text": "Cooper Flagg schreibt gegen die Phoenix Suns erneut NBA-Geschichte.",
-   "source": "kicker",
-   "url": "https://www.kicker.de/flagg-schreibt-wieder-nba-geschichte-und-findet-das-haar-in-der-suppe-1284336/artikel"
-  },
-  {
-   "topic": "sport",
-   "text": "Basketball: Der FC Bayern ist nach der Niederlage beim Aufsteiger Phoenix Hagen ratlos.",
-   "source": "kicker",
-   "url": "https://www.kicker.de/verdient-bayern-ratlos-nach-blamage-bei-aufsteiger-hagen-1284311/artikel"
-  }
- ]
 }
