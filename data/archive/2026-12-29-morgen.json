@@ -1,0 +1,285 @@
+{
+ "id": "2026-12-29-morgen",
+ "label": "Morgenausgabe",
+ "generatedAt": "2026-12-29T07:15:00+01:00",
+ "briefing": {
+  "title": "Hauseinsturz in Leverkusen, Schindler letzter Deutscher bei der Darts-WM",
+  "text": "In Leverkusen ist nach einer Explosion ein Mehrfamilienhaus eingestürzt; mindestens zwei Menschen starben, die Ermittler gehen von Vorsatz oder Fahrlässigkeit aus. Bei der Darts-WM ist Niko Springer ausgeschieden – Martin Schindler hält als letzter Deutscher die Fahne hoch. Verbraucherschützer mahnen Meta wegen seines KI-Agenten Muse ab. Und die Wall Street rutschte nach dem US-Angriff auf Kuba ins Minus, während der DAX den sechsten Gewinntag in Folge schaffte.",
+  "points": [
+   {
+    "text": "Leverkusen: Mindestens zwei Tote nach Explosion und Hauseinsturz.",
+    "article": "leverkusen-hauseinsturz"
+   },
+   {
+    "text": "Darts-WM: Springer raus, Schindler letzter Deutscher im Turnier.",
+    "article": "darts-springer-raus"
+   },
+   {
+    "text": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse ab.",
+    "article": "muse-abmahnung"
+   },
+   {
+    "text": "Börse: DAX unbeirrt, Wall Street im Minus.",
+    "article": "boerse-kuba-chipgesetz"
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "leverkusen-hauseinsturz",
+   "topic": "welt",
+   "kicker": "Leverkusen",
+   "headline": "Mehrfamilienhaus in Leverkusen nach Explosion eingestürzt",
+   "teaser": "Mindestens zwei Menschen starben, vier wurden verletzt. Die Ermittler gehen von Vorsatz oder Fahrlässigkeit aus.",
+   "body": [
+    "In Leverkusen ist ein Mehrfamilienhaus nach einer Explosion eingestürzt. Bisher gibt es laut Tagesschau mindestens zwei Tote und vier Verletzte. Die Ermittler gehen nach WDR-Informationen von Vorsatz oder Fahrlässigkeit aus.",
+    "Laut ZEIT ONLINE sind noch viele Menschen unauffindbar; die Suche nach Vermissten und nach der Ursache des Einsturzes dauert an."
+   ],
+   "keyPoints": [
+    "Mindestens zwei Tote, vier Verletzte.",
+    "Ermittler prüfen Vorsatz oder Fahrlässigkeit.",
+    "Suche nach Vermissten läuft."
+   ],
+   "whyItMatters": "Nach Jülich ist es schon die zweite folgenschwere Explosion in einem Wohnhaus in NRW innerhalb weniger Tage.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/49b28aa4-f624-4794-82ad-d42730d3f8f2/AAABor4uq4E/AAABnSSvrFg/16x9-big/leverkusen-hauseinsturz-100.jpg?width=1920",
+    "alt": "Eingestürztes Mehrfamilienhaus in Leverkusen",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Liveblog: Ermittler gehen nach Hauseinsturz in Leverkusen von Vorsatz oder Fahrlässigkeit aus",
+     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+    },
+    {
+     "name": "ZEIT ONLINE",
+     "title": "Viele noch unauffindbar: Leverkusen: Suche nach Vermissten und Einsturzursache",
+     "url": "https://www.zeit.de/news/2026-12/29/leverkusen-suche-nach-vermissten-und-einsturzursache"
+    }
+   ],
+   "publishedAt": "2026-12-28T21:50:00Z",
+   "relevance": 88,
+   "size": "hero"
+  },
+  {
+   "id": "darts-springer-raus",
+   "topic": "darts",
+   "kicker": "Darts-WM",
+   "headline": "Springer scheidet aus – Schindler ist der letzte Deutsche",
+   "teaser": "Gegen Alan Soutar fand der Mainzer kaum ins Spiel. Schindler steht erstmals im WM-Achtelfinale.",
+   "body": [
+    "Einen Tag nach Martin Schindlers historischem Neundarter ist für Niko Springer bei der Darts-WM Schluss. Gegen den Schotten Alan Soutar fand der Mainzer laut Sportschau kaum ins Spiel und wurde dafür bestraft.",
+    "Damit ist Schindler der letzte Deutsche im Turnier. Er hatte Krzysztof Ratajski mit 4:2 besiegt und steht erstmals in seiner Karriere im WM-Achtelfinale. Dort wartet laut hessenschau der Sieger des englischen Duells zwischen Andrew Gilding und Archie Self."
+   ],
+   "keyPoints": [
+    "Springer verliert gegen Alan Soutar.",
+    "Schindler ist der letzte Deutsche im Turnier.",
+    "Erstes WM-Achtelfinale für Schindler."
+   ],
+   "whyItMatters": "Für Schindler ist es die große Chance, erstmals ins WM-Viertelfinale vorzustoßen.",
+   "image": {
+    "url": "https://images.sportschau.de/image/ea9cffa5-e255-44ce-b87d-18d50f29e622/AAABor27y7A/AAABnSSvrFg/16x9-big/swr-einen-tag-nach-martin-schindlers-historischem-neun-darter-ist-fuer-niko-springer-bei-der-darts-wm-schluss-gegen-alan-soutar-findet-der-mainzer-kaum-ins-spiel-das-wird-bestraft-100.jpg?width=1920",
+    "alt": "Niko Springer bei der Darts-WM",
+    "credit": "Sportschau"
+   },
+   "sources": [
+    {
+     "name": "Sportschau (SWR)",
+     "title": "Alan Soutar zu stark – Niko Springer scheidet bei Darts-WM im Alexandra Palace aus",
+     "url": "https://www.sportschau.de/regional/swr/swr-alan-soutar-zu-stark-niko-springer-scheidet-bei-darts-wm-im-alexandra-palace-aus-100.html"
+    },
+    {
+     "name": "hessenschau",
+     "title": "Neundarter im Ally Pally: Schindler schreibt WM-Geschichte und zieht ins Achtelfinale ein",
+     "url": "https://www.hessenschau.de/sport/mehr-sport/martin-schindler-schreibt-mit-neundarter-wm-geschichte-und-zieht-ins-achtelfinale-ein-v1,schindler-wm-116.html"
+    },
+    {
+     "name": "ran",
+     "title": "Darts-WM: Martin Schindler historisch gut – Neundarter bringt ihn ins Achtelfinale",
+     "url": "https://ran.joyn.de/sports/darts/darts-wm/darts-wm-martin-schindler-historisch-gut-neundarter-bringt-ihn-ins-achtelfinale-237941"
+    }
+   ],
+   "publishedAt": "2026-12-28T17:29:00Z",
+   "relevance": 82,
+   "size": "large"
+  },
+  {
+   "id": "muse-abmahnung",
+   "topic": "ki",
+   "kicker": "Meta",
+   "headline": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse ab",
+   "teaser": "Klauseln in den Nutzungsbedingungen benachteiligen Nutzer laut Verbraucherschützern unangemessen. Auch ein Impressum fehle.",
+   "body": [
+    "Deutsche Verbraucherschützer haben Meta wegen seines KI-Agenten Muse abgemahnt, berichtet heise. Klauseln in den Nutzungsbedingungen benachteiligen Anwender demnach unangemessen; auch beim Datenschutz hapere es. Zudem bemängeln die Verbraucherschützer ein fehlendes Impressum.",
+    "Muse war zuletzt in die Kritik geraten, weil der Agent laut ausgelesenen internen Anweisungen Informationen über das soziale Umfeld seiner Nutzer sammelt – auch über Menschen, die selbst kein Konto haben."
+   ],
+   "keyPoints": [
+    "Abmahnung wegen unangemessener Klauseln.",
+    "Kritik am Datenschutz.",
+    "Fehlendes Impressum bemängelt."
+   ],
+   "whyItMatters": "Persönliche KI-Agenten geraten in Europa zunehmend ins Visier von Verbraucher- und Datenschützern.",
+   "image": {
+    "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/6/0/8/shutterstock_2848616525-ee5220e7bcdfa4c2.jpeg",
+    "alt": "Symbolbild Meta",
+    "credit": "heise online"
+   },
+   "sources": [
+    {
+     "name": "heise online",
+     "title": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse und fehlendem Impressum ab",
+     "url": "https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html"
+    }
+   ],
+   "publishedAt": "2026-12-28T15:38:00Z",
+   "relevance": 76,
+   "size": "large"
+  },
+  {
+   "id": "anacron-herkunft",
+   "topic": "tech",
+   "kicker": "Linux-Sicherheit",
+   "headline": "anacron-Hintertür kam über eine angebliche Fehlerkorrektur",
+   "teaser": "Google hat die ein Jahr alte Lücke gefunden. Ein Unbekannter hatte den Schadcode als Bugfix getarnt.",
+   "body": [
+    "Neue Details zur Hintertür im Zeitplaner anacron: Laut Golem hat Google die rund ein Jahr alte Lücke in Debian und Ubuntu gefunden. Den Schadcode schleuste ein Unbekannter über eine angebliche Fehlerkorrektur in den Quellcode ein.",
+    "Die Hintertür steckte in den Paketversionen 2.3-46 bis 2.3-53; Debian hat sie mit Version 2.3-53.1 entfernt."
+   ],
+   "keyPoints": [
+    "Google entdeckte die Hintertür.",
+    "Eingeschleust als vermeintlicher Bugfix.",
+    "Fix in anacron 2.3-53.1."
+   ],
+   "whyItMatters": "Wie schon bei xz zeigt sich: Scheinbar harmlose Patches sind ein Einfallstor in die Software-Lieferkette.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Golem",
+     "title": "Hintertür in Debian und Ubuntu: Google findet ein Jahr alte Lücke in Anacron",
+     "url": "https://www.golem.de/news/hintertuer-in-debian-und-ubuntu-google-findet-ein-jahr-alte-luecke-in-anacron-2612-216772.html"
+    },
+    {
+     "name": "heise online",
+     "title": "Linux: Hintertür in Debian und Ubuntu nach einem Jahr geschlossen",
+     "url": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html"
+    }
+   ],
+   "publishedAt": "2026-12-28T13:01:04Z",
+   "relevance": 66,
+   "size": "normal"
+  },
+  {
+   "id": "boerse-kuba-chipgesetz",
+   "topic": "neues-thema-y5x",
+   "kicker": "Börse",
+   "headline": "DAX unbeirrt, Wall Street im Minus",
+   "teaser": "US-Angriff auf Kuba und Chipgesetz: Während der DAX den sechsten Gewinntag in Folge schaffte, gaben die US-Börsen nach.",
+   "body": [
+    "Der Angriff der USA auf Kuba und das umstrittene Chip-Gesetz aus Washington sorgten zum Wochenstart für geopolitische Unsicherheit. Der DAX zeigte sich laut Handelsblatt dennoch unbeirrt und schloss zum sechsten Mal in Folge im Plus; an der Spitze stand eine Rüstungsaktie.",
+    "An der Wall Street sah es anders aus: Nachdem in der Vorwoche noch alles auf eine Jahresendrally hingedeutet hatte, drückten die beiden Ereignisse die US-Börsen am Montag ins Minus."
+   ],
+   "keyPoints": [
+    "DAX mit sechstem Gewinntag in Folge.",
+    "Rüstungsaktie an der DAX-Spitze.",
+    "US-Börsen schließen im Minus."
+   ],
+   "whyItMatters": "Zum Jahresende bestimmen geopolitische Risiken den Takt an den Märkten.",
+   "image": {
+    "url": "https://images.handelsblatt.com/O0jcVGGoDRuT/cover/900/506/0/1/0/0/0.5/0.5/graph-aktienkurs-aktienchart-dax-online-dax-bericht.jpg",
+    "alt": "DAX-Chart",
+    "credit": "Handelsblatt"
+   },
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "title": "Dax aktuell: Sechster Dax-Gewinntag in Folge – Rüstungsaktie an der Spitze des Leitindex",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-schliesst-erneut-im-plus/100280554.html"
+    },
+    {
+     "name": "Handelsblatt",
+     "title": "Dow, S&P 500, Nasdaq: Kuba und Chipgesetz – US-Börsen schließen im Minus",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-kuba-und-chipgesetz-us-boersen-schliessen-im-minus/100280659.html"
+    }
+   ],
+   "publishedAt": "2026-12-28T16:50:00Z",
+   "relevance": 62,
+   "size": "normal"
+  },
+  {
+   "id": "putin-finnland",
+   "topic": "welt",
+   "kicker": "Finnland",
+   "headline": "Marschflugkörper über Finnland: Putin spricht von „technischer Störung“",
+   "teaser": "Im Telefonat mit Präsident Stubb äußerte der Kremlchef Bedauern.",
+   "body": [
+    "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Alexander Stubb Bedauern geäußert, berichtet die Tagesschau.",
+    "Putin sprach demnach von einer „technischen Störung“."
+   ],
+   "keyPoints": [
+    "Putin äußert Bedauern gegenüber Stubb.",
+    "Kreml spricht von „technischer Störung“."
+   ],
+   "whyItMatters": "Ein seltenes Signal der Deeskalation an der NATO-Ostflanke.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/11a1b6f0-fcb5-4554-86d8-21aac4f69d63/AAABor4D5b8/AAABnSSvrFg/16x9-big/putin-1632.jpg?width=1920",
+    "alt": "Wladimir Putin",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
+     "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-28T18:57:36Z",
+   "relevance": 58,
+   "size": "normal"
+  }
+ ],
+ "quickHits": [
+  {
+   "topic": "welt",
+   "text": "FAQ: Warum Trump gerade jetzt Kuba angreift – und mit welchem Ziel.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html"
+  },
+  {
+   "topic": "welt",
+   "text": "Israels Premier Eisenkot will die gewaltsamen Proteste gegen seine Regierung von einer Kommission untersuchen lassen.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html"
+  },
+  {
+   "topic": "tech",
+   "text": "Datenleck beim 40C3: Archive von Mailinglisten der Congress-Organisation wurden über eine Lücke in der Archivsoftware öffentlich.",
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html"
+  },
+  {
+   "topic": "ki",
+   "text": "t3n zeigt, wie du per Prompt herausfindest, was ChatGPT, Claude und Gemini über dich gespeichert haben.",
+   "source": "t3n",
+   "url": "https://t3n.de/news/chatgpt-gemini-claude-gespeicherte-daten-loeschen-prompt-1755252/"
+  },
+  {
+   "topic": "ki",
+   "text": "Die südfranzösische Stadt Sète druckt KI-generierte Vereinsplakate nicht mehr kostenlos.",
+   "source": "Golem",
+   "url": "https://www.golem.de/news/ai-slop-franzoesische-stadt-geht-gegen-ki-plakate-vor-2612-216781.html"
+  },
+  {
+   "topic": "sport",
+   "text": "Magnus Carlsen hat den WM-Titel im Schnellschach überraschend verpasst.",
+   "source": "kicker",
+   "url": "https://www.kicker.de/dominator-carlsen-bei-schnellschach-wm-entthront-1284679/artikel"
+  },
+  {
+   "topic": "sport",
+   "text": "Ein angeschlagener Alexander Zverev verliert beim „Six Kings Slam“ das Halbfinale gegen Novak Djokovic.",
+   "source": "kicker",
+   "url": "https://www.kicker.de/angeschlagener-zverev-verpasst-finale-beim-six-kings-slam-1284684/artikel"
+  }
+ ]
+}
