@@ -1,0 +1,301 @@
+{
+ "id": "2026-12-29-abend",
+ "label": "Abendausgabe",
+ "generatedAt": "2026-12-29T19:10:00+01:00",
+ "briefing": {
+  "title": "Zweifel an Trumps Kuba-Begründung, Claude-Nutzer können Geräteprüfung jetzt checken",
+  "text": "Experten sehen keine unmittelbare Bedrohung der USA durch Kuba, mit der Washington seine Angriffe begründet; in Berlin fordern die Grünen eine klare Position von Kanzler Merz. Anthropic hat das Modul „Umber Finch“ aus Claude Desktop entfernt – es lief laut Anthropic auf rund zehn Prozent der Konten, ein Tool zeigt, ob man betroffen war. Außerdem: eine Vim-Lücke, über die präparierte Textdateien Befehle ausführen können, und ein weiterer Gefangenenaustausch zwischen Russland und der Ukraine.",
+  "points": [
+   {
+    "text": "Kuba: Experten bezweifeln die von Trump genannte Bedrohung.",
+    "article": "kuba-zweifel-bedrohung"
+   },
+   {
+    "text": "Claude Desktop: Umber Finch entfernt, betroffene Konten prüfbar.",
+    "article": "umber-finch-entfernt"
+   },
+   {
+    "text": "Vim: Präparierte Textdatei kann Befehle ausführen – Update verfügbar.",
+    "article": "vim-luecke"
+   },
+   {
+    "text": "Russland und Ukraine tauschen bis Neujahr 1.400 Gefangene aus.",
+    "article": "gefangenenaustausch"
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "kuba-zweifel-bedrohung",
+   "topic": "welt",
+   "kicker": "Kuba",
+   "headline": "Erhebliche Zweifel an Trumps Begründung für die Kuba-Angriffe",
+   "teaser": "Die US-Regierung spricht von einer unmittelbaren Bedrohung. Experten und Demokraten können keine erkennen.",
+   "body": [
+    "Die Trump-Regierung rechtfertigt ihre Angriffe auf Kuba mit einer unmittelbaren Bedrohung der USA. Doch Experten können laut Tagesschau keine Gefahr erkennen, die von dem Inselstaat ausgeht. Auch die Demokraten hegen starke Zweifel.",
+    "In Deutschland fordern die Grünen von Bundeskanzler Merz, sich klar zu den US-Angriffen zu positionieren. Die USA haben unterdessen ihre Reisewarnung für Kuba heraufgesetzt – wegen der Gefahr von Unruhen. An den Börsen in Asien sorgte das Ausbleiben einer weiteren Eskalation laut Handelsblatt für Entspannung."
+   ],
+   "keyPoints": [
+    "Experten sehen keine unmittelbare Bedrohung durch Kuba.",
+    "Grüne fordern klare Position von Kanzler Merz.",
+    "USA verschärfen Reisewarnung für Kuba."
+   ],
+   "whyItMatters": "Die Begründung eines Militärschlags entscheidet mit darüber, wie Verbündete – auch Deutschland – sich positionieren.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/17454261-6764-4c0f-aa09-ef8f342a2c0d/AAABosDZVPA/AAABnSSvrFg/16x9-big/trump-5530.jpg?width=1920",
+    "alt": "US-Präsident Trump",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html"
+    },
+    {
+     "name": "tagesschau",
+     "title": "Liveblog zu US-Angriff: Grüne fordern klare Position von Kanzler Merz",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html"
+    },
+    {
+     "name": "Handelsblatt",
+     "title": "Nikkei, Topix, CSI 300: Ausbleiben einer Eskalation im Kuba-Konflikt stützt Asiens Börsen",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-ausbleiben-einer-eskalation-im-kuba-konflikt-stuetzt-asiens-boersen/100280742.html"
+    }
+   ],
+   "publishedAt": "2026-12-29T06:23:56Z",
+   "relevance": 88,
+   "size": "hero"
+  },
+  {
+   "id": "umber-finch-entfernt",
+   "topic": "ki",
+   "kicker": "Claude Desktop",
+   "headline": "Umber Finch: Anthropic entfernt Geräte-Scanner – so prüfst du, ob du betroffen warst",
+   "teaser": "Das Modul lief laut Anthropic auf rund zehn Prozent aller Free-, Pro-, Max- und Ultra-Konten.",
+   "body": [
+    "Anthropic hat das umstrittene Modul „Umber Finch“ aus der Desktop-App von Claude entfernt, berichtet The Verge. Es hatte unbemerkt Informationen über die Geräte mancher Nutzer gesammelt. Entdeckt hatte es ein chinesischer Entwickler, der feststellte, dass das Modul 153 Systemabfragen über seinen PC ausführte.",
+    "Laut Anthropic lief das Programm auf rund zehn Prozent aller Free-, Pro-, Max- und Ultra-Konten, berichtet t3n. Ob das auch für das eigene Konto gilt, können Nutzer jetzt mithilfe eines Tools prüfen. Anthropic hatte den Test zuvor als Maßnahme gegen Account-Farmen und Wiederverkäufer bezeichnet."
+   ],
+   "keyPoints": [
+    "Umber Finch aus Claude Desktop entfernt.",
+    "Lief auf rund zehn Prozent der Konten.",
+    "Tool zeigt, ob das eigene Konto betroffen war."
+   ],
+   "whyItMatters": "Wer Claude Desktop nutzt, kann jetzt nachsehen, ob die eigenen Gerätedaten erfasst wurden.",
+   "image": {
+    "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "alt": "Claude-Logo",
+    "credit": "The Verge"
+   },
+   "sources": [
+    {
+     "name": "The Verge",
+     "title": "Anthropic removes Claude feature that silently scanned your devices",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+     "name": "t3n",
+     "title": "Anthropic hatte Trojaner in Claude versteckt: So siehst du, ob du betroffen warst",
+     "url": "https://t3n.de/news/anthropic-hatte-trojaner-in-claude-versteckt-so-siehst-du-ob-du-betroffen-warst-1780173/"
+    }
+   ],
+   "publishedAt": "2026-12-29T11:11:29Z",
+   "relevance": 86,
+   "size": "large"
+  },
+  {
+   "id": "vim-luecke",
+   "topic": "tech",
+   "kicker": "Sicherheit",
+   "headline": "Vim-Lücke: Präparierte Textdatei kann Befehle ausführen",
+   "teaser": "Schon das Öffnen einer manipulierten Datei kann reichen. Ein Update steht bereit.",
+   "body": [
+    "Eine Sicherheitslücke im Texteditor Vim kann beim Öffnen einer präparierten Textdatei Systembefehle ausführen, berichtet Golem.",
+    "Ein Update, das die Lücke schließt, ist bereits verfügbar."
+   ],
+   "keyPoints": [
+    "Lücke in Vim beim Öffnen präparierter Dateien.",
+    "Ausführung von Systembefehlen möglich.",
+    "Update verfügbar."
+   ],
+   "whyItMatters": "Vim läuft auf unzähligen Entwicklerrechnern und Servern – das Update sollte zeitnah eingespielt werden.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Golem",
+     "title": "Sicherheitslücke im Texteditor: Vim-Bug – Textdatei kann Befehle ausführen",
+     "url": "https://www.golem.de/news/sicherheitsluecke-im-texteditor-vim-bug-textdatei-kann-befehle-ausfuehren-2612-216785.html"
+    }
+   ],
+   "publishedAt": "2026-12-29T07:14:06Z",
+   "relevance": 74,
+   "size": "large"
+  },
+  {
+   "id": "gefangenenaustausch",
+   "topic": "welt",
+   "kicker": "Ukraine",
+   "headline": "Russland und Ukraine vereinbaren weiteren Gefangenenaustausch",
+   "teaser": "Bis Neujahr sollen insgesamt 1.400 Soldaten nach Hause können. Vermittelt haben die USA.",
+   "body": [
+    "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Insgesamt 1.400 Soldaten sollen bis Neujahr nach Hause können, berichtet die Tagesschau.",
+    "Vermittelt hatten den Austausch die USA."
+   ],
+   "keyPoints": [
+    "1.400 Soldaten sollen bis Neujahr freikommen.",
+    "Mitte Dezember bereits je 1.000 Gefangene ausgetauscht.",
+    "USA vermittelten."
+   ],
+   "whyItMatters": "Ein kleines Zeichen der Annäherung zwischen den Kriegsparteien zum Jahreswechsel.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/79e16c97-c5c4-4131-be3f-d73d2af1dc96/AAABosGrUsk/AAABnSSvrFg/16x9-big/ukraine-gefangenenaustausch-152.jpg?width=1920",
+    "alt": "Gefangenenaustausch",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
+     "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html"
+    }
+   ],
+   "publishedAt": "2026-12-29T11:59:20Z",
+   "relevance": 66,
+   "size": "normal"
+  },
+  {
+   "id": "megaspeed-anklage",
+   "topic": "neues-thema-y5x",
+   "kicker": "Chips",
+   "headline": "Nvidia-Chips nach China geschmuggelt? Singapur klagt Megaspeed an",
+   "teaser": "Als erstes Land weltweit erhebt Singapur Anklage gegen den Cloud-Anbieter.",
+   "body": [
+    "Singapur hat als erstes Land weltweit Anklage gegen den Cloud-Anbieter Megaspeed erhoben, berichtet die Tagesschau. Dem Unternehmen mit Sitz in Singapur wird vorgeworfen, beim Schmuggel von hochmodernen Nvidia-Chips nach China geholfen zu haben.",
+    "Der Fall fällt in eine Zeit, in der die USA ihre Exportkontrollen für KI-Chips mit einem neuen Gesetz verschärfen wollen."
+   ],
+   "keyPoints": [
+    "Anklage gegen Megaspeed in Singapur.",
+    "Vorwurf: Hilfe beim Schmuggel von Nvidia-Chips nach China.",
+    "Singapur ist das erste Land mit Anklage."
+   ],
+   "whyItMatters": "Chip-Schmuggel ist einer der Gründe für strengere Exportkontrollen – und ein Risiko für Nvidia und seine Partner.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/44f28fb9-1d79-4afd-a22b-900f516a144a/AAABosEK3BE/AAABnSSvrFg/16x9-big/megaspeed-firmenzentrale-100.jpg?width=1920",
+    "alt": "Firmenzentrale von Megaspeed",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-29T09:04:04Z",
+   "relevance": 62,
+   "size": "normal"
+  },
+  {
+   "id": "darts-gurney-van-veen",
+   "topic": "darts",
+   "kicker": "Darts-WM",
+   "headline": "Nächster Favorit raus: Gurney schlägt Vize-Weltmeister van Veen",
+   "teaser": "Daryl Gurney drehte die Partie mit einem starken Comeback.",
+   "body": [
+    "Schon wieder hat es bei der Darts-WM einen hochgesetzten Spieler erwischt: Daryl Gurney bezwang Vize-Weltmeister Gian van Veen dank eines starken Comebacks, berichtet die Sportschau.",
+    "Damit setzt sich die Serie von Überraschungen bei dieser WM fort."
+   ],
+   "keyPoints": [
+    "Gurney schlägt Vize-Weltmeister van Veen.",
+    "Weiterer Favorit früh ausgeschieden."
+   ],
+   "whyItMatters": "Die vielen Überraschungen machen diese WM besonders offen.",
+   "image": {
+    "url": "https://images.sportschau.de/image/1b70fd41-5d33-413f-a79b-1ed23d841de1/AAABosCJi6k/AAABnSSvrFg/16x9-big/darts-daryl-gurney-100.jpg?width=1920",
+    "alt": "Daryl Gurney",
+    "credit": "Sportschau"
+   },
+   "sources": [
+    {
+     "name": "Sportschau",
+     "title": "Comeback-Sieg! Gurney schmeißt Vorjahresfinalist van Veen raus",
+     "url": "https://www.sportschau.de/darts/comeback-sieg-gurney-schmeisst-vorjahresfinalist-van-veen-raus,wm-london-12-28-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-29T07:01:57Z",
+   "relevance": 64,
+   "size": "normal"
+  },
+  {
+   "id": "edhrec-kwia-budget",
+   "topic": "mtg",
+   "kicker": "Budget-Deck",
+   "headline": "Kwia Vigorbloom: Selesnya-Lifegain für 45 Dollar",
+   "teaser": "EDHREC schließt seine Reihe „The Lost Decks“ mit einem günstigen Commander-Deck ab.",
+   "body": [
+    "Zum Abschluss der Reihe „The Lost Decks“ stellt EDHREC ein Budget-Deck in Selesnya-Farben vor: Lifegain rund um Kwia Vigorbloom, den Lotus-Erzeuger aus Reality Fracture.",
+    "Das komplette Deck kostet laut EDHREC nur rund 45 US-Dollar und eignet sich damit als günstiger Einstieg in Commander."
+   ],
+   "keyPoints": [
+    "Commander: Kwia Vigorbloom.",
+    "Selesnya-Lifegain.",
+    "Budget: rund 45 Dollar."
+   ],
+   "whyItMatters": "Ein günstiger Einstieg in ein neues Commander-Deck über die Feiertage.",
+   "image": {
+    "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/12/Tyler-Savesya-Bucks-_-The-Lost-Decks-11.png",
+    "alt": "Titelbild The Lost Decks",
+    "credit": "EDHREC"
+   },
+   "sources": [
+    {
+     "name": "EDHREC",
+     "title": "Kwia Vigorbloom | Selesnya Lifegain Budget Deck Tech | The Lost Decks",
+     "url": "https://edhrec.com/articles/kwia-vigorbloom-selesnya-lifegain-budget-deck-tech-the-lost-decks/"
+    }
+   ],
+   "publishedAt": "2026-12-29T11:30:10Z",
+   "relevance": 56,
+   "size": "normal"
+  }
+ ],
+ "quickHits": [
+  {
+   "topic": "tech",
+   "text": "Der Bund will bis zu 300.000 iPhones und andere Apple-Geräte als sichere Diensthandys für Verschlusssachen einsetzen; die Sicherheitsprofile sind öffentlich.",
+   "source": "Golem",
+   "url": "https://www.golem.de/news/datensicherheit-wie-der-bund-aus-normalen-iphones-sichere-diensthandys-macht-2612-216804.html"
+  },
+  {
+   "topic": "games",
+   "text": "Ein Modder bringt Steam-Spiele auf die Nintendo Switch 2 – mit deutlichen Einschränkungen.",
+   "source": "Golem",
+   "url": "https://www.golem.de/news/pc-gaming-modder-bringt-steam-spiele-auf-die-nintendo-switch-2-2612-216792.html"
+  },
+  {
+   "topic": "ki",
+   "text": "Metas KI-Agent Muse könnte nach der Abmahnung durch die Verbraucherzentrale Niedersachsen sogar rückwirkend Geld kosten.",
+   "source": "Golem",
+   "url": "https://www.golem.de/news/verbraucherschutz-und-ki-metas-ki-agent-muse-koennte-sogar-rueckwirkend-geld-kosten-2612-216787.html"
+  },
+  {
+   "topic": "welt",
+   "text": "Das BSW schickt Ex-General Harald Kujat ins Rennen um das Amt des Bundespräsidenten.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html"
+  },
+  {
+   "topic": "welt",
+   "text": "Der Feuerwerksverkauf für Silvester hat begonnen – schon in der Nacht bildeten sich Schlangen.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/inland/gesellschaft/verkauf-start-feuerwerk-silvester-100.html"
+  },
+  {
+   "topic": "neues-thema-y5x",
+   "text": "Der US-Angriff auf Kuba dämpft die Jahresendrally, in Frankfurt setzen sich die Kursgewinne dennoch fort.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html"
+  }
+ ]
+}
