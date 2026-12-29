@@ -152,7 +152,11 @@
     "Fix in anacron 2.3-53.1."
    ],
    "whyItMatters": "Wie schon bei xz zeigt sich: Scheinbar harmlose Patches sind ein Einfallstor in die Software-Lieferkette.",
-   "image": null,
+   "image": {
+    "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/1/4/4/shutterstock_606174707-2bb492e9b80cac9d.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+    "alt": "anacron-Hintertür kam über eine angebliche Fehlerkorrektur",
+    "credit": "heise online"
+   },
    "sources": [
     {
      "name": "Golem",
