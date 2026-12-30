@@ -41,7 +41,11 @@
     "Littler weiter, aber nicht in Bestform."
    ],
    "whyItMatters": "Mit van Gerwen ist der nächste große Name raus – die WM bleibt so offen wie lange nicht.",
-   "image": null,
+   "image": {
+    "url": "https://images.sportschau.de/image/33568a2f-1691-49e8-a5a4-208e48036a1c/AAABosOBnHU/AAABnSSvrFg/16x9-big/van-gerwen-118.jpg?width=1920",
+    "alt": "Van Gerwen scheitert, Cross beendet Greaves’ Märchen",
+    "credit": "Sportschau"
+   },
    "sources": [
     {
      "name": "Sportschau",
