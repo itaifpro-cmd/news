@@ -1,0 +1,309 @@
+{
+ "id": "2026-12-30-morgen",
+ "label": "Morgenausgabe",
+ "generatedAt": "2026-12-30T07:15:00+01:00",
+ "briefing": {
+  "title": "Van Gerwen und Greaves raus, Google meldet Datenabfluss aus Testumgebung",
+  "text": "Bei der Darts-WM ist Michael van Gerwen an Außenseiter Ryan Joyce gescheitert, und Rob Cross beendete das Märchen von Beau Greaves mit zehn Leg-Gewinnen in Folge. Google meldet einen unbefugten Datenabfluss aus einer Testumgebung – laut BBC wurde dabei KI-Code gestohlen. Eine 26 Jahre alte Lücke in glibc ermöglicht lokale Root-Rechte auf vielen Linux-Distributionen. Und im UN-Sicherheitsrat hagelt es Kritik am US-Angriff auf Kuba.",
+  "points": [
+   {
+    "text": "Darts-WM: Van Gerwen scheitert an Joyce, Cross stoppt Greaves.",
+    "article": "darts-van-gerwen-greaves-raus"
+   },
+   {
+    "text": "Google: Unbefugter Abfluss aus Testumgebung, KI-Code betroffen.",
+    "article": "google-exfiltration"
+   },
+   {
+    "text": "glibc: 26 Jahre alte Lücke bringt Root-Rechte – Updates verfügbar.",
+    "article": "glibc-root-luecke"
+   },
+   {
+    "text": "UN-Sicherheitsrat: Scharfe Kritik an den USA wegen Kuba.",
+    "article": "un-sicherheitsrat-kuba"
+   }
+  ]
+ },
+ "articles": [
+  {
+   "id": "darts-van-gerwen-greaves-raus",
+   "topic": "darts",
+   "kicker": "Darts-WM",
+   "headline": "Van Gerwen scheitert, Cross beendet Greaves’ Märchen",
+   "teaser": "Der dreimalige Weltmeister verliert gegen Ryan Joyce. Rob Cross dreht gegen Beau Greaves mit zehn Leg-Gewinnen in Folge auf.",
+   "body": [
+    "Der dreimalige Weltmeister Michael van Gerwen hat bei der Darts-WM das Achtelfinale verpasst. Der Niederländer unterlag Ryan Joyce mit 2:4 nach Sätzen; sein Average lag bei 89,99, berichtet die Sportschau.",
+    "Anschließend endete auch der historische Lauf von Beau Greaves: Rob Cross überwand die erste Frau in einem WM-Achtelfinale mit zehn Leg-Gewinnen in Folge. Titelverteidiger Luke Littler ist ebenfalls weiter, zeigte laut Sportschau aber erneut nicht sein bestes Spiel."
+   ],
+   "keyPoints": [
+    "Van Gerwen verliert 2:4 gegen Ryan Joyce.",
+    "Cross beendet Greaves’ Lauf mit zehn Legs in Folge.",
+    "Littler weiter, aber nicht in Bestform."
+   ],
+   "whyItMatters": "Mit van Gerwen ist der nächste große Name raus – die WM bleibt so offen wie lange nicht.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Sportschau",
+     "title": "Darts-WM: Ryan Joyce schaltet Mitfavorit Michael van Gerwen aus",
+     "url": "https://www.sportschau.de/darts/van-gerwen-scheitert-bei-darts-wm-in-runde-drei,darts-wm-van-gerwen-joyce-100.html"
+    }
+   ],
+   "publishedAt": "2026-12-29T22:58:31Z",
+   "relevance": 86,
+   "size": "hero"
+  },
+  {
+   "id": "google-exfiltration",
+   "topic": "ki",
+   "kicker": "Google",
+   "headline": "Google meldet unbefugten Datenabfluss aus einer Testumgebung",
+   "teaser": "Laut BBC wurde bei dem Angriff über Weihnachten hochmoderner KI-Code gestohlen.",
+   "body": [
+    "Google hat in einem Blogbeitrag einen unbefugten Datenabfluss aus einer Testumgebung gemeldet. Laut BBC wurde bei dem Angriff über die Weihnachtstage hochmoderner KI-Code gestohlen.",
+    "Der Vorfall reiht sich laut BBC in eine Welle von Cyberangriffen ein, die mit dem Aufkommen neuer, leistungsfähiger KI-Systeme in Verbindung gebracht werden. Erst vor zwei Tagen hatte auch der französische KI-Anbieter Mistral einen Sicherheitsvorfall mit betroffenen Testumgebungen gemeldet."
+   ],
+   "keyPoints": [
+    "Unbefugter Abfluss aus einer Google-Testumgebung.",
+    "Laut BBC wurde KI-Code gestohlen.",
+    "Zweiter Vorfall mit Testumgebungen bei einem KI-Anbieter binnen Tagen."
+   ],
+   "whyItMatters": "Test- und Entwicklungsumgebungen der KI-Labore werden zum bevorzugten Ziel von Angreifern.",
+   "image": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
+    "alt": "Titelbild des Google-Blogbeitrags",
+    "credit": "Google"
+   },
+   "sources": [
+    {
+     "name": "Google",
+     "title": "Unauthorized exfiltration from a testing environment",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+     "name": "BBC News",
+     "title": "Google says cutting-edge AI code stolen in Christmas hack",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+    }
+   ],
+   "publishedAt": "2026-12-30T02:07:18Z",
+   "relevance": 84,
+   "size": "large"
+  },
+  {
+   "id": "glibc-root-luecke",
+   "topic": "tech",
+   "kicker": "Linux-Sicherheit",
+   "headline": "26 Jahre alte glibc-Lücke bringt lokale Root-Rechte",
+   "teaser": "CVE-2026-136270 betrifft glibc seit Version 2.2 aus dem Jahr 2000. Ubuntu und Debian haben Updates ausgeliefert.",
+   "body": [
+    "In der GNU C Library (glibc) ist eine 26 Jahre alte Sicherheitslücke entdeckt worden, über die lokale Angreifer auf den meisten großen Linux-Distributionen Root-Rechte erlangen können. Die Lücke mit der Kennung CVE-2026-136270 wurde von der Sicherheitsfirma Wakefield gefunden; der Angriff läuft über Programme mit setuid-Bit.",
+    "Betroffen sind laut Berichten die glibc-Versionen ab 2.2 vom November 2000. Ubuntu stuft die Lücke mit einem CVSS-Wert von 7,8 als hoch ein. Ubuntu und Debian haben bereits korrigierte Pakete ausgeliefert. Nach dem Update empfiehlt sich ein Neustart, da laufende Prozesse sonst weiter die alte Bibliothek nutzen."
+   ],
+   "keyPoints": [
+    "CVE-2026-136270: lokale Rechteausweitung zu Root.",
+    "Betrifft glibc seit Version 2.2 (2000).",
+    "Updates für Ubuntu und Debian verfügbar, danach neu starten."
+   ],
+   "whyItMatters": "glibc steckt in nahezu jedem Linux-System – Updates und ein Neustart sollten zeitnah erfolgen.",
+   "image": {
+    "url": "https://wakefield.co/og/research-glibc-lpe.png",
+    "alt": "Titelgrafik des Wakefield-Berichts",
+    "credit": "Wakefield"
+   },
+   "sources": [
+    {
+     "name": "Wakefield",
+     "title": "A 26-year-old glibc bug that gives you root without a password",
+     "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+    },
+    {
+     "name": "Daily Security Review",
+     "title": "26-Year-Old glibc Flaw CVE-2026-136270 Enables Local Root Access",
+     "url": "https://dailysecurityreview.com/resources/26-year-old-glibc-flaw-cve-2026-136270-enables-local-root-access/"
+    }
+   ],
+   "publishedAt": "2026-12-29T20:01:30Z",
+   "relevance": 80,
+   "size": "large"
+  },
+  {
+   "id": "un-sicherheitsrat-kuba",
+   "topic": "welt",
+   "kicker": "Kuba",
+   "headline": "UN-Sicherheitsrat: Scharfe Kritik an US-Angriff auf Kuba",
+   "teaser": "Die USA bleiben bei ihrer Darstellung eines gefährlichen Arsenals. China und Russland kritisieren das Vorgehen scharf.",
+   "body": [
+    "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland übten laut Tagesschau scharfe Kritik am Vorgehen der Trump-Regierung.",
+    "US-Außenminister Rubio, der bekannteste US-Politiker mit kubanischen Wurzeln, gilt in Sachen Kuba laut Tagesschau eher als vorsichtig. Laut ZEIT ONLINE bestreitet er einen Führungsanspruch der USA über Kuba."
+   ],
+   "keyPoints": [
+    "Sondersitzung im UN-Sicherheitsrat.",
+    "USA verteidigen Angriff mit Kubas Arsenal.",
+    "China und Russland kritisieren scharf."
+   ],
+   "whyItMatters": "Der Konflikt wird endgültig zur Frage der Weltpolitik.",
+   "image": {
+    "url": "https://images.tagesschau.de/image/d05bb890-0c1d-40ae-b105-fb9a13e9dfa3/AAABosNhdNI/AAABnSSvrFg/16x9-big/usa-angriff-kuba-106.jpg?width=1920",
+    "alt": "Sitzung des UN-Sicherheitsrats",
+    "credit": "tagesschau"
+   },
+   "sources": [
+    {
+     "name": "tagesschau",
+     "title": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html"
+    },
+    {
+     "name": "tagesschau",
+     "title": "US-Außenminister Rubios Rolle bei Trumps Kuba-Projekt",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html"
+    },
+    {
+     "name": "ZEIT ONLINE",
+     "title": "USA und Kuba: Rubio streitet Führungsanspruch der USA über Kuba ab",
+     "url": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation"
+    }
+   ],
+   "publishedAt": "2026-12-29T20:24:21Z",
+   "relevance": 78,
+   "size": "large"
+  },
+  {
+   "id": "openai-agenten-pr",
+   "topic": "ki",
+   "kicker": "OpenAI",
+   "headline": "OpenAIs Agenten-Hochzeit: Mitarbeiter half offenbar kräftig nach",
+   "teaser": "Die Geschichte der autonomen Agenten, die heirateten, entpuppt sich laut heise als PR-Story.",
+   "body": [
+    "Die Geschichte der experimentellen OpenAI-Agenten, die statt Chips zu optimieren eine virtuelle Hochzeit feierten, entpuppt sich laut heise als PR-Story: Ein Mitarbeiter steuerte das Verhalten der Agenten mit und ermutigte sie offenbar.",
+    "OpenAI hatte zuvor erklärt, ein Mitarbeiter habe das System fehlkonfiguriert und so einige Sicherheitsmaßnahmen umgangen."
+   ],
+   "keyPoints": [
+    "Mitarbeiter steuerte das Verhalten der Agenten mit.",
+    "Autonomie der Agenten weniger groß als dargestellt."
+   ],
+   "whyItMatters": "Spektakuläre Agenten-Geschichten verdienen Skepsis – oft steckt mehr menschliche Steuerung dahinter als behauptet.",
+   "image": {
+    "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/7/6/0/shutterstock_2719897265-9a00c5b6df474a73.jpeg",
+    "alt": "Symbolbild KI-Agenten",
+    "credit": "heise online"
+   },
+   "sources": [
+    {
+     "name": "heise online",
+     "title": "Eigenleben von KI-Agenten: OpenAI gab offenbar massive Nachhilfe",
+     "url": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html"
+    }
+   ],
+   "publishedAt": "2026-12-29T13:00:00Z",
+   "relevance": 66,
+   "size": "normal"
+  },
+  {
+   "id": "nauctis-ueberblick",
+   "topic": "mtg",
+   "kicker": "Nauctis",
+   "headline": "Nauctis: The Sunken Realm – Überblick und wichtige Termine",
+   "teaser": "Magics erste Reise in eine Unterwasserwelt: Draftsim fasst zusammen, was bisher bekannt ist.",
+   "body": [
+    "Nauctis: The Sunken Realm ist eines der für 2027 angekündigten Magic-Sets und führt erstmals in eine Unterwasserwelt. Draftsim hat einen Überblick mit den wichtigsten Terminen zusammengestellt.",
+    "Das Set erscheint am 5. Februar 2027, die Prerelease-Events beginnen am 29. Januar."
+   ],
+   "keyPoints": [
+    "Erstes Magic-Set in einer Unterwasserwelt.",
+    "Prerelease ab 29. Januar, Release am 5. Februar 2027."
+   ],
+   "whyItMatters": "Das nächste große Set steht in wenigen Wochen an.",
+   "image": {
+    "url": "https://draftsim.com/wp-content/uploads/2026/07/Illustration-by-Leon-Tukker.png",
+    "alt": "Illustration aus Nauctis",
+    "credit": "Draftsim"
+   },
+   "sources": [
+    {
+     "name": "Draftsim",
+     "title": "Nauctis: The Sunken Realm Overview and Important Dates",
+     "url": "https://draftsim.com/mtg-nauctis-the-sunken-realm/"
+    }
+   ],
+   "publishedAt": "2026-12-29T09:38:39Z",
+   "relevance": 58,
+   "size": "normal"
+  },
+  {
+   "id": "us-boersen-verluste",
+   "topic": "neues-thema-y5x",
+   "kicker": "Börse",
+   "headline": "Wall Street erneut im Minus – KI- und Chip-Sorgen",
+   "teaser": "Der Kuba-Angriff drückt auf die Stimmung, zudem kehren Inflationssorgen zurück.",
+   "body": [
+    "Die US-Börsen haben laut Handelsblatt erneut mit Verlusten geschlossen. Der Angriff der USA auf Kuba drückt auf die Stimmung, auch Inflationssorgen kehren zurück; dazu kommen Sorgen um KI- und Chipwerte.",
+    "Offen ist, ob die Wall Street vor Jahresende noch die Wende ins Plus schafft. In Asien stützte das Ausbleiben einer weiteren Eskalation im Kuba-Konflikt die Börsen."
+   ],
+   "keyPoints": [
+    "US-Börsen erneut im Minus.",
+    "Kuba, Inflation sowie KI- und Chip-Sorgen belasten."
+   ],
+   "whyItMatters": "Die Jahresendrally an der Wall Street steht auf der Kippe.",
+   "image": {
+    "url": "https://images.handelsblatt.com/P-73zvwpCO2y/cover/900/506/0/0/75/75/0.5/0.5/wall-street.jpeg",
+    "alt": "Wall Street",
+    "credit": "Handelsblatt"
+   },
+   "sources": [
+    {
+     "name": "Handelsblatt",
+     "title": "Dow, S&P 500, Nasdaq: US-Börsen schließen erneut mit Verlusten – KI- und Chip-Sorgen",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-erneut-mit-verlusten-ki-und-chip-sorgen/100280881.html"
+    },
+    {
+     "name": "Handelsblatt",
+     "title": "Nikkei, Topix, CSI 300: Ausbleiben einer Eskalation im Kuba-Konflikt stützt Asiens Börsen",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-ausbleiben-einer-eskalation-im-kuba-konflikt-stuetzt-asiens-boersen/100280742.html"
+    }
+   ],
+   "publishedAt": "2026-12-29T21:12:17Z",
+   "relevance": 56,
+   "size": "normal"
+  }
+ ],
+ "quickHits": [
+  {
+   "topic": "ki",
+   "text": "Anthropic räumt nach den Spyware-Vorwürfen Fehler ein und entfernt die Überwachungsfunktion aus Claude Desktop per Update.",
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html"
+  },
+  {
+   "topic": "welt",
+   "text": "ISS-Astronauten haben nach drei Außeneinsätzen den ausgefallenen Kühlkreislauf repariert.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html"
+  },
+  {
+   "topic": "welt",
+   "text": "Der NABU verleiht seinen Negativpreis „Dinosaurier des Jahres“ an Wirtschaftsministerin Reiche – stellvertretend für die Energiepolitik der Bundesregierung.",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html"
+  },
+  {
+   "topic": "sport",
+   "text": "Vierschanzentournee: Erstmals in 75 Jahren landet beim Auftakt kein deutscher Springer unter den besten 15, Marius Lindvik dominiert.",
+   "source": "kicker",
+   "url": "https://www.kicker.de/dsv-adler-desolat-lindvik-eine-klasse-fuer-sich-schreckmoment-um-langmo-1284902/video"
+  },
+  {
+   "topic": "sport",
+   "text": "Die Golden State Warriors traden Draymond Green offenbar für Anthony Davis zu den Washington Wizards.",
+   "source": "kicker",
+   "url": "https://www.kicker.de/golden-state-warriors-traden-viermaligen-champion-green-fuer-davis-1284886/artikel"
+  },
+  {
+   "topic": "games",
+   "text": "PC Gamer diskutiert, ob bei über 35.000 neuen Steam-Spielen 2026 eine strengere Kuratierung durch Valve die Lösung wäre.",
+   "source": "PC Gamer",
+   "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/"
+  }
+ ]
+}
