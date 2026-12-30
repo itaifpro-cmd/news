@@ -1,5 +1,12 @@
 [
  {
+  "id": "2026-12-30-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2026-12-30T19:10:00+01:00",
+  "count": 7,
+  "headline": "Angriff auf Google: Code zweier Gemini-Modelle entwendet"
+ },
+ {
   "id": "2026-12-30-morgen",
   "label": "Morgenausgabe",
   "generatedAt": "2026-12-30T07:15:00+01:00",

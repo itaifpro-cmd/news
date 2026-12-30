@@ -1,313 +1,223 @@
 {
- "id": "2026-12-30-morgen",
- "label": "Morgenausgabe",
- "generatedAt": "2026-12-30T07:15:00+01:00",
- "briefing": {
-  "title": "Van Gerwen und Greaves raus, Google meldet Datenabfluss aus Testumgebung",
-  "text": "Bei der Darts-WM ist Michael van Gerwen an Außenseiter Ryan Joyce gescheitert, und Rob Cross beendete das Märchen von Beau Greaves mit zehn Leg-Gewinnen in Folge. Google meldet einen unbefugten Datenabfluss aus einer Testumgebung – laut BBC wurde dabei KI-Code gestohlen. Eine 26 Jahre alte Lücke in glibc ermöglicht lokale Root-Rechte auf vielen Linux-Distributionen. Und im UN-Sicherheitsrat hagelt es Kritik am US-Angriff auf Kuba.",
-  "points": [
-   {
-    "text": "Darts-WM: Van Gerwen scheitert an Joyce, Cross stoppt Greaves.",
-    "article": "darts-van-gerwen-greaves-raus"
-   },
-   {
-    "text": "Google: Unbefugter Abfluss aus Testumgebung, KI-Code betroffen.",
-    "article": "google-exfiltration"
-   },
-   {
-    "text": "glibc: 26 Jahre alte Lücke bringt Root-Rechte – Updates verfügbar.",
-    "article": "glibc-root-luecke"
-   },
-   {
-    "text": "UN-Sicherheitsrat: Scharfe Kritik an den USA wegen Kuba.",
-    "article": "un-sicherheitsrat-kuba"
-   }
+  "id": "2026-12-30-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2026-12-30T19:10:00+01:00",
+  "briefing": {
+    "title": "Gemini-Code gestohlen, Bundesanwaltschaft vermutet Russland hinter Anschlagsplan",
+    "text": "Beim Angriff auf Google über Weihnachten wurde Code zweier Modelle der jüngsten Gemini-Generation erbeutet – ob auch Modellgewichte betroffen sind, lässt Google offen. In Leverkusen ist die Zahl der Toten nach dem Hauseinsturz auf acht gestiegen. Die Bundesanwaltschaft übernimmt Ermittlungen zu einem vereitelten Brandanschlag auf einen Drohnenzulieferer in Südbaden und vermutet Russland dahinter. Bei der Darts-WM ist Max Hopp an Dave Chisnall gescheitert.",
+    "points": [
+      { "text": "Google: Code zweier Gemini-Modelle entwendet, Gewichte unklar.", "article": "gemini-code-gestohlen" },
+      { "text": "Leverkusen: Acht Tote nach Hauseinsturz, ein Tatverdächtiger.", "article": "leverkusen-acht-tote" },
+      { "text": "Südbaden: Bundesanwaltschaft ermittelt wegen Anschlagsplan, Spur nach Russland.", "article": "anschlagsplan-suedbaden" },
+      { "text": "Darts-WM: Hopp scheidet gegen Chisnall aus.", "article": "darts-hopp-raus" }
+    ]
+  },
+  "articles": [
+    {
+      "id": "gemini-code-gestohlen",
+      "topic": "ki",
+      "kicker": "Google",
+      "headline": "Angriff auf Google: Code zweier Gemini-Modelle entwendet",
+      "teaser": "Ein Angreifer erbeutete über Weihnachten Code der jüngsten Gemini-Generation. Die entscheidende Frage nach den Modellgewichten bleibt offen.",
+      "body": [
+        "Über Weihnachten hat ein Angreifer Code zweier KI-Modelle der jüngsten Gemini-Generation erbeutet, berichtet heise. Google hatte den unbefugten Datenabfluss aus einer Testumgebung in einem Blogbeitrag öffentlich gemacht.",
+        "Ob auch die besonders wertvollen Modellgewichte gestohlen wurden, lässt Google offen – laut Golem die wichtigste Frage des Vorfalls. An den Börsen in Asien belasteten Sorgen über Cyberangriffe laut Handelsblatt Tech-Werte."
+      ],
+      "keyPoints": [
+        "Code zweier Modelle der jüngsten Gemini-Generation erbeutet.",
+        "Angriff über Weihnachten aus einer Testumgebung.",
+        "Google sagt nicht, ob Modellgewichte betroffen sind."
+      ],
+      "whyItMatters": "Gestohlene Modellgewichte würden einem Angreifer ein fertiges Spitzenmodell in die Hände geben – deshalb ist Googles Schweigen dazu so brisant.",
+      "image": {
+        "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/9/5/5/google-gemini-app-icon-4482973cf15704ca.jpeg",
+        "alt": "Gemini-App-Symbol",
+        "credit": "heise online"
+      },
+      "sources": [
+        { "name": "heise online", "title": "Angriff auf Google: Code zweier KI-Modelle entwendet", "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html" },
+        { "name": "Golem", "title": "Gemini-Code gestohlen: Google lässt nach Hack die wichtigste Frage offen", "url": "https://www.golem.de/news/gemini-code-gestohlen-google-laesst-nach-hack-die-wichtigste-frage-offen-2612-216822.html" },
+        { "name": "Google", "title": "Unauthorized exfiltration from a testing environment", "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" }
+      ],
+      "publishedAt": "2026-12-30T07:19:00Z",
+      "relevance": 90,
+      "size": "hero"
+    },
+    {
+      "id": "leverkusen-acht-tote",
+      "topic": "welt",
+      "kicker": "Leverkusen",
+      "headline": "Leverkusen: Zahl der Toten steigt auf acht",
+      "teaser": "Die letzte vermisste Person wurde tot geborgen. Es gibt einen Tatverdächtigen.",
+      "body": [
+        "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen ist die Zahl der Toten auf acht gestiegen. Mit dem jüngsten Leichenfund wurde laut SPIEGEL die letzte vermisste Person geborgen.",
+        "Es gibt einen Tatverdächtigen. Der Fund seiner verbrannten Wohnungstür in den Trümmern könnte für die Ermittlungen aufschlussreich sein."
+      ],
+      "keyPoints": [
+        "Acht Tote nach dem Hauseinsturz.",
+        "Letzte vermisste Person geborgen.",
+        "Ermittlungen gegen einen Tatverdächtigen."
+      ],
+      "whyItMatters": "Aus einem Unglück wird ein mutmaßliches Verbrechen mit vielen Opfern.",
+      "image": {
+        "url": "https://cdn.prod.www.spiegel.de/images/2de82d91-14d6-4612-b81c-84419c7a7e59_w520_r2.08_fpx70_fpy55.01.jpg",
+        "alt": "Trümmer des eingestürzten Hauses in Leverkusen",
+        "credit": "DER SPIEGEL"
+      },
+      "sources": [
+        { "name": "DER SPIEGEL", "title": "Leverkusen: Zahl der Toten steigt auf acht – letzte Leiche geborgen", "url": "https://www.spiegel.de/panorama/leverkusen-letzte-vermisste-person-tot-geborgen-wohnungstuer-des-tatverdaechtigen-entdeckt-a-fed6b929-ff4b-415c-b5e4-585d8ee4103d" }
+      ],
+      "publishedAt": "2026-12-30T08:09:00Z",
+      "relevance": 80,
+      "size": "large"
+    },
+    {
+      "id": "anschlagsplan-suedbaden",
+      "topic": "welt",
+      "kicker": "Sicherheit",
+      "headline": "Vereitelter Anschlag auf Drohnenzulieferer: Ermittler sehen Russland dahinter",
+      "teaser": "Die Bundesanwaltschaft übernimmt die Ermittlungen gegen zwei Männer.",
+      "body": [
+        "Die Bundesanwaltschaft übernimmt die Ermittlungen zu einem vereitelten Brandanschlag auf ein südbadisches Unternehmen, das Bauteile für Drohnen herstellt, berichtet das Handelsblatt. Wegen der „besonderen Bedeutung des Falls“ ermittelt Karlsruhe laut SPIEGEL gegen zwei Männer, die den Anschlag vorbereitet haben sollen.",
+        "Die Bundesanwaltschaft vermutet Russland hinter den Plänen."
+      ],
+      "keyPoints": [
+        "Vereitelter Brandanschlag auf Drohnenzulieferer.",
+        "Ermittlungen gegen zwei Männer.",
+        "Bundesanwaltschaft vermutet Russland als Auftraggeber."
+      ],
+      "whyItMatters": "Der Fall reiht sich ein in eine Serie mutmaßlich russischer Sabotagepläne gegen die Rüstungsindustrie in Europa.",
+      "image": {
+        "url": "https://images.handelsblatt.com/L4OMNvhQyDAi/cover/900/506/0/0/58/58/0.5/0.5/bundesanwaltschaft.jpg",
+        "alt": "Bundesanwaltschaft in Karlsruhe",
+        "credit": "Handelsblatt"
+      },
+      "sources": [
+        { "name": "Handelsblatt", "title": "Rüstungsfirma: Anschlagsplan in Südbaden? Ermittler sehen Russland dahinter", "url": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-anschlagsplan-in-suedbaden-ermittler-sehen-russland-dahinter/100281059.html" },
+        { "name": "DER SPIEGEL", "title": "Anschlagsplänen in Baden-Württemberg: Bundesanwaltschaft übernimmt Ermittlungen", "url": "https://www.spiegel.de/politik/deutschland/anschlagsplaenen-in-baden-wuerttemberg-bundesanwaltschaft-uebernimmt-ermittlungen-a-18763239-0784-440b-92b8-cb2e7127739f" }
+      ],
+      "publishedAt": "2026-12-30T10:47:52Z",
+      "relevance": 74,
+      "size": "large"
+    },
+    {
+      "id": "darts-hopp-raus",
+      "topic": "darts",
+      "kicker": "Darts-WM",
+      "headline": "Max Hopp zwischen Tränen und Kampfansage",
+      "teaser": "Gegen Dave Chisnall scheidet Hopp unnötig aus – und ist trotzdem ein Stück weit zufrieden.",
+      "body": [
+        "Max Hopp ist bei der Darts-WM gegen Dave Chisnall ausgeschieden. Laut Sportschau war das Aus unnötig; Hopp zeigte sich untröstlich über seine Leistung, aber auch ein Stück weit zufrieden mit seinem Gesamtauftritt.",
+        "Für Michael van Gerwen hat sein Aus gegen Ryan Joyce derweil laut kicker gewaltige Konsequenzen in der Order of Merit."
+      ],
+      "keyPoints": [
+        "Hopp verliert gegen Dave Chisnall.",
+        "Van Gerwen stürzt in der Rangliste ab."
+      ],
+      "whyItMatters": "Für Hopp endet eine WM, die ihn nach Jahren ohne Qualifikation zurück ins Rampenlicht brachte.",
+      "image": {
+        "url": "https://images.sportschau.de/image/579119b1-5f2b-4c09-83d9-b17789b1d89f/AAABosY21ls/AAABnSSvrFg/16x9-big/hr-max-hopp-rechts-direkt-nach-seinem-aus-gegen-dave-chisnall-100.jpg?width=1920",
+        "alt": "Max Hopp nach seinem Aus gegen Dave Chisnall",
+        "credit": "Sportschau"
+      },
+      "sources": [
+        { "name": "Sportschau (hr)", "title": "Max Hopp zwischen Tränen und Kampfansage bei Darts-WM: Gut gebrüllt, Löwe!", "url": "https://www.sportschau.de/regional/hr/hr-max-hopp-zwischen-traenen-und-kampfansage-bei-darts-wm-gut-gebruellt-loewe-100.html" },
+        { "name": "kicker", "title": "\"Seismischer Schock\": Van Gerwen stürzt im Ranking ab", "url": "https://www.kicker.de/seismischer-schock-van-gerwen-stuerzt-im-ranking-ab-1284985/artikel" }
+      ],
+      "publishedAt": "2026-12-30T08:57:04Z",
+      "relevance": 72,
+      "size": "large"
+    },
+    {
+      "id": "claude-office",
+      "topic": "ki",
+      "kicker": "Claude",
+      "headline": "Claude als Office-Alternative? Was die neuen Funktionen können",
+      "teaser": "t3n erklärt, warum sich Anthropics Ansatz grundsätzlich von Microsofts Copilot unterscheidet.",
+      "body": [
+        "Claude übernimmt zunehmend auch klassische Office-Funktionen. t3n hat sich angesehen, was die neuen Funktionen wirklich können.",
+        "Dabei geht es vor allem darum, warum sich Anthropics Ansatz grundsätzlich von Microsofts Copilot unterscheidet."
+      ],
+      "keyPoints": [
+        "Claude übernimmt Office-Aufgaben.",
+        "Anderer Ansatz als Microsofts Copilot."
+      ],
+      "whyItMatters": "Für viele Büroaufgaben könnte Claude eine Alternative zu klassischen Office-Programmen werden.",
+      "image": {
+        "url": "https://cdn.t3n.de/news/wp-content/uploads/2026/11/tabellenkalkulation-ki.jpg?class=hero",
+        "alt": "Tabellenkalkulation mit KI",
+        "credit": "t3n"
+      },
+      "sources": [
+        { "name": "t3n", "title": "Alternative zu Microsoft? Das können die neuen Office-Funktionen von Claude wirklich", "url": "https://t3n.de/news/claude-office-1773849/" }
+      ],
+      "publishedAt": "2026-12-30T06:00:00Z",
+      "relevance": 64,
+      "size": "normal"
+    },
+    {
+      "id": "ukraine-bergleute",
+      "topic": "welt",
+      "kicker": "Ukraine",
+      "headline": "Mehr als 220 Bergleute nach russischem Angriff eingeschlossen",
+      "teaser": "Kurz vor der geplanten Neujahrs-Waffenruhe greift Russland erneut an, vielerorts fällt der Strom aus.",
+      "body": [
+        "Kurz vor der geplanten Waffenruhe zu Neujahr hat Russland die Ukraine erneut angegriffen, berichtet der SPIEGEL. In vielen Orten ist der Strom ausgefallen.",
+        "Nahe der Front sitzen 223 Bergleute unter Tage fest."
+      ],
+      "keyPoints": [
+        "Neue russische Angriffe vor der Feuerpause.",
+        "Stromausfälle in vielen Orten.",
+        "223 Bergleute eingeschlossen."
+      ],
+      "whyItMatters": "Die Angriffe auf die Energieversorgung treffen die Ukraine mitten im Winter.",
+      "image": {
+        "url": "https://cdn.prod.www.spiegel.de/images/dcf043f2-3ba8-438d-8fad-432c1c1802f0_w520_r2.08_fpx33.34_fpy49.99.jpg",
+        "alt": "Ukraine nach russischem Angriff",
+        "credit": "DER SPIEGEL"
+      },
+      "sources": [
+        { "name": "DER SPIEGEL", "title": "Ukrainekrieg: Mehr als 220 eingeschlossene Bergleute nach russischem Angriff gemeldet", "url": "https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet-a-84b1ff46-d807-41a2-b373-df8789e0b94b" }
+      ],
+      "publishedAt": "2026-12-30T06:59:00Z",
+      "relevance": 66,
+      "size": "normal"
+    },
+    {
+      "id": "edhrec-avatar-review",
+      "topic": "mtg",
+      "kicker": "Commander",
+      "headline": "Avatar-Commander ein Jahr später: Welche haben sich durchgesetzt?",
+      "teaser": "EDHREC prüft seine Over/Under-Prognosen zum Avatar-Set.",
+      "body": [
+        "Ein Jahr nach dem Erscheinen von „Avatar: The Last Airbender“ überprüft EDHREC seine Over/Under-Prognosen für die Commander des Sets: Welche haben mehr als 1.200 Decks erreicht, welche sind in Vergessenheit geraten?",
+        "Außerdem stellt EDHREC eine verschlankte Version eines Vaevictis-Asmadi-Decks vor, das auf Chaos und Feuerwerk setzt."
+      ],
+      "keyPoints": [
+        "Rückblick auf die Avatar-Commander.",
+        "Schwelle: 1.200 Decks.",
+        "Bonus: Vaevictis-Asmadi-Deck."
+      ],
+      "whyItMatters": "Zeigt, welche Commander aus dem Avatar-Set sich wirklich etabliert haben.",
+      "image": {
+        "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/12/tla-232-the-lion-turtle.jpg",
+        "alt": "The Lion Turtle",
+        "credit": "EDHREC"
+      },
+      "sources": [
+        { "name": "EDHREC", "title": "The Over/Under: A Review of Avatar Commanders", "url": "https://edhrec.com/articles/the-over-under-a-review-of-avatar-commanders/" }
+      ],
+      "publishedAt": "2026-12-30T11:30:34Z",
+      "relevance": 56,
+      "size": "normal"
+    }
+  ],
+  "quickHits": [
+    { "topic": "welt", "text": "Papst Leo XIV. mahnt nach den US-Angriffen Gespräche zwischen den USA und Kuba an; Trump begründet den Angriff nun auch mit dem Kampf gegen den Kommunismus.", "source": "tagesschau", "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html" },
+    { "topic": "neues-thema-y5x", "text": "Der DAX steuert in verkürztem Handel auf den achten Gewinntag in Folge zu, der Euro gerät unter Druck.", "source": "Handelsblatt", "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-vor-achtem-gewinntag-in-folge-euro-geraet-unter-druck/100281042.html" },
+    { "topic": "neues-thema-y5x", "text": "Der Tankstellenverband erwartet ab 1. Januar einen Preissprung beim Sprit.", "source": "ZEIT ONLINE", "url": "https://www.zeit.de/news/2026-12/30/tankstellenverband-erwartet-preissprung-ab-1-januar" },
+    { "topic": "tech", "text": "Die US-Verkehrsbehörde weitet ihre Untersuchung der elektrischen Türöffner auf 3,7 Millionen Teslas aus.", "source": "Golem", "url": "https://www.golem.de/news/elektrische-tueroeffner-us-behoerde-weitet-tuergriff-untersuchung-auf-3-7-millionen-teslas-aus-2612-216825.html" },
+    { "topic": "ki", "text": "Die Google-App enthält Hinweise auf Offline-Chats mit Gemma 4 – ein Wechsel mitten im Chat ist vorgesehen.", "source": "Golem", "url": "https://www.golem.de/news/google-gemini-google-app-enthaelt-hinweise-auf-offline-chats-mit-gemma-4-2612-216827.html" },
+    { "topic": "games", "text": "GTA 6 soll sich bereits über 65 Millionen Mal verkauft haben.", "source": "Golem", "url": "https://www.golem.de/news/rockstar-games-gta-6-soll-sich-bereits-ueber-65-millionen-mal-verkauft-haben-2612-216829.html" }
   ]
- },
- "articles": [
-  {
-   "id": "darts-van-gerwen-greaves-raus",
-   "topic": "darts",
-   "kicker": "Darts-WM",
-   "headline": "Van Gerwen scheitert, Cross beendet Greaves’ Märchen",
-   "teaser": "Der dreimalige Weltmeister verliert gegen Ryan Joyce. Rob Cross dreht gegen Beau Greaves mit zehn Leg-Gewinnen in Folge auf.",
-   "body": [
-    "Der dreimalige Weltmeister Michael van Gerwen hat bei der Darts-WM das Achtelfinale verpasst. Der Niederländer unterlag Ryan Joyce mit 2:4 nach Sätzen; sein Average lag bei 89,99, berichtet die Sportschau.",
-    "Anschließend endete auch der historische Lauf von Beau Greaves: Rob Cross überwand die erste Frau in einem WM-Achtelfinale mit zehn Leg-Gewinnen in Folge. Titelverteidiger Luke Littler ist ebenfalls weiter, zeigte laut Sportschau aber erneut nicht sein bestes Spiel."
-   ],
-   "keyPoints": [
-    "Van Gerwen verliert 2:4 gegen Ryan Joyce.",
-    "Cross beendet Greaves’ Lauf mit zehn Legs in Folge.",
-    "Littler weiter, aber nicht in Bestform."
-   ],
-   "whyItMatters": "Mit van Gerwen ist der nächste große Name raus – die WM bleibt so offen wie lange nicht.",
-   "image": {
-    "url": "https://images.sportschau.de/image/33568a2f-1691-49e8-a5a4-208e48036a1c/AAABosOBnHU/AAABnSSvrFg/16x9-big/van-gerwen-118.jpg?width=1920",
-    "alt": "Van Gerwen scheitert, Cross beendet Greaves’ Märchen",
-    "credit": "Sportschau"
-   },
-   "sources": [
-    {
-     "name": "Sportschau",
-     "title": "Darts-WM: Ryan Joyce schaltet Mitfavorit Michael van Gerwen aus",
-     "url": "https://www.sportschau.de/darts/van-gerwen-scheitert-bei-darts-wm-in-runde-drei,darts-wm-van-gerwen-joyce-100.html"
-    }
-   ],
-   "publishedAt": "2026-12-29T22:58:31Z",
-   "relevance": 86,
-   "size": "hero"
-  },
-  {
-   "id": "google-exfiltration",
-   "topic": "ki",
-   "kicker": "Google",
-   "headline": "Google meldet unbefugten Datenabfluss aus einer Testumgebung",
-   "teaser": "Laut BBC wurde bei dem Angriff über Weihnachten hochmoderner KI-Code gestohlen.",
-   "body": [
-    "Google hat in einem Blogbeitrag einen unbefugten Datenabfluss aus einer Testumgebung gemeldet. Laut BBC wurde bei dem Angriff über die Weihnachtstage hochmoderner KI-Code gestohlen.",
-    "Der Vorfall reiht sich laut BBC in eine Welle von Cyberangriffen ein, die mit dem Aufkommen neuer, leistungsfähiger KI-Systeme in Verbindung gebracht werden. Erst vor zwei Tagen hatte auch der französische KI-Anbieter Mistral einen Sicherheitsvorfall mit betroffenen Testumgebungen gemeldet."
-   ],
-   "keyPoints": [
-    "Unbefugter Abfluss aus einer Google-Testumgebung.",
-    "Laut BBC wurde KI-Code gestohlen.",
-    "Zweiter Vorfall mit Testumgebungen bei einem KI-Anbieter binnen Tagen."
-   ],
-   "whyItMatters": "Test- und Entwicklungsumgebungen der KI-Labore werden zum bevorzugten Ziel von Angreifern.",
-   "image": {
-    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
-    "alt": "Titelbild des Google-Blogbeitrags",
-    "credit": "Google"
-   },
-   "sources": [
-    {
-     "name": "Google",
-     "title": "Unauthorized exfiltration from a testing environment",
-     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-    },
-    {
-     "name": "BBC News",
-     "title": "Google says cutting-edge AI code stolen in Christmas hack",
-     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
-    }
-   ],
-   "publishedAt": "2026-12-30T02:07:18Z",
-   "relevance": 84,
-   "size": "large"
-  },
-  {
-   "id": "glibc-root-luecke",
-   "topic": "tech",
-   "kicker": "Linux-Sicherheit",
-   "headline": "26 Jahre alte glibc-Lücke bringt lokale Root-Rechte",
-   "teaser": "CVE-2026-136270 betrifft glibc seit Version 2.2 aus dem Jahr 2000. Ubuntu und Debian haben Updates ausgeliefert.",
-   "body": [
-    "In der GNU C Library (glibc) ist eine 26 Jahre alte Sicherheitslücke entdeckt worden, über die lokale Angreifer auf den meisten großen Linux-Distributionen Root-Rechte erlangen können. Die Lücke mit der Kennung CVE-2026-136270 wurde von der Sicherheitsfirma Wakefield gefunden; der Angriff läuft über Programme mit setuid-Bit.",
-    "Betroffen sind laut Berichten die glibc-Versionen ab 2.2 vom November 2000. Ubuntu stuft die Lücke mit einem CVSS-Wert von 7,8 als hoch ein. Ubuntu und Debian haben bereits korrigierte Pakete ausgeliefert. Nach dem Update empfiehlt sich ein Neustart, da laufende Prozesse sonst weiter die alte Bibliothek nutzen."
-   ],
-   "keyPoints": [
-    "CVE-2026-136270: lokale Rechteausweitung zu Root.",
-    "Betrifft glibc seit Version 2.2 (2000).",
-    "Updates für Ubuntu und Debian verfügbar, danach neu starten."
-   ],
-   "whyItMatters": "glibc steckt in nahezu jedem Linux-System – Updates und ein Neustart sollten zeitnah erfolgen.",
-   "image": {
-    "url": "https://wakefield.co/og/research-glibc-lpe.png",
-    "alt": "Titelgrafik des Wakefield-Berichts",
-    "credit": "Wakefield"
-   },
-   "sources": [
-    {
-     "name": "Wakefield",
-     "title": "A 26-year-old glibc bug that gives you root without a password",
-     "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
-    },
-    {
-     "name": "Daily Security Review",
-     "title": "26-Year-Old glibc Flaw CVE-2026-136270 Enables Local Root Access",
-     "url": "https://dailysecurityreview.com/resources/26-year-old-glibc-flaw-cve-2026-136270-enables-local-root-access/"
-    }
-   ],
-   "publishedAt": "2026-12-29T20:01:30Z",
-   "relevance": 80,
-   "size": "large"
-  },
-  {
-   "id": "un-sicherheitsrat-kuba",
-   "topic": "welt",
-   "kicker": "Kuba",
-   "headline": "UN-Sicherheitsrat: Scharfe Kritik an US-Angriff auf Kuba",
-   "teaser": "Die USA bleiben bei ihrer Darstellung eines gefährlichen Arsenals. China und Russland kritisieren das Vorgehen scharf.",
-   "body": [
-    "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland übten laut Tagesschau scharfe Kritik am Vorgehen der Trump-Regierung.",
-    "US-Außenminister Rubio, der bekannteste US-Politiker mit kubanischen Wurzeln, gilt in Sachen Kuba laut Tagesschau eher als vorsichtig. Laut ZEIT ONLINE bestreitet er einen Führungsanspruch der USA über Kuba."
-   ],
-   "keyPoints": [
-    "Sondersitzung im UN-Sicherheitsrat.",
-    "USA verteidigen Angriff mit Kubas Arsenal.",
-    "China und Russland kritisieren scharf."
-   ],
-   "whyItMatters": "Der Konflikt wird endgültig zur Frage der Weltpolitik.",
-   "image": {
-    "url": "https://images.tagesschau.de/image/d05bb890-0c1d-40ae-b105-fb9a13e9dfa3/AAABosNhdNI/AAABnSSvrFg/16x9-big/usa-angriff-kuba-106.jpg?width=1920",
-    "alt": "Sitzung des UN-Sicherheitsrats",
-    "credit": "tagesschau"
-   },
-   "sources": [
-    {
-     "name": "tagesschau",
-     "title": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html"
-    },
-    {
-     "name": "tagesschau",
-     "title": "US-Außenminister Rubios Rolle bei Trumps Kuba-Projekt",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html"
-    },
-    {
-     "name": "ZEIT ONLINE",
-     "title": "USA und Kuba: Rubio streitet Führungsanspruch der USA über Kuba ab",
-     "url": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation"
-    }
-   ],
-   "publishedAt": "2026-12-29T20:24:21Z",
-   "relevance": 78,
-   "size": "large"
-  },
-  {
-   "id": "openai-agenten-pr",
-   "topic": "ki",
-   "kicker": "OpenAI",
-   "headline": "OpenAIs Agenten-Hochzeit: Mitarbeiter half offenbar kräftig nach",
-   "teaser": "Die Geschichte der autonomen Agenten, die heirateten, entpuppt sich laut heise als PR-Story.",
-   "body": [
-    "Die Geschichte der experimentellen OpenAI-Agenten, die statt Chips zu optimieren eine virtuelle Hochzeit feierten, entpuppt sich laut heise als PR-Story: Ein Mitarbeiter steuerte das Verhalten der Agenten mit und ermutigte sie offenbar.",
-    "OpenAI hatte zuvor erklärt, ein Mitarbeiter habe das System fehlkonfiguriert und so einige Sicherheitsmaßnahmen umgangen."
-   ],
-   "keyPoints": [
-    "Mitarbeiter steuerte das Verhalten der Agenten mit.",
-    "Autonomie der Agenten weniger groß als dargestellt."
-   ],
-   "whyItMatters": "Spektakuläre Agenten-Geschichten verdienen Skepsis – oft steckt mehr menschliche Steuerung dahinter als behauptet.",
-   "image": {
-    "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/7/6/0/shutterstock_2719897265-9a00c5b6df474a73.jpeg",
-    "alt": "Symbolbild KI-Agenten",
-    "credit": "heise online"
-   },
-   "sources": [
-    {
-     "name": "heise online",
-     "title": "Eigenleben von KI-Agenten: OpenAI gab offenbar massive Nachhilfe",
-     "url": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html"
-    }
-   ],
-   "publishedAt": "2026-12-29T13:00:00Z",
-   "relevance": 66,
-   "size": "normal"
-  },
-  {
-   "id": "nauctis-ueberblick",
-   "topic": "mtg",
-   "kicker": "Nauctis",
-   "headline": "Nauctis: The Sunken Realm – Überblick und wichtige Termine",
-   "teaser": "Magics erste Reise in eine Unterwasserwelt: Draftsim fasst zusammen, was bisher bekannt ist.",
-   "body": [
-    "Nauctis: The Sunken Realm ist eines der für 2027 angekündigten Magic-Sets und führt erstmals in eine Unterwasserwelt. Draftsim hat einen Überblick mit den wichtigsten Terminen zusammengestellt.",
-    "Das Set erscheint am 5. Februar 2027, die Prerelease-Events beginnen am 29. Januar."
-   ],
-   "keyPoints": [
-    "Erstes Magic-Set in einer Unterwasserwelt.",
-    "Prerelease ab 29. Januar, Release am 5. Februar 2027."
-   ],
-   "whyItMatters": "Das nächste große Set steht in wenigen Wochen an.",
-   "image": {
-    "url": "https://draftsim.com/wp-content/uploads/2026/07/Illustration-by-Leon-Tukker.png",
-    "alt": "Illustration aus Nauctis",
-    "credit": "Draftsim"
-   },
-   "sources": [
-    {
-     "name": "Draftsim",
-     "title": "Nauctis: The Sunken Realm Overview and Important Dates",
-     "url": "https://draftsim.com/mtg-nauctis-the-sunken-realm/"
-    }
-   ],
-   "publishedAt": "2026-12-29T09:38:39Z",
-   "relevance": 58,
-   "size": "normal"
-  },
-  {
-   "id": "us-boersen-verluste",
-   "topic": "neues-thema-y5x",
-   "kicker": "Börse",
-   "headline": "Wall Street erneut im Minus – KI- und Chip-Sorgen",
-   "teaser": "Der Kuba-Angriff drückt auf die Stimmung, zudem kehren Inflationssorgen zurück.",
-   "body": [
-    "Die US-Börsen haben laut Handelsblatt erneut mit Verlusten geschlossen. Der Angriff der USA auf Kuba drückt auf die Stimmung, auch Inflationssorgen kehren zurück; dazu kommen Sorgen um KI- und Chipwerte.",
-    "Offen ist, ob die Wall Street vor Jahresende noch die Wende ins Plus schafft. In Asien stützte das Ausbleiben einer weiteren Eskalation im Kuba-Konflikt die Börsen."
-   ],
-   "keyPoints": [
-    "US-Börsen erneut im Minus.",
-    "Kuba, Inflation sowie KI- und Chip-Sorgen belasten."
-   ],
-   "whyItMatters": "Die Jahresendrally an der Wall Street steht auf der Kippe.",
-   "image": {
-    "url": "https://images.handelsblatt.com/P-73zvwpCO2y/cover/900/506/0/0/75/75/0.5/0.5/wall-street.jpeg",
-    "alt": "Wall Street",
-    "credit": "Handelsblatt"
-   },
-   "sources": [
-    {
-     "name": "Handelsblatt",
-     "title": "Dow, S&P 500, Nasdaq: US-Börsen schließen erneut mit Verlusten – KI- und Chip-Sorgen",
-     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-erneut-mit-verlusten-ki-und-chip-sorgen/100280881.html"
-    },
-    {
-     "name": "Handelsblatt",
-     "title": "Nikkei, Topix, CSI 300: Ausbleiben einer Eskalation im Kuba-Konflikt stützt Asiens Börsen",
-     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-ausbleiben-einer-eskalation-im-kuba-konflikt-stuetzt-asiens-boersen/100280742.html"
-    }
-   ],
-   "publishedAt": "2026-12-29T21:12:17Z",
-   "relevance": 56,
-   "size": "normal"
-  }
- ],
- "quickHits": [
-  {
-   "topic": "ki",
-   "text": "Anthropic räumt nach den Spyware-Vorwürfen Fehler ein und entfernt die Überwachungsfunktion aus Claude Desktop per Update.",
-   "source": "heise online",
-   "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html"
-  },
-  {
-   "topic": "welt",
-   "text": "ISS-Astronauten haben nach drei Außeneinsätzen den ausgefallenen Kühlkreislauf repariert.",
-   "source": "tagesschau",
-   "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html"
-  },
-  {
-   "topic": "welt",
-   "text": "Der NABU verleiht seinen Negativpreis „Dinosaurier des Jahres“ an Wirtschaftsministerin Reiche – stellvertretend für die Energiepolitik der Bundesregierung.",
-   "source": "tagesschau",
-   "url": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html"
-  },
-  {
-   "topic": "sport",
-   "text": "Vierschanzentournee: Erstmals in 75 Jahren landet beim Auftakt kein deutscher Springer unter den besten 15, Marius Lindvik dominiert.",
-   "source": "kicker",
-   "url": "https://www.kicker.de/dsv-adler-desolat-lindvik-eine-klasse-fuer-sich-schreckmoment-um-langmo-1284902/video"
-  },
-  {
-   "topic": "sport",
-   "text": "Die Golden State Warriors traden Draymond Green offenbar für Anthony Davis zu den Washington Wizards.",
-   "source": "kicker",
-   "url": "https://www.kicker.de/golden-state-warriors-traden-viermaligen-champion-green-fuer-davis-1284886/artikel"
-  },
-  {
-   "topic": "games",
-   "text": "PC Gamer diskutiert, ob bei über 35.000 neuen Steam-Spielen 2026 eine strengere Kuratierung durch Valve die Lösung wäre.",
-   "source": "PC Gamer",
-   "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/"
-  }
- ]
 }
