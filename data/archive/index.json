@@ -1,5 +1,12 @@
 [
  {
+  "id": "2026-12-31-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2026-12-31T19:10:00+01:00",
+  "count": 8,
+  "headline": "Trump erwägt neue Angriffe gegen Iran – Israel in erhöhter Bereitschaft"
+ },
+ {
   "id": "2026-12-31-morgen",
   "label": "Morgenausgabe",
   "generatedAt": "2026-12-31T07:15:00+01:00",

@@ -1,224 +1,251 @@
 {
-  "id": "2026-12-31-morgen",
-  "label": "Morgenausgabe",
-  "generatedAt": "2026-12-31T07:15:00+01:00",
+  "id": "2026-12-31-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2026-12-31T19:10:00+01:00",
   "briefing": {
-    "title": "Musk kappte offenbar kurz den Claude-Zugang, Schindler scheitert im Achtelfinale",
-    "text": "Elon Musk hat bei SpaceX und Tesla den Zugang zu Anthropics KI offenbar kurzzeitig gesperrt – inzwischen lobt er das Verhältnis wieder, sogar ein langfristiger Deal soll im Raum stehen. Bei der Darts-WM ist Martin Schindler als letzter Deutscher im Achtelfinale an Andrew Gilding gescheitert. In Leverkusen wird ein 56-Jähriger des achtfachen Mordes verdächtigt. Und Kanzler Merz ruft in seiner Neujahrsansprache zu Zuversicht auf.",
+    "title": "Spannungen mit Iran zum Jahreswechsel, Grok soll mit Claude trainiert worden sein",
+    "text": "Zum Jahreswechsel wachsen die Spannungen mit Iran: Trump erwägt laut Medienberichten neue Militärschläge, in Israel wurde das Sicherheitskabinett einberufen. SpaceX soll seinen Chatbot Grok unerlaubt mit Anthropics Modellen trainiert haben – das erklärt den Streit um den Claude-Zugang. Trump verbietet chinesische Autos bis 2042 und verhängt Zölle auf Kupfer. Und Russland und die Ukraine haben ihren Gefangenenaustausch abgeschlossen, die Neujahrs-Waffenruhe scheint zu halten. Einen guten Rutsch!",
     "points": [
-      { "text": "Musk sperrte offenbar kurz Anthropic-KI bei SpaceX und Tesla.", "article": "musk-anthropic-zugang" },
-      { "text": "Darts-WM: Schindler verliert gegen Gilding, kein Deutscher mehr dabei.", "article": "darts-schindler-raus" },
-      { "text": "Leverkusen: Haftbefehl wegen achtfachen Mordverdachts.", "article": "leverkusen-mordverdacht" },
-      { "text": "Merz-Neujahrsansprache: Zuversicht und Entschlossenheit bei Reformen.", "article": "merz-neujahrsansprache" }
+      { "text": "Iran: Trump erwägt neue Angriffe, Israel in erhöhter Bereitschaft.", "article": "iran-spannungen" },
+      { "text": "SpaceX soll Grok unerlaubt mit Claude trainiert haben.", "article": "grok-claude-training" },
+      { "text": "USA: Verbot chinesischer Autos bis 2042, Kupferzölle ab Januar.", "article": "usa-china-autos-kupfer" },
+      { "text": "Ukraine: Gefangenenaustausch abgeschlossen, Waffenruhe hält.", "article": "ukraine-austausch-abgeschlossen" }
     ]
   },
   "articles": [
     {
-      "id": "musk-anthropic-zugang",
-      "topic": "ki",
-      "kicker": "Anthropic",
-      "headline": "Musk kappte offenbar kurzzeitig Anthropic-Zugang bei SpaceX und Tesla",
-      "teaser": "Es soll Streit um „verunreinigte Daten“ gegeben haben. Inzwischen preist Musk das Verhältnis wieder – und es soll einen langfristigen Deal geben.",
+      "id": "iran-spannungen",
+      "topic": "welt",
+      "kicker": "Nahost",
+      "headline": "Trump erwägt neue Angriffe gegen Iran – Israel in erhöhter Bereitschaft",
+      "teaser": "Iran greift immer wieder Schiffe in der Straße von Hormus an, die Gespräche stocken. Die Ölpreise steigen deutlich.",
       "body": [
-        "Elon Musk hat bei SpaceX und Tesla den Zugang zu Anthropics KI offenbar kurzzeitig gekappt, berichtet der SPIEGEL. Hintergrund soll ein Streit um „verunreinigte Daten“ gewesen sein.",
-        "Inzwischen preist Musk das Verhältnis zum Konkurrenten Anthropic laut SPIEGEL wieder; sogar ein langfristiger Deal soll es geben. Anthropic hatte im Mai einen Mietvertrag für Rechenkapazität im Colossus-1-Rechenzentrum von SpaceX geschlossen; Musk hatte im Juli versprochen, Anthropic den Zugang nicht in schädlicher Weise abzuschneiden."
+        "US-Präsident Trump denkt laut Medienberichten über neue Militärschläge gegen Iran nach, berichtet der SPIEGEL. Er sei verärgert, weil Iran immer wieder Schiffe in der Straße von Hormus angreife und die Gespräche mit Teheran nicht vorankämen. US-Sicherheitsberater besprechen laut Handelsblatt weitere Schritte; die Ölpreise stiegen deutlich.",
+        "In Israel wurde laut ZEIT ONLINE das Sicherheitskabinett einberufen; Medien berichten von erhöhter Bereitschaft wegen der Spannungen mit Iran."
       ],
       "keyPoints": [
-        "Kurzzeitige Sperre der Anthropic-KI bei SpaceX und Tesla.",
-        "Auslöser soll ein Streit um „verunreinigte Daten“ gewesen sein.",
-        "Musk lobt das Verhältnis wieder, langfristiger Deal im Gespräch."
+        "Trump erwägt neue Militärschläge gegen Iran.",
+        "Anlass: Angriffe auf Schiffe in der Straße von Hormus.",
+        "Israel beruft Sicherheitskabinett ein, Ölpreise steigen."
       ],
-      "whyItMatters": "Anthropic ist für Rechenleistung teils auf SpaceX angewiesen – Spannungen mit Musk sind ein Risiko für Claude-Kapazitäten.",
+      "whyItMatters": "Nach Kuba droht zum Jahresbeginn die nächste militärische Eskalation – mit direkten Folgen für Energiepreise.",
       "image": {
-        "url": "https://cdn.prod.www.spiegel.de/images/94c72e7b-690a-4727-bb69-fbd70bd0dea5_w520_r2.08_fpx47.34_fpy47.jpg",
-        "alt": "Elon Musk",
+        "url": "https://cdn.prod.www.spiegel.de/images/679760fe-d214-4de7-91fd-d5d8b36beba0_w520_r2.08_fpx43_fpy52.jpg",
+        "alt": "Donald Trump",
         "credit": "DER SPIEGEL"
       },
       "sources": [
-        { "name": "DER SPIEGEL", "title": "Elon Musk hat offenbar Zugang zu Anthropic-KI bei SpaceX und Tesla kurzzeitig gekappt", "url": "https://www.spiegel.de/netzwelt/elon-musk-hat-offenbar-zugang-zu-anthropic-ki-bei-spacex-und-tesla-kurzzeitig-gekappt-a-a1e97bf7-7a52-48c6-8074-1c112756d2db" },
-        { "name": "TechCrunch", "title": "Elon Musk praises Mythos, Fable, promises not to cut off Anthropic", "url": "https://techcrunch.com/2026/07/09/elon-musk-praises-mythos-fable-promises-not-to-cut-off-anthropic/" }
+        { "name": "DER SPIEGEL", "title": "Donald Trump erwägt Berichten zufolge neue Angriffe gegen Iran", "url": "https://www.spiegel.de/ausland/trump-soll-neue-angriffe-gegen-iran-erwaegen-a-f15c1aec-c083-4892-9294-f7839c1a9190" },
+        { "name": "Handelsblatt", "title": "Nahost-Konflikt: US-Sicherheitsberater besprechen weitere Schritte gegen Iran", "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-sicherheitsberater-besprechen-weitere-schritte-gegen-iran/100136895.html" },
+        { "name": "ZEIT ONLINE", "title": "Sicherheitskabinett einberufen: Medien: Erhöhte Bereitschaft in Israel wegen Iran-Spannungen", "url": "https://www.zeit.de/news/2026-12/31/medien-erhoehte-bereitschaft-in-israel-wegen-iran-spannungen" }
       ],
-      "publishedAt": "2026-12-30T22:26:00Z",
+      "publishedAt": "2026-12-31T05:11:00Z",
       "relevance": 86,
       "size": "hero"
     },
     {
-      "id": "darts-schindler-raus",
-      "topic": "darts",
-      "kicker": "Darts-WM",
-      "headline": "Schindler scheitert an Gilding – kein Deutscher mehr im Turnier",
-      "teaser": "Im Achtelfinale entschieden Nuancen. Davor sorgte Schindlers Jubel für Ärger bei Luke Littler.",
+      "id": "grok-claude-training",
+      "topic": "ki",
+      "kicker": "SpaceX",
+      "headline": "Grok soll heimlich mit Claude trainiert worden sein",
+      "teaser": "SpaceX soll Anthropics Modelle unerlaubt für das Training seines Chatbots genutzt haben. Nach einer Beschwerde wurde der Zugang gesperrt.",
       "body": [
-        "Martin Schindler ist im Achtelfinale der Darts-WM gegen den Engländer Andrew Gilding ausgeschieden. In einem umkämpften Match entschieden laut kicker letztlich Nuancen zugunsten des Routiniers aus Suffolk. Damit ist kein Deutscher mehr im Turnier. Zuvor hatte Schindler mit einem Jubel für Aufregung gesorgt, der Weltmeister Luke Littler sauer aufstieß.",
-        "Im Viertelfinale stehen unter anderem Luke Humphries, der Jermaine Wattimena dominierte, Ross Smith nach einem Sieg gegen Stephen Bunting und Ryan Joyce. Joyce setzte sich im Entscheidungsleg gegen Dave Chisnall durch, nachdem dieser ein 0:3 aufgeholt hatte."
+        "SpaceX soll seinen Chatbot Grok unerlaubt mit KI-Modellen von Anthropic trainiert haben, berichtet Golem. Nach einer Beschwerde sei der Zugang gesperrt worden.",
+        "Der SPIEGEL hatte zuvor berichtet, Musk habe bei SpaceX und Tesla den Zugang zu Anthropics KI kurzzeitig gekappt; Auslöser sei ein Streit um „verunreinigte Daten“ gewesen. Inzwischen lobt Musk das Verhältnis zu Anthropic wieder. Schon früher hatte es Berichte gegeben, xAI habe Claude-Ausgaben zum Training eigener Coding-Modelle genutzt."
       ],
       "keyPoints": [
-        "Schindler verliert im Achtelfinale gegen Andrew Gilding.",
-        "Kein Deutscher mehr im Turnier.",
-        "Humphries, Ross Smith und Joyce im Viertelfinale."
+        "Vorwurf: Grok unerlaubt mit Anthropic-Modellen trainiert.",
+        "Zugang nach Beschwerde gesperrt.",
+        "Erklärt den Streit zwischen Musk und Anthropic."
       ],
-      "whyItMatters": "Trotz des Aus war es mit Schindlers Neundarter eine historische WM aus deutscher Sicht.",
-      "image": {
-        "url": "https://www.dartn.de/wp-content/uploads/2026/12/TL_2027WCR4_Humphries12-scaled.jpg",
-        "alt": "Luke Humphries bei der Darts-WM",
-        "credit": "dartn.de"
-      },
+      "whyItMatters": "Die Nutzung fremder Modelle als Trainingsdaten (Distillation) ist einer der großen Konfliktpunkte zwischen den KI-Laboren.",
+      "image": null,
       "sources": [
-        { "name": "kicker", "title": "Schindler enttäuscht: \"Das hilft mir heute gar nichts\"", "url": "https://www.kicker.de/schindler-enttaeuscht-das-hilft-mir-heute-gar-nichts-1285071/video" },
-        { "name": "kicker", "title": "Littlers Seitenhieb an Schindler: \"Stellt euch vor, Luke Littler hätte das getan\"", "url": "https://www.kicker.de/littlers-seitenhieb-an-schindler-stellt-euch-vor-luke-littler-haette-das-getan-1285105/artikel" },
-        { "name": "kicker", "title": "Trotz spektakulärer Chisnall-Aufholjagd: Joyce rettet sich ins Viertelfinale", "url": "https://www.kicker.de/trotz-spektakulaerer-chisnall-aufholjagd-joyce-rettet-sich-ins-viertelfinale-1285119/artikel" },
-        { "name": "dartn.de", "title": "Dart WM 2027: Humphries mühelos, Drama zwischen Joyce und Chisnall zum Jahresabschluss", "url": "https://www.dartn.de/news/dart-wm-2027-humphries-muehelos-drama-zwischen-joyce-und-chisnall-zum-jahresabschluss/" }
+        { "name": "Golem", "title": "SpaceX: Grok soll heimlich mit Claude trainiert worden sein", "url": "https://www.golem.de/news/spacex-grok-soll-heimlich-mit-claude-trainiert-worden-sein-2612-216849.html" },
+        { "name": "DER SPIEGEL", "title": "Elon Musk hat offenbar Zugang zu Anthropic-KI bei SpaceX und Tesla kurzzeitig gekappt", "url": "https://www.spiegel.de/netzwelt/elon-musk-hat-offenbar-zugang-zu-anthropic-ki-bei-spacex-und-tesla-kurzzeitig-gekappt-a-a1e97bf7-7a52-48c6-8074-1c112756d2db" },
+        { "name": "The Decoder", "title": "Elon Musk's xAI reportedly trained its coding models on Claude outputs for months before getting cut off", "url": "https://the-decoder.com/elon-musks-xai-reportedly-trained-its-coding-models-on-claude-outputs-for-months-before-getting-cut-off/" }
       ],
-      "publishedAt": "2026-12-30T21:39:09Z",
-      "relevance": 82,
+      "publishedAt": "2026-12-31T10:09:10Z",
+      "relevance": 84,
       "size": "large"
     },
     {
-      "id": "leverkusen-mordverdacht",
-      "topic": "welt",
-      "kicker": "Leverkusen",
-      "headline": "Hauseinsturz in Leverkusen: Haftbefehl wegen achtfachen Mordverdachts",
-      "teaser": "Die Staatsanwaltschaft ermittelt gegen einen 56-jährigen Hausbewohner. Die Rettungsarbeiten sind beendet.",
+      "id": "usa-china-autos-kupfer",
+      "topic": "neues-thema-y5x",
+      "kicker": "Handel",
+      "headline": "Trump verbietet chinesische Autos bis 2042 – und verhängt Kupferzölle",
+      "teaser": "Peking kritisiert das Autoverbot scharf. Auf Kupfer werden ab Januar 15 Prozent fällig.",
       "body": [
-        "Nach dem Hauseinsturz in Leverkusen ermittelt die Staatsanwaltschaft wegen des dringenden Tatverdachts auf achtfachen Mord gegen einen 56-jährigen Hausbewohner, berichtet die Tagesschau. Gegen ihn wurde Haftbefehl erlassen.",
-        "Die Rettungsarbeiten wurden am Mittwochmittag beendet; acht Tote wurden geborgen. Die Stadt hat rund um das eingestürzte Haus ein Feuerwerksverbot erlassen."
+        "US-Präsident Trump hat ein Gesetz unterzeichnet, das chinesische Autos bis mindestens 2042 vom US-Markt ausschließt, berichtet das Handelsblatt. Peking kritisiert den Schritt scharf; US-Autobauer hatten für das Verbot geworben.",
+        "Zudem verhängt Trump Zölle auf Kupfer: Ab Januar 2027 werden 15 Prozent fällig, ein Jahr später soll der Satz auf 30 Prozent steigen. An den Rohstoffmärkten zogen die Preise bereits deutlich an."
       ],
       "keyPoints": [
-        "Haftbefehl gegen 56-jährigen Hausbewohner.",
-        "Verdacht auf achtfachen Mord.",
-        "Feuerwerksverbot rund um die Unglücksstelle."
+        "Chinesische Autos bis mindestens 2042 vom US-Markt ausgeschlossen.",
+        "Kupferzölle: 15 Prozent ab 2027, 30 Prozent ab 2028.",
+        "Kupferpreise steigen deutlich."
       ],
-      "whyItMatters": "Einer der folgenschwersten mutmaßlichen Gewaltakte in Deutschland in diesem Jahr.",
+      "whyItMatters": "Neue Handelshürden treffen Rohstoff- und Autowerte – und verschärfen den Konflikt mit China.",
       "image": {
-        "url": "https://images.tagesschau.de/image/f70d0722-1039-4b7c-99d6-5f81876b27a8/AAABoshpNJw/AAABnSSvrFg/16x9-big/wdr-ein-stuhl-steht-in-den-truemmern-des-eingestuerztes-hauses-in-leverkusen-100.jpg?width=1920",
-        "alt": "Ein Stuhl in den Trümmern des eingestürzten Hauses",
-        "credit": "tagesschau"
+        "url": "https://images.handelsblatt.com/aJFdXA7DohEo/cover/900/506/0/0/179/178/0.5/0.5/topshot-china-economy-trade.jpg",
+        "alt": "Autos für den Export in einem chinesischen Hafen",
+        "credit": "Handelsblatt"
       },
       "sources": [
-        { "name": "tagesschau", "title": "Hauseinsturz in Leverkusen: Haftbefehl wegen Mordverdachts gegen 56-Jährigen", "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html" }
+        { "name": "Handelsblatt", "title": "Handelsstreit: USA verbieten chinesische Autos bis 2042", "url": "https://www.handelsblatt.com/politik/international/us-handel-usa-verbieten-chinesische-autos-bis-2042/100281245.html" },
+        { "name": "Handelsblatt", "title": "Zölle: Trump verhängt Zölle auf Kupfer – Preise schnellen hoch", "url": "https://www.handelsblatt.com/politik/international/zoelle-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch/100281231.html" }
       ],
-      "publishedAt": "2026-12-30T18:09:00Z",
-      "relevance": 76,
+      "publishedAt": "2026-12-31T09:23:29Z",
+      "relevance": 74,
       "size": "large"
     },
     {
-      "id": "merz-neujahrsansprache",
+      "id": "ukraine-austausch-abgeschlossen",
       "topic": "welt",
-      "kicker": "Bundesregierung",
-      "headline": "Merz ruft in Neujahrsansprache zu Zuversicht auf",
-      "teaser": "Spaltung dürfe das Land nicht prägen. Bei Sozialreformen und Wirtschaftspolitik kündigt der Kanzler Entschlossenheit an.",
+      "kicker": "Ukraine",
+      "headline": "Gefangenenaustausch abgeschlossen – Neujahrs-Waffenruhe scheint zu halten",
+      "teaser": "In Belarus wurden jeweils 350 Gefangene übergeben.",
       "body": [
-        "In seiner Neujahrsansprache ruft Bundeskanzler Friedrich Merz zu Zuversicht und Zusammenhalt auf, berichtet die Tagesschau. Spaltung dürfe das Land nicht prägen.",
-        "Nach viel Kritik an der Koalition kündigt Merz Entschlossenheit an – bei Sozialreformen und in der Wirtschaftspolitik."
+        "Russland und die Ukraine haben die vorerst letzte Phase ihres Gefangenenaustauschs abgeschlossen. In Belarus wurden jeweils 350 Gefangene übergeben, berichtet ZEIT ONLINE.",
+        "Die Neujahrs-Waffenruhe scheint laut BBC zu halten. Laut Kreml streben US-Vermittler neue Gespräche über die Ukraine an."
       ],
       "keyPoints": [
-        "Aufruf zu Zuversicht und Zusammenhalt.",
-        "Entschlossenheit bei Sozialreformen und Wirtschaftspolitik angekündigt."
+        "Je 350 Gefangene in Belarus ausgetauscht.",
+        "Neujahrs-Waffenruhe hält bislang.",
+        "US-Vermittler streben laut Kreml neue Gespräche an."
       ],
-      "whyItMatters": "Die Ansprache gibt den Ton für das politische Jahr 2027 vor.",
+      "whyItMatters": "Ein vorsichtig positives Signal zum Jahreswechsel.",
       "image": {
-        "url": "https://images.tagesschau.de/image/9827dc84-c061-4da9-82ff-36a12b433098/AAABoskvEgc/AAABnSSvrFg/16x9-big/merz-2052.jpg?width=1920",
-        "alt": "Bundeskanzler Friedrich Merz",
-        "credit": "tagesschau"
+        "url": "https://img.zeit.de/politik/2026-12/ukraine-krieg-news-liveblog-bild/original__640x360",
+        "alt": "Gefangenenaustausch",
+        "credit": "ZEIT ONLINE"
       },
       "sources": [
-        { "name": "tagesschau", "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"", "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html" }
+        { "name": "ZEIT ONLINE", "title": "Krieg gegen die Ukraine: Russland und Ukraine tauschen jeweils 350 Kriegsgefangene aus", "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog" },
+        { "name": "Handelsblatt", "title": "Ukraine-Krieg: Kreml: US-Vermittler streben neue Ukraine-Gespräche an", "url": "https://www.handelsblatt.com/politik/international/ukraine-us-vermittler-streben-offenbar-neue-ukraine-gespraeche-an/27982126.html" },
+        { "name": "BBC News", "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold", "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo" }
       ],
-      "publishedAt": "2026-12-30T23:00:35Z",
+      "publishedAt": "2026-12-31T11:32:38Z",
       "relevance": 70,
       "size": "large"
     },
     {
-      "id": "serbien-explosion",
-      "topic": "welt",
-      "kicker": "Serbien",
-      "headline": "Explosionen in Sprengstoffwerk: Zahl der Toten in Serbien steigt auf 21",
-      "teaser": "Sachverständige zählen fast 200 vollständig zerstörte Häuser.",
+      "id": "nsa-post-quanten",
+      "topic": "tech",
+      "kicker": "Verschlüsselung",
+      "headline": "NSA präzisiert, welche Verschlüsselung nicht mehr sicher genug ist",
+      "teaser": "Nach dem Aufruf zum Umstieg auf Post-Quanten-Kryptografie liefert der US-Geheimdienst Details.",
       "body": [
-        "Nach der Explosionskatastrophe in einem Sprengstoffwerk in Serbien ist ein weiteres Opfer gestorben; die Zahl der Toten stieg damit auf 21, berichtet ZEIT ONLINE.",
-        "Sachverständige zählen fast 200 vollständig zerstörte Häuser."
+        "Anfang des Monats hatte die NSA dazu aufgerufen, zeitnah auf sogenannte Post-Quanten-Verschlüsselung umzusteigen. Jetzt liefert der US-Geheimdienst laut SPIEGEL mehr Details dazu, welche Verfahren als nicht mehr sicher genug gelten.",
+        "Als gefährdet gelten vor allem klassische Verfahren, die künftige Quantencomputer brechen könnten – Daten, die heute abgefangen werden, ließen sich dann nachträglich entschlüsseln."
       ],
       "keyPoints": [
-        "21 Tote nach Explosionen im Sprengstoffwerk.",
-        "Fast 200 Häuser vollständig zerstört."
+        "NSA nennt Details zu unsicheren Verfahren.",
+        "Umstieg auf Post-Quanten-Kryptografie empfohlen."
       ],
-      "whyItMatters": "Eine der schwersten Industriekatastrophen in Europa in diesem Jahr.",
+      "whyItMatters": "Wer Systeme mit langer Lebensdauer betreibt, sollte den Umstieg auf Post-Quanten-Verfahren jetzt planen.",
       "image": {
-        "url": "https://img.zeit.de/politik/ausland/2026-12/sprengstofffabrik-prva-iskra-baric-explosion-serbien-gru-foto-1/original__640x360",
-        "alt": "Zerstörung nach der Explosion in Serbien",
-        "credit": "ZEIT ONLINE"
+        "url": "https://cdn.prod.www.spiegel.de/images/919185a4-0e92-4700-bd2d-c76fab6716d8_w520_r2.08_fpx43.49_fpy50.jpg",
+        "alt": "Symbolbild Verschlüsselung",
+        "credit": "DER SPIEGEL"
       },
       "sources": [
-        { "name": "ZEIT ONLINE", "title": "Serbien: Zahl der Toten nach Explosionen in Sprengstoffwerk steigt auf 21", "url": "https://www.zeit.de/politik/ausland/2026-12/sprengstofffabrik-prva-iskra-baric-explosion-serbien-gru" }
+        { "name": "DER SPIEGEL", "title": "Internetsicherheit: NSA präzisiert, welche Verschlüsselungstechniken im KI-Zeitalter gefährdet sind", "url": "https://www.spiegel.de/netzwelt/web/internetsicherheit-nsa-praezisiert-welche-verschluesselungstechniken-im-ki-zeitalter-gefaehrdet-sind-a-1350e8d6-eeba-43db-bf99-f9852d108dd0" }
       ],
-      "publishedAt": "2026-12-31T01:30:12Z",
+      "publishedAt": "2026-12-31T10:52:00Z",
+      "relevance": 62,
+      "size": "normal"
+    },
+    {
+      "id": "banken-cyberangriffe",
+      "topic": "neues-thema-y5x",
+      "kicker": "Cybersicherheit",
+      "headline": "Hackerangriffe: Banken sperren ihre Online-Dienste weiter",
+      "teaser": "Belgische und niederländische Institute sind betroffen, in China werden Zahlungen teils wieder von Hand kontrolliert.",
+      "body": [
+        "Hackerangriffe auf Finanzinstitute haben in den vergangenen Wochen massiv zugenommen, berichtet das Handelsblatt. Belgische und niederländische Institute sperren ihre Online-Dienste weiter.",
+        "Auch chinesische Banken sind betroffen; dort werden Zahlungen von Firmenkunden teils wieder von Hand kontrolliert."
+      ],
+      "keyPoints": [
+        "Massive Zunahme von Angriffen auf Banken.",
+        "Online-Dienste in Belgien und den Niederlanden weiter gesperrt.",
+        "In China teils manuelle Zahlungskontrolle."
+      ],
+      "whyItMatters": "Die Welle von Cyberangriffen trifft zum Jahresende auch die Finanzbranche.",
+      "image": {
+        "url": "https://images.handelsblatt.com/sOxPqk58S4sg/cover/900/506/0/0/58/57/0.5/0.5/online-banking.jpg",
+        "alt": "Online-Banking",
+        "credit": "Handelsblatt"
+      },
+      "sources": [
+        { "name": "Handelsblatt", "title": "Hackerangriffe: Belgische und niederländische Institute sperren Dienste weiter – auch chinesische Banken betroffen", "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/cybergefahr-banken-sperren-ihre-online-dienste-weiter/100281100.html" }
+      ],
+      "publishedAt": "2026-12-31T11:37:15Z",
       "relevance": 60,
       "size": "normal"
     },
     {
-      "id": "ukraine-neujahrs-waffenruhe",
-      "topic": "welt",
-      "kicker": "Ukraine",
-      "headline": "Neujahrs-Waffenruhe in Kraft – zuvor große Teile Kiews ohne Strom",
-      "teaser": "Die zweite 48-Stunden-Feuerpause gilt bis zum Abend des 1. Januar.",
+      "id": "darts-schindler-bilanz",
+      "topic": "darts",
+      "kicker": "Darts-WM",
+      "headline": "Schindler hadert mit seinem Aus: „Bin trotzdem enttäuscht“",
+      "teaser": "Mit dem ersten deutschen WM-Neundarter sorgte der Rodgauer für ein Ausrufezeichen – im Achtelfinale war Schluss.",
       "body": [
-        "Die zweite 48-stündige Waffenruhe zwischen der Ukraine und Russland ist in Kraft getreten; sie soll laut BBC bis zum Abend des 1. Januar gelten. Ihr gingen tödliche Angriffe beider Seiten voraus.",
-        "Kurz vor Beginn der Feuerpause beklagte die Ukraine laut SPIEGEL einen großflächigen russischen Angriff; viele Bewohner der Hauptstadt saßen im Dunkeln. Präsident Selenskyj richtete deutliche Worte an Donald Trump."
+        "Martin Schindler hat bei der Darts-WM mit dem ersten deutschen Neundarter der WM-Geschichte für ein Ausrufezeichen gesorgt, im Achtelfinale gegen Andrew Gilding war für den Rodgauer allerdings Schluss. Seine Gefühlswelt musste er danach laut Sportschau erst einmal ordnen.",
+        "Im Viertelfinale stehen unter anderem Luke Humphries, Ross Smith und Ryan Joyce."
       ],
       "keyPoints": [
-        "Zweite 48-Stunden-Waffenruhe bis 1. Januar abends.",
-        "Zuvor großflächiger Stromausfall in Kiew.",
-        "Selenskyj fordert US-Reaktion."
+        "Schindler enttäuscht nach dem Achtelfinal-Aus.",
+        "Historischer Neundarter bleibt das Highlight.",
+        "Humphries, Ross Smith und Joyce im Viertelfinale."
       ],
-      "whyItMatters": "Die Feuerpausen bringen kurze Atempausen, aber keinen Durchbruch.",
+      "whyItMatters": "Für die deutschen Darts-Fans bleibt eine WM mit historischen Momenten.",
       "image": {
-        "url": "https://cdn.prod.www.spiegel.de/images/640ab6f9-05cf-4024-aa42-7595188b92b4_w520_r2.08_fpx48.65_fpy45.jpg",
-        "alt": "Kiew im Dunkeln",
-        "credit": "DER SPIEGEL"
+        "url": "https://images.sportschau.de/image/df3b03bb-a9ef-4e45-a146-f2636a95ef32/AAABostQ2LA/AAABnSSvrFg/16x9-big/hr-martin-schindler-kam-bei-der-darts-wm-bis-ins-achtelfinale-100.jpg?width=1920",
+        "alt": "Martin Schindler bei der Darts-WM",
+        "credit": "Sportschau"
       },
       "sources": [
-        { "name": "BBC News", "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect", "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo" },
-        { "name": "DER SPIEGEL", "title": "Ukraine-Russland-Krieg: Große Teile von Kyjiw ohne Strom – Wolodymyr Selenskyj fordert US-Reaktion", "url": "https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e" }
+        { "name": "Sportschau (hr)", "title": "\"Bin trotzdem enttäuscht\": Martin Schindler hadert mit Aus bei der Darts-WM", "url": "https://www.sportschau.de/regional/hr/hr-bin-trotzdem-enttaeuscht--martin-schindler-hadert-mit-aus-bei-der-darts-wm-100.html" }
       ],
-      "publishedAt": "2026-12-30T21:03:27Z",
-      "relevance": 64,
+      "publishedAt": "2026-12-31T11:25:23Z",
+      "relevance": 58,
       "size": "normal"
     },
     {
-      "id": "wall-street-fed",
-      "topic": "neues-thema-y5x",
-      "kicker": "Börse",
-      "headline": "Wall Street rutscht weiter ab – Fed stellt weitere Zinserhöhungen in Aussicht",
-      "teaser": "Fed-Protokolle, KI-Regulierung und Kuba belasten die US-Börsen kurz vor Jahresende.",
+      "id": "edhrec-bar-commanders",
+      "topic": "mtg",
+      "kicker": "Commander",
+      "headline": "Einsteigerfreundlich: Fünf einfache „Bar-Decks“ aus 2026",
+      "teaser": "EDHREC stellt zu jedem Set des Jahres einen simplen Commander-Bau vor.",
       "body": [
-        "Die US-Börsen sind kurz vor Jahresende weiter ins Minus gerutscht, berichtet das Handelsblatt. Belastet haben die Protokolle der US-Notenbank, die weitere Zinserhöhungen in Aussicht stellen, dazu die Debatte um KI-Regulierung und der Kuba-Konflikt.",
-        "Der Ausblick für 2027 bleibt damit volatil."
+        "EDHREC greift zum Jahresende seine „Bar-Decks“ wieder auf: fünf einfache, einsteigerfreundliche Commander-Bauten – je einer aus jedem Set, das seit dem ursprünglichen Artikel erschienen ist.",
+        "Außerdem teilt EDHREC seine Commander-Vorsätze für 2027."
       ],
       "keyPoints": [
-        "US-Börsen erneut im Minus.",
-        "Fed signalisiert weitere Zinserhöhungen.",
-        "KI-Regulierung und Kuba belasten zusätzlich."
+        "Fünf einfache Commander-Decks.",
+        "Je eins aus den Sets des Jahres.",
+        "Ideal für Einsteiger und lockere Runden."
       ],
-      "whyItMatters": "Steigende Zinsen und KI-Unsicherheit könnten die Märkte auch 2027 prägen.",
+      "whyItMatters": "Unkomplizierte Decks für die Spielrunde am Neujahrstag.",
       "image": {
-        "url": "https://images.handelsblatt.com/P-73zvwpCO2y/cover/900/506/0/0/75/75/0.5/0.5/wall-street.jpeg",
-        "alt": "Wall Street",
-        "credit": "Handelsblatt"
+        "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/03/dka-2-bar-the-door.jpg",
+        "alt": "Illustration von Bar the Door",
+        "credit": "EDHREC"
       },
       "sources": [
-        { "name": "Handelsblatt", "title": "Dow, S&P 500, Nasdaq: US-Börsen schließen im Minus – Fed stellt weitere Zinserhöhungen in Aussicht", "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-minus/100281136.html" }
+        { "name": "EDHREC", "title": "2026 in Review: Revisiting Bar Commanders", "url": "https://edhrec.com/articles/2026-in-review-revisiting-bar-commanders/" },
+        { "name": "EDHREC", "title": "My Commander New Year's Resolutions for 2027", "url": "https://edhrec.com/articles/my-commander-new-years-resolutions-for-2027/" }
       ],
-      "publishedAt": "2026-12-30T21:10:33Z",
-      "relevance": 58,
+      "publishedAt": "2026-12-31T11:30:29Z",
+      "relevance": 54,
       "size": "normal"
     }
   ],
   "quickHits": [
-    { "topic": "tech", "text": "Snapchat zahlt nach einer Einigung mit Dutzenden US-Bundesstaaten bis zu 500 Millionen Dollar und führt zusätzliche Kinderschutzmaßnahmen ein.", "source": "Handelsblatt", "url": "https://www.handelsblatt.com/unternehmen/it-medien/online-plattform-snapchat-zahlt-bis-zu-500-millionen-dollar-nach-ermittlungen/100281167.html" },
-    { "topic": "welt", "text": "Das Pentagon sieht China zunehmend für eine Invasion Taiwans gerüstet.", "source": "DER SPIEGEL", "url": "https://www.spiegel.de/ausland/pentagon-sieht-china-fuer-taiwan-invasion-zunehmend-geruestet-a-1e01a92f-ab0b-4fc7-bb49-b8db2b609f0a" },
-    { "topic": "welt", "text": "Verkehrsminister Bilger: 2026 wurden in Deutschland mehr als 800.000 neue Elektroautos zugelassen.", "source": "ZEIT ONLINE", "url": "https://www.zeit.de/news/2026-12/31/bilger-mehr-als-800-000-neue-elektroautos-2026-zugelassen" },
-    { "topic": "welt", "text": "Iran wirft Israel die Ermordung zweier Wissenschaftler vor, die wohl Chemiewaffen-Experten waren.", "source": "DER SPIEGEL", "url": "https://www.spiegel.de/ausland/iran-wirft-israel-ermordung-von-wissenschaftlern-vor-beide-waren-wohl-chemiewaffen-experten-a-a75e1e19-a5fd-4d17-9468-00d288611a87" },
-    { "topic": "tech", "text": "Der australische Supermarktriese Woolworths beziffert die Kosten eines Cyberangriffs auf 647 Millionen Dollar.", "source": "BBC News", "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o" },
-    { "topic": "ki", "text": "t3n: Erst im November erklärte Google, wie es seine KI-Modelle vor Diebstahl schützt – nun musste der Konzern wegen des Gemini-Code-Diebstahls die Behörden einschalten.", "source": "t3n", "url": "https://t3n.de/news/google-gemini-4-code-diebstahl-1780261/" }
+    { "topic": "welt", "text": "Bei einem Busunglück in der Region Tortum im Osten der Türkei sind mindestens 23 Menschen gestorben.", "source": "DER SPIEGEL", "url": "https://www.spiegel.de/panorama/bezirk-tortum-mindestens-23-menschen-sterben-bei-busunglueck-im-osten-der-tuerkei-a-f7c3c7c4-839a-4a06-a714-894b093a22b5" },
+    { "topic": "welt", "text": "Eine Lawine in Kaschmir hat mindestens 28 Menschen getötet, mehr als 60 werden vermisst.", "source": "BBC News", "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o" },
+    { "topic": "tech", "text": "Ein kalifornisches Gesetz gegen Social-Media-Sucht bei Minderjährigen gilt ab Freitag – ein Richter wies Anträge von Google, Meta und TikTok ab.", "source": "Handelsblatt", "url": "https://www.handelsblatt.com/politik/international/jugendschutz-niederlage-fuer-google-und-meta-in-kalifornien/100281252.html" },
+    { "topic": "neues-thema-y5x", "text": "Bitcoin steigt wieder über 50.000 Dollar – auch dank Hoffnung auf einen Schutz des Netzwerks vor Quantencomputern.", "source": "Handelsblatt", "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-bitcoin-ueber-50.000-dollar-hoffnung-auf-quantenschutz/100281236.html" },
+    { "topic": "games", "text": "Eine KI hat den TAS-Weltrekord in Super Mario Bros. von 4:54 Minuten auf 57 Sekunden gedrückt.", "source": "Golem", "url": "https://www.golem.de/news/57-sekunden-ki-hat-15-jahre-alten-weltrekord-in-super-mario-bros-geknackt-2612-216856.html" }
   ]
 }
