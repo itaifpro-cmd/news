@@ -1,223 +1,224 @@
 {
-  "id": "2026-12-30-abend",
-  "label": "Abendausgabe",
-  "generatedAt": "2026-12-30T19:10:00+01:00",
+  "id": "2026-12-31-morgen",
+  "label": "Morgenausgabe",
+  "generatedAt": "2026-12-31T07:15:00+01:00",
   "briefing": {
-    "title": "Gemini-Code gestohlen, Bundesanwaltschaft vermutet Russland hinter Anschlagsplan",
-    "text": "Beim Angriff auf Google über Weihnachten wurde Code zweier Modelle der jüngsten Gemini-Generation erbeutet – ob auch Modellgewichte betroffen sind, lässt Google offen. In Leverkusen ist die Zahl der Toten nach dem Hauseinsturz auf acht gestiegen. Die Bundesanwaltschaft übernimmt Ermittlungen zu einem vereitelten Brandanschlag auf einen Drohnenzulieferer in Südbaden und vermutet Russland dahinter. Bei der Darts-WM ist Max Hopp an Dave Chisnall gescheitert.",
+    "title": "Musk kappte offenbar kurz den Claude-Zugang, Schindler scheitert im Achtelfinale",
+    "text": "Elon Musk hat bei SpaceX und Tesla den Zugang zu Anthropics KI offenbar kurzzeitig gesperrt – inzwischen lobt er das Verhältnis wieder, sogar ein langfristiger Deal soll im Raum stehen. Bei der Darts-WM ist Martin Schindler als letzter Deutscher im Achtelfinale an Andrew Gilding gescheitert. In Leverkusen wird ein 56-Jähriger des achtfachen Mordes verdächtigt. Und Kanzler Merz ruft in seiner Neujahrsansprache zu Zuversicht auf.",
     "points": [
-      { "text": "Google: Code zweier Gemini-Modelle entwendet, Gewichte unklar.", "article": "gemini-code-gestohlen" },
-      { "text": "Leverkusen: Acht Tote nach Hauseinsturz, ein Tatverdächtiger.", "article": "leverkusen-acht-tote" },
-      { "text": "Südbaden: Bundesanwaltschaft ermittelt wegen Anschlagsplan, Spur nach Russland.", "article": "anschlagsplan-suedbaden" },
-      { "text": "Darts-WM: Hopp scheidet gegen Chisnall aus.", "article": "darts-hopp-raus" }
+      { "text": "Musk sperrte offenbar kurz Anthropic-KI bei SpaceX und Tesla.", "article": "musk-anthropic-zugang" },
+      { "text": "Darts-WM: Schindler verliert gegen Gilding, kein Deutscher mehr dabei.", "article": "darts-schindler-raus" },
+      { "text": "Leverkusen: Haftbefehl wegen achtfachen Mordverdachts.", "article": "leverkusen-mordverdacht" },
+      { "text": "Merz-Neujahrsansprache: Zuversicht und Entschlossenheit bei Reformen.", "article": "merz-neujahrsansprache" }
     ]
   },
   "articles": [
     {
-      "id": "gemini-code-gestohlen",
+      "id": "musk-anthropic-zugang",
       "topic": "ki",
-      "kicker": "Google",
-      "headline": "Angriff auf Google: Code zweier Gemini-Modelle entwendet",
-      "teaser": "Ein Angreifer erbeutete über Weihnachten Code der jüngsten Gemini-Generation. Die entscheidende Frage nach den Modellgewichten bleibt offen.",
+      "kicker": "Anthropic",
+      "headline": "Musk kappte offenbar kurzzeitig Anthropic-Zugang bei SpaceX und Tesla",
+      "teaser": "Es soll Streit um „verunreinigte Daten“ gegeben haben. Inzwischen preist Musk das Verhältnis wieder – und es soll einen langfristigen Deal geben.",
       "body": [
-        "Über Weihnachten hat ein Angreifer Code zweier KI-Modelle der jüngsten Gemini-Generation erbeutet, berichtet heise. Google hatte den unbefugten Datenabfluss aus einer Testumgebung in einem Blogbeitrag öffentlich gemacht.",
-        "Ob auch die besonders wertvollen Modellgewichte gestohlen wurden, lässt Google offen – laut Golem die wichtigste Frage des Vorfalls. An den Börsen in Asien belasteten Sorgen über Cyberangriffe laut Handelsblatt Tech-Werte."
+        "Elon Musk hat bei SpaceX und Tesla den Zugang zu Anthropics KI offenbar kurzzeitig gekappt, berichtet der SPIEGEL. Hintergrund soll ein Streit um „verunreinigte Daten“ gewesen sein.",
+        "Inzwischen preist Musk das Verhältnis zum Konkurrenten Anthropic laut SPIEGEL wieder; sogar ein langfristiger Deal soll es geben. Anthropic hatte im Mai einen Mietvertrag für Rechenkapazität im Colossus-1-Rechenzentrum von SpaceX geschlossen; Musk hatte im Juli versprochen, Anthropic den Zugang nicht in schädlicher Weise abzuschneiden."
       ],
       "keyPoints": [
-        "Code zweier Modelle der jüngsten Gemini-Generation erbeutet.",
-        "Angriff über Weihnachten aus einer Testumgebung.",
-        "Google sagt nicht, ob Modellgewichte betroffen sind."
+        "Kurzzeitige Sperre der Anthropic-KI bei SpaceX und Tesla.",
+        "Auslöser soll ein Streit um „verunreinigte Daten“ gewesen sein.",
+        "Musk lobt das Verhältnis wieder, langfristiger Deal im Gespräch."
       ],
-      "whyItMatters": "Gestohlene Modellgewichte würden einem Angreifer ein fertiges Spitzenmodell in die Hände geben – deshalb ist Googles Schweigen dazu so brisant.",
+      "whyItMatters": "Anthropic ist für Rechenleistung teils auf SpaceX angewiesen – Spannungen mit Musk sind ein Risiko für Claude-Kapazitäten.",
       "image": {
-        "url": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/9/5/5/google-gemini-app-icon-4482973cf15704ca.jpeg",
-        "alt": "Gemini-App-Symbol",
-        "credit": "heise online"
-      },
-      "sources": [
-        { "name": "heise online", "title": "Angriff auf Google: Code zweier KI-Modelle entwendet", "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html" },
-        { "name": "Golem", "title": "Gemini-Code gestohlen: Google lässt nach Hack die wichtigste Frage offen", "url": "https://www.golem.de/news/gemini-code-gestohlen-google-laesst-nach-hack-die-wichtigste-frage-offen-2612-216822.html" },
-        { "name": "Google", "title": "Unauthorized exfiltration from a testing environment", "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" }
-      ],
-      "publishedAt": "2026-12-30T07:19:00Z",
-      "relevance": 90,
-      "size": "hero"
-    },
-    {
-      "id": "leverkusen-acht-tote",
-      "topic": "welt",
-      "kicker": "Leverkusen",
-      "headline": "Leverkusen: Zahl der Toten steigt auf acht",
-      "teaser": "Die letzte vermisste Person wurde tot geborgen. Es gibt einen Tatverdächtigen.",
-      "body": [
-        "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen ist die Zahl der Toten auf acht gestiegen. Mit dem jüngsten Leichenfund wurde laut SPIEGEL die letzte vermisste Person geborgen.",
-        "Es gibt einen Tatverdächtigen. Der Fund seiner verbrannten Wohnungstür in den Trümmern könnte für die Ermittlungen aufschlussreich sein."
-      ],
-      "keyPoints": [
-        "Acht Tote nach dem Hauseinsturz.",
-        "Letzte vermisste Person geborgen.",
-        "Ermittlungen gegen einen Tatverdächtigen."
-      ],
-      "whyItMatters": "Aus einem Unglück wird ein mutmaßliches Verbrechen mit vielen Opfern.",
-      "image": {
-        "url": "https://cdn.prod.www.spiegel.de/images/2de82d91-14d6-4612-b81c-84419c7a7e59_w520_r2.08_fpx70_fpy55.01.jpg",
-        "alt": "Trümmer des eingestürzten Hauses in Leverkusen",
+        "url": "https://cdn.prod.www.spiegel.de/images/94c72e7b-690a-4727-bb69-fbd70bd0dea5_w520_r2.08_fpx47.34_fpy47.jpg",
+        "alt": "Elon Musk",
         "credit": "DER SPIEGEL"
       },
       "sources": [
-        { "name": "DER SPIEGEL", "title": "Leverkusen: Zahl der Toten steigt auf acht – letzte Leiche geborgen", "url": "https://www.spiegel.de/panorama/leverkusen-letzte-vermisste-person-tot-geborgen-wohnungstuer-des-tatverdaechtigen-entdeckt-a-fed6b929-ff4b-415c-b5e4-585d8ee4103d" }
+        { "name": "DER SPIEGEL", "title": "Elon Musk hat offenbar Zugang zu Anthropic-KI bei SpaceX und Tesla kurzzeitig gekappt", "url": "https://www.spiegel.de/netzwelt/elon-musk-hat-offenbar-zugang-zu-anthropic-ki-bei-spacex-und-tesla-kurzzeitig-gekappt-a-a1e97bf7-7a52-48c6-8074-1c112756d2db" },
+        { "name": "TechCrunch", "title": "Elon Musk praises Mythos, Fable, promises not to cut off Anthropic", "url": "https://techcrunch.com/2026/07/09/elon-musk-praises-mythos-fable-promises-not-to-cut-off-anthropic/" }
       ],
-      "publishedAt": "2026-12-30T08:09:00Z",
-      "relevance": 80,
-      "size": "large"
+      "publishedAt": "2026-12-30T22:26:00Z",
+      "relevance": 86,
+      "size": "hero"
     },
     {
-      "id": "anschlagsplan-suedbaden",
-      "topic": "welt",
-      "kicker": "Sicherheit",
-      "headline": "Vereitelter Anschlag auf Drohnenzulieferer: Ermittler sehen Russland dahinter",
-      "teaser": "Die Bundesanwaltschaft übernimmt die Ermittlungen gegen zwei Männer.",
-      "body": [
-        "Die Bundesanwaltschaft übernimmt die Ermittlungen zu einem vereitelten Brandanschlag auf ein südbadisches Unternehmen, das Bauteile für Drohnen herstellt, berichtet das Handelsblatt. Wegen der „besonderen Bedeutung des Falls“ ermittelt Karlsruhe laut SPIEGEL gegen zwei Männer, die den Anschlag vorbereitet haben sollen.",
-        "Die Bundesanwaltschaft vermutet Russland hinter den Plänen."
-      ],
-      "keyPoints": [
-        "Vereitelter Brandanschlag auf Drohnenzulieferer.",
-        "Ermittlungen gegen zwei Männer.",
-        "Bundesanwaltschaft vermutet Russland als Auftraggeber."
-      ],
-      "whyItMatters": "Der Fall reiht sich ein in eine Serie mutmaßlich russischer Sabotagepläne gegen die Rüstungsindustrie in Europa.",
-      "image": {
-        "url": "https://images.handelsblatt.com/L4OMNvhQyDAi/cover/900/506/0/0/58/58/0.5/0.5/bundesanwaltschaft.jpg",
-        "alt": "Bundesanwaltschaft in Karlsruhe",
-        "credit": "Handelsblatt"
-      },
-      "sources": [
-        { "name": "Handelsblatt", "title": "Rüstungsfirma: Anschlagsplan in Südbaden? Ermittler sehen Russland dahinter", "url": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-anschlagsplan-in-suedbaden-ermittler-sehen-russland-dahinter/100281059.html" },
-        { "name": "DER SPIEGEL", "title": "Anschlagsplänen in Baden-Württemberg: Bundesanwaltschaft übernimmt Ermittlungen", "url": "https://www.spiegel.de/politik/deutschland/anschlagsplaenen-in-baden-wuerttemberg-bundesanwaltschaft-uebernimmt-ermittlungen-a-18763239-0784-440b-92b8-cb2e7127739f" }
-      ],
-      "publishedAt": "2026-12-30T10:47:52Z",
-      "relevance": 74,
-      "size": "large"
-    },
-    {
-      "id": "darts-hopp-raus",
+      "id": "darts-schindler-raus",
       "topic": "darts",
       "kicker": "Darts-WM",
-      "headline": "Max Hopp zwischen Tränen und Kampfansage",
-      "teaser": "Gegen Dave Chisnall scheidet Hopp unnötig aus – und ist trotzdem ein Stück weit zufrieden.",
+      "headline": "Schindler scheitert an Gilding – kein Deutscher mehr im Turnier",
+      "teaser": "Im Achtelfinale entschieden Nuancen. Davor sorgte Schindlers Jubel für Ärger bei Luke Littler.",
       "body": [
-        "Max Hopp ist bei der Darts-WM gegen Dave Chisnall ausgeschieden. Laut Sportschau war das Aus unnötig; Hopp zeigte sich untröstlich über seine Leistung, aber auch ein Stück weit zufrieden mit seinem Gesamtauftritt.",
-        "Für Michael van Gerwen hat sein Aus gegen Ryan Joyce derweil laut kicker gewaltige Konsequenzen in der Order of Merit."
+        "Martin Schindler ist im Achtelfinale der Darts-WM gegen den Engländer Andrew Gilding ausgeschieden. In einem umkämpften Match entschieden laut kicker letztlich Nuancen zugunsten des Routiniers aus Suffolk. Damit ist kein Deutscher mehr im Turnier. Zuvor hatte Schindler mit einem Jubel für Aufregung gesorgt, der Weltmeister Luke Littler sauer aufstieß.",
+        "Im Viertelfinale stehen unter anderem Luke Humphries, der Jermaine Wattimena dominierte, Ross Smith nach einem Sieg gegen Stephen Bunting und Ryan Joyce. Joyce setzte sich im Entscheidungsleg gegen Dave Chisnall durch, nachdem dieser ein 0:3 aufgeholt hatte."
       ],
       "keyPoints": [
-        "Hopp verliert gegen Dave Chisnall.",
-        "Van Gerwen stürzt in der Rangliste ab."
+        "Schindler verliert im Achtelfinale gegen Andrew Gilding.",
+        "Kein Deutscher mehr im Turnier.",
+        "Humphries, Ross Smith und Joyce im Viertelfinale."
       ],
-      "whyItMatters": "Für Hopp endet eine WM, die ihn nach Jahren ohne Qualifikation zurück ins Rampenlicht brachte.",
+      "whyItMatters": "Trotz des Aus war es mit Schindlers Neundarter eine historische WM aus deutscher Sicht.",
       "image": {
-        "url": "https://images.sportschau.de/image/579119b1-5f2b-4c09-83d9-b17789b1d89f/AAABosY21ls/AAABnSSvrFg/16x9-big/hr-max-hopp-rechts-direkt-nach-seinem-aus-gegen-dave-chisnall-100.jpg?width=1920",
-        "alt": "Max Hopp nach seinem Aus gegen Dave Chisnall",
-        "credit": "Sportschau"
+        "url": "https://www.dartn.de/wp-content/uploads/2026/12/TL_2027WCR4_Humphries12-scaled.jpg",
+        "alt": "Luke Humphries bei der Darts-WM",
+        "credit": "dartn.de"
       },
       "sources": [
-        { "name": "Sportschau (hr)", "title": "Max Hopp zwischen Tränen und Kampfansage bei Darts-WM: Gut gebrüllt, Löwe!", "url": "https://www.sportschau.de/regional/hr/hr-max-hopp-zwischen-traenen-und-kampfansage-bei-darts-wm-gut-gebruellt-loewe-100.html" },
-        { "name": "kicker", "title": "\"Seismischer Schock\": Van Gerwen stürzt im Ranking ab", "url": "https://www.kicker.de/seismischer-schock-van-gerwen-stuerzt-im-ranking-ab-1284985/artikel" }
+        { "name": "kicker", "title": "Schindler enttäuscht: \"Das hilft mir heute gar nichts\"", "url": "https://www.kicker.de/schindler-enttaeuscht-das-hilft-mir-heute-gar-nichts-1285071/video" },
+        { "name": "kicker", "title": "Littlers Seitenhieb an Schindler: \"Stellt euch vor, Luke Littler hätte das getan\"", "url": "https://www.kicker.de/littlers-seitenhieb-an-schindler-stellt-euch-vor-luke-littler-haette-das-getan-1285105/artikel" },
+        { "name": "kicker", "title": "Trotz spektakulärer Chisnall-Aufholjagd: Joyce rettet sich ins Viertelfinale", "url": "https://www.kicker.de/trotz-spektakulaerer-chisnall-aufholjagd-joyce-rettet-sich-ins-viertelfinale-1285119/artikel" },
+        { "name": "dartn.de", "title": "Dart WM 2027: Humphries mühelos, Drama zwischen Joyce und Chisnall zum Jahresabschluss", "url": "https://www.dartn.de/news/dart-wm-2027-humphries-muehelos-drama-zwischen-joyce-und-chisnall-zum-jahresabschluss/" }
       ],
-      "publishedAt": "2026-12-30T08:57:04Z",
-      "relevance": 72,
+      "publishedAt": "2026-12-30T21:39:09Z",
+      "relevance": 82,
       "size": "large"
     },
     {
-      "id": "claude-office",
-      "topic": "ki",
-      "kicker": "Claude",
-      "headline": "Claude als Office-Alternative? Was die neuen Funktionen können",
-      "teaser": "t3n erklärt, warum sich Anthropics Ansatz grundsätzlich von Microsofts Copilot unterscheidet.",
+      "id": "leverkusen-mordverdacht",
+      "topic": "welt",
+      "kicker": "Leverkusen",
+      "headline": "Hauseinsturz in Leverkusen: Haftbefehl wegen achtfachen Mordverdachts",
+      "teaser": "Die Staatsanwaltschaft ermittelt gegen einen 56-jährigen Hausbewohner. Die Rettungsarbeiten sind beendet.",
       "body": [
-        "Claude übernimmt zunehmend auch klassische Office-Funktionen. t3n hat sich angesehen, was die neuen Funktionen wirklich können.",
-        "Dabei geht es vor allem darum, warum sich Anthropics Ansatz grundsätzlich von Microsofts Copilot unterscheidet."
+        "Nach dem Hauseinsturz in Leverkusen ermittelt die Staatsanwaltschaft wegen des dringenden Tatverdachts auf achtfachen Mord gegen einen 56-jährigen Hausbewohner, berichtet die Tagesschau. Gegen ihn wurde Haftbefehl erlassen.",
+        "Die Rettungsarbeiten wurden am Mittwochmittag beendet; acht Tote wurden geborgen. Die Stadt hat rund um das eingestürzte Haus ein Feuerwerksverbot erlassen."
       ],
       "keyPoints": [
-        "Claude übernimmt Office-Aufgaben.",
-        "Anderer Ansatz als Microsofts Copilot."
+        "Haftbefehl gegen 56-jährigen Hausbewohner.",
+        "Verdacht auf achtfachen Mord.",
+        "Feuerwerksverbot rund um die Unglücksstelle."
       ],
-      "whyItMatters": "Für viele Büroaufgaben könnte Claude eine Alternative zu klassischen Office-Programmen werden.",
+      "whyItMatters": "Einer der folgenschwersten mutmaßlichen Gewaltakte in Deutschland in diesem Jahr.",
       "image": {
-        "url": "https://cdn.t3n.de/news/wp-content/uploads/2026/11/tabellenkalkulation-ki.jpg?class=hero",
-        "alt": "Tabellenkalkulation mit KI",
-        "credit": "t3n"
+        "url": "https://images.tagesschau.de/image/f70d0722-1039-4b7c-99d6-5f81876b27a8/AAABoshpNJw/AAABnSSvrFg/16x9-big/wdr-ein-stuhl-steht-in-den-truemmern-des-eingestuerztes-hauses-in-leverkusen-100.jpg?width=1920",
+        "alt": "Ein Stuhl in den Trümmern des eingestürzten Hauses",
+        "credit": "tagesschau"
       },
       "sources": [
-        { "name": "t3n", "title": "Alternative zu Microsoft? Das können die neuen Office-Funktionen von Claude wirklich", "url": "https://t3n.de/news/claude-office-1773849/" }
+        { "name": "tagesschau", "title": "Hauseinsturz in Leverkusen: Haftbefehl wegen Mordverdachts gegen 56-Jährigen", "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html" }
       ],
-      "publishedAt": "2026-12-30T06:00:00Z",
+      "publishedAt": "2026-12-30T18:09:00Z",
+      "relevance": 76,
+      "size": "large"
+    },
+    {
+      "id": "merz-neujahrsansprache",
+      "topic": "welt",
+      "kicker": "Bundesregierung",
+      "headline": "Merz ruft in Neujahrsansprache zu Zuversicht auf",
+      "teaser": "Spaltung dürfe das Land nicht prägen. Bei Sozialreformen und Wirtschaftspolitik kündigt der Kanzler Entschlossenheit an.",
+      "body": [
+        "In seiner Neujahrsansprache ruft Bundeskanzler Friedrich Merz zu Zuversicht und Zusammenhalt auf, berichtet die Tagesschau. Spaltung dürfe das Land nicht prägen.",
+        "Nach viel Kritik an der Koalition kündigt Merz Entschlossenheit an – bei Sozialreformen und in der Wirtschaftspolitik."
+      ],
+      "keyPoints": [
+        "Aufruf zu Zuversicht und Zusammenhalt.",
+        "Entschlossenheit bei Sozialreformen und Wirtschaftspolitik angekündigt."
+      ],
+      "whyItMatters": "Die Ansprache gibt den Ton für das politische Jahr 2027 vor.",
+      "image": {
+        "url": "https://images.tagesschau.de/image/9827dc84-c061-4da9-82ff-36a12b433098/AAABoskvEgc/AAABnSSvrFg/16x9-big/merz-2052.jpg?width=1920",
+        "alt": "Bundeskanzler Friedrich Merz",
+        "credit": "tagesschau"
+      },
+      "sources": [
+        { "name": "tagesschau", "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"", "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html" }
+      ],
+      "publishedAt": "2026-12-30T23:00:35Z",
+      "relevance": 70,
+      "size": "large"
+    },
+    {
+      "id": "serbien-explosion",
+      "topic": "welt",
+      "kicker": "Serbien",
+      "headline": "Explosionen in Sprengstoffwerk: Zahl der Toten in Serbien steigt auf 21",
+      "teaser": "Sachverständige zählen fast 200 vollständig zerstörte Häuser.",
+      "body": [
+        "Nach der Explosionskatastrophe in einem Sprengstoffwerk in Serbien ist ein weiteres Opfer gestorben; die Zahl der Toten stieg damit auf 21, berichtet ZEIT ONLINE.",
+        "Sachverständige zählen fast 200 vollständig zerstörte Häuser."
+      ],
+      "keyPoints": [
+        "21 Tote nach Explosionen im Sprengstoffwerk.",
+        "Fast 200 Häuser vollständig zerstört."
+      ],
+      "whyItMatters": "Eine der schwersten Industriekatastrophen in Europa in diesem Jahr.",
+      "image": {
+        "url": "https://img.zeit.de/politik/ausland/2026-12/sprengstofffabrik-prva-iskra-baric-explosion-serbien-gru-foto-1/original__640x360",
+        "alt": "Zerstörung nach der Explosion in Serbien",
+        "credit": "ZEIT ONLINE"
+      },
+      "sources": [
+        { "name": "ZEIT ONLINE", "title": "Serbien: Zahl der Toten nach Explosionen in Sprengstoffwerk steigt auf 21", "url": "https://www.zeit.de/politik/ausland/2026-12/sprengstofffabrik-prva-iskra-baric-explosion-serbien-gru" }
+      ],
+      "publishedAt": "2026-12-31T01:30:12Z",
+      "relevance": 60,
+      "size": "normal"
+    },
+    {
+      "id": "ukraine-neujahrs-waffenruhe",
+      "topic": "welt",
+      "kicker": "Ukraine",
+      "headline": "Neujahrs-Waffenruhe in Kraft – zuvor große Teile Kiews ohne Strom",
+      "teaser": "Die zweite 48-Stunden-Feuerpause gilt bis zum Abend des 1. Januar.",
+      "body": [
+        "Die zweite 48-stündige Waffenruhe zwischen der Ukraine und Russland ist in Kraft getreten; sie soll laut BBC bis zum Abend des 1. Januar gelten. Ihr gingen tödliche Angriffe beider Seiten voraus.",
+        "Kurz vor Beginn der Feuerpause beklagte die Ukraine laut SPIEGEL einen großflächigen russischen Angriff; viele Bewohner der Hauptstadt saßen im Dunkeln. Präsident Selenskyj richtete deutliche Worte an Donald Trump."
+      ],
+      "keyPoints": [
+        "Zweite 48-Stunden-Waffenruhe bis 1. Januar abends.",
+        "Zuvor großflächiger Stromausfall in Kiew.",
+        "Selenskyj fordert US-Reaktion."
+      ],
+      "whyItMatters": "Die Feuerpausen bringen kurze Atempausen, aber keinen Durchbruch.",
+      "image": {
+        "url": "https://cdn.prod.www.spiegel.de/images/640ab6f9-05cf-4024-aa42-7595188b92b4_w520_r2.08_fpx48.65_fpy45.jpg",
+        "alt": "Kiew im Dunkeln",
+        "credit": "DER SPIEGEL"
+      },
+      "sources": [
+        { "name": "BBC News", "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect", "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo" },
+        { "name": "DER SPIEGEL", "title": "Ukraine-Russland-Krieg: Große Teile von Kyjiw ohne Strom – Wolodymyr Selenskyj fordert US-Reaktion", "url": "https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e" }
+      ],
+      "publishedAt": "2026-12-30T21:03:27Z",
       "relevance": 64,
       "size": "normal"
     },
     {
-      "id": "ukraine-bergleute",
-      "topic": "welt",
-      "kicker": "Ukraine",
-      "headline": "Mehr als 220 Bergleute nach russischem Angriff eingeschlossen",
-      "teaser": "Kurz vor der geplanten Neujahrs-Waffenruhe greift Russland erneut an, vielerorts fällt der Strom aus.",
+      "id": "wall-street-fed",
+      "topic": "neues-thema-y5x",
+      "kicker": "Börse",
+      "headline": "Wall Street rutscht weiter ab – Fed stellt weitere Zinserhöhungen in Aussicht",
+      "teaser": "Fed-Protokolle, KI-Regulierung und Kuba belasten die US-Börsen kurz vor Jahresende.",
       "body": [
-        "Kurz vor der geplanten Waffenruhe zu Neujahr hat Russland die Ukraine erneut angegriffen, berichtet der SPIEGEL. In vielen Orten ist der Strom ausgefallen.",
-        "Nahe der Front sitzen 223 Bergleute unter Tage fest."
+        "Die US-Börsen sind kurz vor Jahresende weiter ins Minus gerutscht, berichtet das Handelsblatt. Belastet haben die Protokolle der US-Notenbank, die weitere Zinserhöhungen in Aussicht stellen, dazu die Debatte um KI-Regulierung und der Kuba-Konflikt.",
+        "Der Ausblick für 2027 bleibt damit volatil."
       ],
       "keyPoints": [
-        "Neue russische Angriffe vor der Feuerpause.",
-        "Stromausfälle in vielen Orten.",
-        "223 Bergleute eingeschlossen."
+        "US-Börsen erneut im Minus.",
+        "Fed signalisiert weitere Zinserhöhungen.",
+        "KI-Regulierung und Kuba belasten zusätzlich."
       ],
-      "whyItMatters": "Die Angriffe auf die Energieversorgung treffen die Ukraine mitten im Winter.",
+      "whyItMatters": "Steigende Zinsen und KI-Unsicherheit könnten die Märkte auch 2027 prägen.",
       "image": {
-        "url": "https://cdn.prod.www.spiegel.de/images/dcf043f2-3ba8-438d-8fad-432c1c1802f0_w520_r2.08_fpx33.34_fpy49.99.jpg",
-        "alt": "Ukraine nach russischem Angriff",
-        "credit": "DER SPIEGEL"
+        "url": "https://images.handelsblatt.com/P-73zvwpCO2y/cover/900/506/0/0/75/75/0.5/0.5/wall-street.jpeg",
+        "alt": "Wall Street",
+        "credit": "Handelsblatt"
       },
       "sources": [
-        { "name": "DER SPIEGEL", "title": "Ukrainekrieg: Mehr als 220 eingeschlossene Bergleute nach russischem Angriff gemeldet", "url": "https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet-a-84b1ff46-d807-41a2-b373-df8789e0b94b" }
+        { "name": "Handelsblatt", "title": "Dow, S&P 500, Nasdaq: US-Börsen schließen im Minus – Fed stellt weitere Zinserhöhungen in Aussicht", "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-minus/100281136.html" }
       ],
-      "publishedAt": "2026-12-30T06:59:00Z",
-      "relevance": 66,
-      "size": "normal"
-    },
-    {
-      "id": "edhrec-avatar-review",
-      "topic": "mtg",
-      "kicker": "Commander",
-      "headline": "Avatar-Commander ein Jahr später: Welche haben sich durchgesetzt?",
-      "teaser": "EDHREC prüft seine Over/Under-Prognosen zum Avatar-Set.",
-      "body": [
-        "Ein Jahr nach dem Erscheinen von „Avatar: The Last Airbender“ überprüft EDHREC seine Over/Under-Prognosen für die Commander des Sets: Welche haben mehr als 1.200 Decks erreicht, welche sind in Vergessenheit geraten?",
-        "Außerdem stellt EDHREC eine verschlankte Version eines Vaevictis-Asmadi-Decks vor, das auf Chaos und Feuerwerk setzt."
-      ],
-      "keyPoints": [
-        "Rückblick auf die Avatar-Commander.",
-        "Schwelle: 1.200 Decks.",
-        "Bonus: Vaevictis-Asmadi-Deck."
-      ],
-      "whyItMatters": "Zeigt, welche Commander aus dem Avatar-Set sich wirklich etabliert haben.",
-      "image": {
-        "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/12/tla-232-the-lion-turtle.jpg",
-        "alt": "The Lion Turtle",
-        "credit": "EDHREC"
-      },
-      "sources": [
-        { "name": "EDHREC", "title": "The Over/Under: A Review of Avatar Commanders", "url": "https://edhrec.com/articles/the-over-under-a-review-of-avatar-commanders/" }
-      ],
-      "publishedAt": "2026-12-30T11:30:34Z",
-      "relevance": 56,
+      "publishedAt": "2026-12-30T21:10:33Z",
+      "relevance": 58,
       "size": "normal"
     }
   ],
   "quickHits": [
-    { "topic": "welt", "text": "Papst Leo XIV. mahnt nach den US-Angriffen Gespräche zwischen den USA und Kuba an; Trump begründet den Angriff nun auch mit dem Kampf gegen den Kommunismus.", "source": "tagesschau", "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html" },
-    { "topic": "neues-thema-y5x", "text": "Der DAX steuert in verkürztem Handel auf den achten Gewinntag in Folge zu, der Euro gerät unter Druck.", "source": "Handelsblatt", "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-vor-achtem-gewinntag-in-folge-euro-geraet-unter-druck/100281042.html" },
-    { "topic": "neues-thema-y5x", "text": "Der Tankstellenverband erwartet ab 1. Januar einen Preissprung beim Sprit.", "source": "ZEIT ONLINE", "url": "https://www.zeit.de/news/2026-12/30/tankstellenverband-erwartet-preissprung-ab-1-januar" },
-    { "topic": "tech", "text": "Die US-Verkehrsbehörde weitet ihre Untersuchung der elektrischen Türöffner auf 3,7 Millionen Teslas aus.", "source": "Golem", "url": "https://www.golem.de/news/elektrische-tueroeffner-us-behoerde-weitet-tuergriff-untersuchung-auf-3-7-millionen-teslas-aus-2612-216825.html" },
-    { "topic": "ki", "text": "Die Google-App enthält Hinweise auf Offline-Chats mit Gemma 4 – ein Wechsel mitten im Chat ist vorgesehen.", "source": "Golem", "url": "https://www.golem.de/news/google-gemini-google-app-enthaelt-hinweise-auf-offline-chats-mit-gemma-4-2612-216827.html" },
-    { "topic": "games", "text": "GTA 6 soll sich bereits über 65 Millionen Mal verkauft haben.", "source": "Golem", "url": "https://www.golem.de/news/rockstar-games-gta-6-soll-sich-bereits-ueber-65-millionen-mal-verkauft-haben-2612-216829.html" }
+    { "topic": "tech", "text": "Snapchat zahlt nach einer Einigung mit Dutzenden US-Bundesstaaten bis zu 500 Millionen Dollar und führt zusätzliche Kinderschutzmaßnahmen ein.", "source": "Handelsblatt", "url": "https://www.handelsblatt.com/unternehmen/it-medien/online-plattform-snapchat-zahlt-bis-zu-500-millionen-dollar-nach-ermittlungen/100281167.html" },
+    { "topic": "welt", "text": "Das Pentagon sieht China zunehmend für eine Invasion Taiwans gerüstet.", "source": "DER SPIEGEL", "url": "https://www.spiegel.de/ausland/pentagon-sieht-china-fuer-taiwan-invasion-zunehmend-geruestet-a-1e01a92f-ab0b-4fc7-bb49-b8db2b609f0a" },
+    { "topic": "welt", "text": "Verkehrsminister Bilger: 2026 wurden in Deutschland mehr als 800.000 neue Elektroautos zugelassen.", "source": "ZEIT ONLINE", "url": "https://www.zeit.de/news/2026-12/31/bilger-mehr-als-800-000-neue-elektroautos-2026-zugelassen" },
+    { "topic": "welt", "text": "Iran wirft Israel die Ermordung zweier Wissenschaftler vor, die wohl Chemiewaffen-Experten waren.", "source": "DER SPIEGEL", "url": "https://www.spiegel.de/ausland/iran-wirft-israel-ermordung-von-wissenschaftlern-vor-beide-waren-wohl-chemiewaffen-experten-a-a75e1e19-a5fd-4d17-9468-00d288611a87" },
+    { "topic": "tech", "text": "Der australische Supermarktriese Woolworths beziffert die Kosten eines Cyberangriffs auf 647 Millionen Dollar.", "source": "BBC News", "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o" },
+    { "topic": "ki", "text": "t3n: Erst im November erklärte Google, wie es seine KI-Modelle vor Diebstahl schützt – nun musste der Konzern wegen des Gemini-Code-Diebstahls die Behörden einschalten.", "source": "t3n", "url": "https://t3n.de/news/google-gemini-4-code-diebstahl-1780261/" }
   ]
 }

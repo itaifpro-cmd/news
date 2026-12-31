@@ -1,5 +1,12 @@
 [
  {
+  "id": "2026-12-31-morgen",
+  "label": "Morgenausgabe",
+  "generatedAt": "2026-12-31T07:15:00+01:00",
+  "count": 7,
+  "headline": "Musk kappte offenbar kurzzeitig Anthropic-Zugang bei SpaceX und Tesla"
+ },
+ {
   "id": "2026-12-30-abend",
   "label": "Abendausgabe",
   "generatedAt": "2026-12-30T19:10:00+01:00",
