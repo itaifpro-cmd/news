@@ -83,7 +83,11 @@
     "Erklärt den Streit zwischen Musk und Anthropic."
    ],
    "whyItMatters": "Die Nutzung fremder Modelle als Trainingsdaten (Distillation) ist einer der großen Konfliktpunkte zwischen den KI-Laboren.",
-   "image": null,
+   "image": {
+    "url": "https://cdn.prod.www.spiegel.de/images/94c72e7b-690a-4727-bb69-fbd70bd0dea5_w1200_r2_fpx47.34_fpy47.jpg",
+    "alt": "Grok soll heimlich mit Claude trainiert worden sein",
+    "credit": "DER SPIEGEL"
+   },
    "sources": [
     {
      "name": "Golem",
