@@ -1,5 +1,12 @@
 [
  {
+  "id": "2027-01-01-abend",
+  "label": "Abendausgabe",
+  "generatedAt": "2027-01-01T19:10:00+01:00",
+  "count": 7,
+  "headline": "KI als Theoretikerin: Neue Hinweise auf echte Ideenfindung"
+ },
+ {
   "id": "2027-01-01-morgen",
   "label": "Morgenausgabe",
   "generatedAt": "2027-01-01T07:15:00+01:00",
