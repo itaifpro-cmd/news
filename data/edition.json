@@ -1,221 +1,281 @@
 {
-  "id": "2027-01-01-abend",
-  "label": "Abendausgabe",
-  "generatedAt": "2027-01-01T19:10:00+01:00",
+  "id": "2027-01-02-morgen",
+  "label": "Morgenausgabe",
+  "generatedAt": "2027-01-02T07:15:00+01:00",
   "briefing": {
-    "title": "KI als Theoretikerin, Chinas Gesetz gegen unkontrollierbare KI, Sprit 17 Cent teurer",
-    "text": "Zum Jahresstart mehren sich Hinweise, dass KI-Modelle zu echter Theoriebildung fähig sind – OpenAI meldet potenziell bahnbrechende Erkenntnisse zur Relativitätstheorie. China will KI-Systeme, die sich nicht mehr kontrollieren lassen, per Gesetz im Zweifel vernichten lassen. Nach dem Ende des Tankrabatts stiegen die Spritpreise über Nacht um knapp 17 Cent. Und im Iran-Konflikt gibt Trump vorerst Entwarnung: Nichts Unmittelbares sei geplant.",
+    "title": "USA und Israel greifen den Iran an – Anthropic gibt Datenweitergabe an Sift zu",
+    "text": "Israel und die USA haben eine neue, massive Angriffswelle gegen den Iran gestartet; Explosionen wurden aus Teheran und Maschhad gemeldet, Iran feuerte Raketen auf Israel. Premier Eisenkot warnt vor schwierigen Tagen, US-Demokraten wollen den Krieg per Gesetz beenden. Anthropic hat eingeräumt, über zwei Jahre Chat-Titel und Standortdaten unbeabsichtigt an den Betrugspräventionsdienst Sift geschickt zu haben. Bei der Darts-WM trifft Littler im Halbfinale auf Humphries, und Schindler springt als erster Deutscher in die Top 10 der Weltrangliste.",
     "points": [
-      { "text": "KI-Forschung: Hinweise auf echte Theoriebildung, OpenAI mit Physik-Durchbruch?", "article": "ki-theoriebildung" },
-      { "text": "China: Gesetz gegen Kontrollverlust bei KI.", "article": "china-ki-gesetz" },
-      { "text": "Tankrabatt vorbei: Sprit knapp 17 Cent teurer.", "article": "spritpreise-tankrabatt" },
-      { "text": "Iran: Trump sieht nichts Unmittelbares geplant.", "article": "iran-trump-entwarnung" }
+      {
+        "text": "Iran: Neue massive Angriffswelle von USA und Israel, Raketen auf Israel.",
+        "article": "iran-angriffe"
+      },
+      {
+        "text": "Anthropic: Chat-Titel und Standortdaten an Sift übermittelt.",
+        "article": "anthropic-sift"
+      },
+      {
+        "text": "Darts-WM: Littler gegen Humphries im Halbfinale, Schindler in den Top 10.",
+        "article": "darts-halbfinale"
+      },
+      {
+        "text": "Kuba: USA bereiten offenbar zweiten Militärschlag vor.",
+        "article": "kuba-zweiter-schlag"
+      }
     ]
   },
   "articles": [
     {
-      "id": "ki-theoriebildung",
-      "topic": "ki",
-      "kicker": "Forschung",
-      "headline": "KI als Theoretikerin: Neue Hinweise auf echte Ideenfindung",
-      "teaser": "Selbst Skeptiker ändern ihre Meinung. OpenAI meldet potenziell bahnbrechende Erkenntnisse zu Einsteins Relativitätstheorie.",
+      "id": "iran-angriffe",
+      "topic": "welt",
+      "kicker": "Nahost",
+      "headline": "USA und Israel starten massive Angriffswelle gegen den Iran",
+      "teaser": "Explosionen in Teheran und Maschhad, iranische Raketen auf Israel. Eisenkot warnt vor schwierigen Tagen.",
       "body": [
-        "Noch vor wenigen Monaten bezweifelten viele, dass KI neue Ideen hervorbringen kann. Inzwischen haben laut t3n selbst Skeptiker ihre Meinung geändert. Ein Grund dafür sei die sogenannte Tensorgeometrie.",
-        "Parallel meldet OpenAI laut Golem, eine seiner KIs liefere potenziell bahnbrechende Erkenntnisse zu Einsteins Relativitätstheorie und weiteren großen Rätseln der Wissenschaft – bis hin zu Hinweisen auf unendlich viele mögliche Zukünfte. Unabhängig geprüft sind diese Ergebnisse noch nicht; auch OpenAIs behaupteter Beweis zur Birch-und-Swinnerton-Dyer-Vermutung vom Dezember wartet noch auf externe Bestätigung."
+        "Israel und die USA haben eine neue, massive Angriffswelle gegen den Iran gestartet. Nach Explosionen in Teheran und Maschhad bestätigten beide Länder die Militärschläge, berichtet das Handelsblatt. Laut US-Medien galt ein israelischer Angriff offenbar Irans oberstem Führer; zudem sollen die USA die „Superbombe“ MOAB eingesetzt haben. Bestätigt ist das bislang nicht.",
+        "Der Iran startete nach eigenen Angaben Vergeltungsangriffe. Die israelische Armee meldete Raketenbeschuss, in Tel Aviv und Jerusalem waren laut ZEIT ONLINE Explosionen zu hören. Israels Premier Eisenkot erklärte, die Angriffe könnten über einen längeren Zeitraum anhalten; die kommenden Tage würden eine Herausforderung.",
+        "In den USA wollen die Demokraten den Krieg per Gesetz beenden; zwei Abgeordnete planen ein Amtsenthebungsverfahren gegen Trump. Noch am Vortag hatte Trump erklärt, es sei nichts Unmittelbares geplant. Großbritannien hatte bereits Botschaftspersonal aus dem Iran abgezogen."
       ],
       "keyPoints": [
-        "Hinweise auf echte Theoriebildung durch KI.",
-        "OpenAI meldet Erkenntnisse zur Relativitätstheorie.",
-        "Unabhängige Prüfung steht aus."
+        "Neue massive Angriffswelle von USA und Israel.",
+        "Iran feuert Raketen auf Israel.",
+        "Eisenkot: Angriffe könnten länger andauern.",
+        "US-Demokraten wollen den Krieg per Gesetz beenden."
       ],
-      "whyItMatters": "Wenn KI eigenständig Theorien entwickelt, verändert das die Rolle von Forschenden grundlegend – entscheidend wird die unabhängige Überprüfung.",
+      "whyItMatters": "Eine offene militärische Konfrontation mit dem Iran droht die gesamte Region zu destabilisieren – mit Folgen für Ölpreise und Weltwirtschaft.",
       "image": {
-        "url": "https://cdn.t3n.de/news/wp-content/uploads/2026/10/shutterstock_2576345893.jpg?class=hero",
-        "alt": "Symbolbild KI-Forschung",
-        "credit": "t3n"
+        "url": "https://images.handelsblatt.com/M2EkNK-XmeB4/cover/900/506/0/0/313/312/0.5/0.5/streaks-of-light-illuminate-the-sky-during-an-interception-attempt-following-a-missile-attack-from-i.jpg",
+        "alt": "Lichtspuren am Himmel bei einem Abfangversuch",
+        "credit": "Handelsblatt"
       },
       "sources": [
-        { "name": "t3n", "title": "Neue Hinweise deuten darauf hin, dass KI-Modelle zu echter Theoriebildung fähig sind", "url": "https://t3n.de/news/neue-hinweise-deuten-darauf-hin-dass-ki-modelle-zu-echter-theoriebildung-faehig-sind-1780295/" },
-        { "name": "Golem", "title": "Theoretische Physik: OpenAI findet Hinweise auf unendlich viele mögliche Zukünfte", "url": "https://www.golem.de/news/theoretische-physik-openai-findet-hinweise-auf-unendlich-viele-moegliche-zukuenfte-2701-216860.html" }
+        {
+          "name": "Handelsblatt",
+          "title": "Naher Osten: Israel und die USA greifen den Iran massiv an – Angriff galt offenbar Irans oberstem Führer",
+          "url": "https://www.handelsblatt.com/politik/international/naher-osten-israel-und-die-usa-starten-massive-neue-angriffswelle-gegen-den-iran/100281432.html"
+        },
+        {
+          "name": "ZEIT ONLINE",
+          "title": "Luftangriffe auf den Iran: Eisenkot warnt vor schwierigen Tagen für Israel",
+          "url": "https://www.zeit.de/politik/ausland/2027-01/luftangriffe-israel-iran-gadi-eisenkot-atomprogramm"
+        },
+        {
+          "name": "ZEIT ONLINE",
+          "title": "US-Luftangriffe auf den Iran: US-Demokraten wollen Irankrieg beenden",
+          "url": "https://www.zeit.de/politik/ausland/2027-01/us-luftangriffe-iran-hakeem-jeffries-demokraten-kongress"
+        },
+        {
+          "name": "ZEIT ONLINE",
+          "title": "Irankrieg: USA und Israel greifen den Iran erneut an",
+          "url": "https://www.zeit.de/politik/ausland/2027-01/iran-meldet-explosionen-in-mehreren-staedten"
+        }
       ],
-      "publishedAt": "2027-01-01T10:50:05Z",
-      "relevance": 84,
+      "publishedAt": "2027-01-02T02:20:15Z",
+      "relevance": 96,
       "size": "hero"
     },
     {
-      "id": "china-ki-gesetz",
+      "id": "anthropic-sift",
       "topic": "ki",
-      "kicker": "Regulierung",
-      "headline": "China will Kontrollverlust bei KI per Gesetz verhindern",
-      "teaser": "Unkontrollierbare KI-Systeme sollen im Zweifel vernichtet werden. Entwickler und Anbieter sollen stärker haften.",
+      "kicker": "Anthropic",
+      "headline": "Anthropic schickte jahrelang Chat-Titel und Standortdaten an Sift",
+      "teaser": "„Sift braucht all diese Daten nicht, und wir hätten sie nicht senden sollen“, schreibt Anthropic.",
       "body": [
-        "Chinas Regierung will KI-Systeme, die sich nicht mehr kontrollieren lassen, im Zweifel vernichten, berichtet das Handelsblatt. Entwickler und Anbieter sollen zudem künftig stärker für ihre Systeme haften.",
-        "Das Gesetz fällt in eine Zeit intensiver Debatten über die Aufsicht über KI-Agenten – auch in den USA, wo OpenAI zuletzt eine eigene Bundesbehörde für KI vorgeschlagen hatte."
+        "Anthropic hat eingeräumt, mehr als zwei Jahre lang „unbeabsichtigt“ Titel von Claude-Chats und Standortdaten an die Betrugspräventionsplattform Sift übermittelt zu haben, berichtet The Verge unter Berufung auf Axios und Business Insider. In einem Update vom Freitag schrieb Anthropic: „Sift braucht all diese Daten nicht, und wir hätten sie nicht senden sollen.“",
+        "Der Vorfall folgt nur wenige Tage nach der Kritik an der versteckten Geräteprüfung „Umber Finch“ in Claude Desktop, die Anthropic inzwischen entfernt hat."
       ],
       "keyPoints": [
-        "Unkontrollierbare KI soll im Zweifel vernichtet werden.",
-        "Stärkere Haftung für Entwickler und Anbieter."
+        "Chat-Titel und Standortdaten gingen über zwei Jahre an Sift.",
+        "Anthropic spricht von unbeabsichtigter Übermittlung.",
+        "Zweiter Datenschutzvorfall binnen weniger Tage."
       ],
-      "whyItMatters": "China setzt beim Thema KI-Kontrolle auf harte Vorgaben – ein Kontrast zur freiwilligen Selbstverpflichtung der US-Labore.",
+      "whyItMatters": "Nach Umber Finch steht Anthropics Umgang mit Nutzerdaten erneut in der Kritik – relevant für alle, die Claude täglich nutzen.",
       "image": {
-        "url": "https://images.handelsblatt.com/0x2S5VKBz7td/cover/900/506/0/0/309/308/0.5/0.5/urnnewsmldpa.com20090101270101-935-1841761.jpg",
-        "alt": "Symbolbild China und KI",
-        "credit": "Handelsblatt"
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "alt": "Anthropic-Logo",
+        "credit": "The Verge"
       },
       "sources": [
-        { "name": "Handelsblatt", "title": "KI-Gesetz: China will Kontrollverlust bei KI per Gesetz verhindern", "url": "https://www.handelsblatt.com/politik/international/ki-gesetz-china-will-kontrollverlust-bei-ki-per-gesetz-verhindern/100281369.html" }
+        {
+          "name": "The Verge",
+          "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        }
       ],
-      "publishedAt": "2027-01-01T09:24:17Z",
-      "relevance": 76,
+      "publishedAt": "2027-01-01T16:56:47Z",
+      "relevance": 86,
       "size": "large"
     },
     {
-      "id": "spritpreise-tankrabatt",
-      "topic": "neues-thema-y5x",
-      "kicker": "Verbraucher",
-      "headline": "Ende des Tankrabatts: Sprit knapp 17 Cent teurer",
-      "teaser": "Am 6. Januar greift ein Preisdeckel. Was bewirkt er?",
+      "id": "darts-halbfinale",
+      "topic": "darts",
+      "kicker": "Darts-WM",
+      "headline": "Littler gegen Humphries im Halbfinale – Schindler erstmals in den Top 10",
+      "teaser": "Der Weltmeister setzt sich 5:3 gegen Rob Cross durch. Schindler schreibt auch in der Weltrangliste Geschichte.",
       "body": [
-        "Um Mitternacht endete der Tankrabatt – und Tanken ist laut ADAC sofort deutlich teurer geworden: Am Morgen stiegen die Preise um knapp 17 Cent, berichtet das Handelsblatt. Zur Mittagszeit zogen sie weiter an.",
-        "Am 6. Januar soll ein Preisdeckel greifen. Auch die 12-Uhr-Regel ist mit dem Jahreswechsel Geschichte."
+        "Als letzter Spieler ist Luke Littler ins Halbfinale der Darts-WM eingezogen. In einem hochklassigen Match setzte sich der Weltmeister mit 5:3 gegen Rob Cross durch und trifft nun auf Luke Humphries, berichtet kicker. Humphries hatte zuvor Andrew Gilding keine Chance gelassen – jenen Spieler, der Martin Schindler im Achtelfinale besiegt hatte.",
+        "Für Schindler gibt es trotzdem einen historischen Meilenstein: Der 30-Jährige wird nach der WM als erster deutscher Dartsprofi in die Top 10 der Weltrangliste springen."
       ],
       "keyPoints": [
-        "Spritpreise steigen um knapp 17 Cent.",
-        "Preisdeckel ab 6. Januar.",
-        "12-Uhr-Regel entfällt."
+        "Littler schlägt Cross 5:3.",
+        "Halbfinale: Littler gegen Humphries.",
+        "Schindler als erster Deutscher in den Top 10."
       ],
-      "whyItMatters": "Autofahrer spüren den Jahreswechsel direkt im Geldbeutel.",
-      "image": {
-        "url": "https://images.handelsblatt.com/zwBF12Zr2t8r/cover/900/506/494/0/238/238/0.5/0.5/tanken.jpg",
-        "alt": "Tanken",
-        "credit": "Handelsblatt"
-      },
+      "whyItMatters": "Das Duell der beiden Lukes verspricht ein vorgezogenes Finale.",
+      "image": null,
       "sources": [
-        { "name": "Handelsblatt", "title": "Ende des Tankrabatts: Spritpreise steigen am Morgen um knapp 17 Cent", "url": "https://www.handelsblatt.com/politik/deutschland/adac-spritpreise-steigen-am-morgen-um-knapp-17-cent/100281378.html" }
+        {
+          "name": "kicker",
+          "title": "Hochklassiges Match: Littler ringt Cross nieder und trifft auf Humphries",
+          "url": "https://www.kicker.de/hochklassiges-match-littler-ringt-cross-nieder-und-trifft-auf-humphries-1285364/artikel"
+        },
+        {
+          "name": "kicker",
+          "title": "Darts-Weltrangliste: Schindler erster Deutscher in den Top 10",
+          "url": "https://www.kicker.de/darts-weltrangliste-schindler-erster-deutscher-in-den-top-10-1285348/artikel"
+        },
+        {
+          "name": "dartn.de",
+          "title": "Dart WM 2027: Humphries lässt Gilding keine Chance",
+          "url": "https://www.dartn.de/news/dart-wm-2027-humphries-laesst-gilding-keine-chance/"
+        }
       ],
-      "publishedAt": "2027-01-01T11:50:58Z",
-      "relevance": 70,
+      "publishedAt": "2027-01-01T22:29:36Z",
+      "relevance": 80,
       "size": "large"
     },
     {
-      "id": "iran-trump-entwarnung",
+      "id": "kuba-zweiter-schlag",
       "topic": "welt",
-      "kicker": "Iran",
-      "headline": "Trump: „Nichts Unmittelbares“ gegen Iran geplant",
-      "teaser": "Nach Berichten über mögliche Militärschläge gibt der US-Präsident vorerst Entwarnung – und wirft Teheran Fehlverhalten vor.",
+      "kicker": "Kuba",
+      "headline": "USA bereiten offenbar zweiten Militärschlag gegen Kuba vor",
+      "teaser": "Laut „Wall Street Journal“ wird offensive Ausrüstung in Stellung gebracht. Havanna soll weitreichendere Forderungen erfüllen.",
       "body": [
-        "Nach Berichten, er erwäge neue Militärschläge gegen Iran, hat US-Präsident Trump erklärt, es sei „nichts Unmittelbares“ geplant, berichtet die BBC. Zugleich warf er Teheran vor, sich „danebenzubenehmen“, nachdem Iran erklärt hatte, es stehe bereit, jeder neuen Aggression zu begegnen.",
-        "Zu Kuba erklärte Trump laut SPIEGEL, er gehe davon aus, dass die Castro-Familie das Land bald verlassen werde. Fast zeitgleich versprach China der kubanischen Regierung mehr Hilfe."
+        "Die USA bringen laut „Wall Street Journal“ derzeit offensive Militärausrüstung gegen Kuba in Stellung, berichtet der SPIEGEL. Der Inselstaat soll nach dem Willen der US-Regierung nun weitreichendere Forderungen erfüllen.",
+        "Kuba erklärte, die bei den ersten US-Angriffen getroffenen Drohnen hätten der Verteidigung gedient."
       ],
       "keyPoints": [
-        "Trump: keine unmittelbaren Angriffe auf Iran geplant.",
-        "Iran gibt sich kampfbereit.",
-        "Trump erwartet Ausreise der Castro-Familie aus Kuba."
+        "USA bringen offensive Ausrüstung in Stellung.",
+        "Weitergehende Forderungen an Havanna.",
+        "Kuba: Drohnen dienten der Verteidigung."
       ],
-      "whyItMatters": "Die Entwarnung dürfte die Ölpreise vorerst beruhigen – die Lage bleibt aber angespannt.",
+      "whyItMatters": "Die USA führen damit womöglich an zwei Fronten gleichzeitig Militäroperationen.",
       "image": {
-        "url": "https://cdn.prod.www.spiegel.de/images/68a7cbc6-68a8-4a25-b2b6-7d6661e75e15_w520_r2.08_fpx59.55_fpy44.98.jpg",
-        "alt": "Donald Trump",
+        "url": "https://cdn.prod.www.spiegel.de/images/8bc1dd59-9fc2-440c-9991-b681fcb3751c_w520_r2.08_fpx66.67_fpy50.jpg",
+        "alt": "Havanna",
         "credit": "DER SPIEGEL"
       },
       "sources": [
-        { "name": "BBC News", "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes", "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o" },
-        { "name": "DER SPIEGEL", "title": "Donald Trump: US-Präsident erwartet Ausreise der Castro-Familie aus Kuba", "url": "https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba-a-8d77dd9d-83ed-4a8e-a866-224da56798b3" }
+        {
+          "name": "DER SPIEGEL",
+          "title": "Kuba: USA bereiten sich wohl auf möglichen zweiten Militärschlag gegen Kuba vor",
+          "url": "https://www.spiegel.de/ausland/kuba-usa-bereiten-offenbar-weiteren-militaerschlag-gegen-inselstaat-vor-a-2846db2f-532c-438e-af30-f5108e5538a5"
+        },
+        {
+          "name": "BBC News",
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo"
+        }
       ],
-      "publishedAt": "2027-01-01T06:13:43Z",
+      "publishedAt": "2027-01-01T22:37:00Z",
       "relevance": 72,
       "size": "large"
     },
     {
-      "id": "eu-lng-verbot",
-      "topic": "welt",
-      "kicker": "Energie",
-      "headline": "EU-Importverbot für russisches Flüssiggas in Kraft",
-      "teaser": "Die EU will ihre Energieabhängigkeit reduzieren und Moskau Einnahmen entziehen.",
+      "id": "plaud-datenleck",
+      "topic": "tech",
+      "kicker": "Datenschutz",
+      "headline": "KI-Diktiergerät Plaud: Hacker hatte offenbar Zugriff auf Aufnahmen",
+      "teaser": "Aufnahmen, Transkripte und KI-Zusammenfassungen könnten betroffen sein.",
       "body": [
-        "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten, berichtet die Tagesschau.",
-        "Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen."
+        "Plaud, einer der bekanntesten Hersteller eigenständiger KI-Sprachrekorder, hat einen Datenschutzvorfall gemeldet, bei dem ein Hacker tatsächlich auf Daten zugegriffen hat, berichtet The Verge.",
+        "Betroffen sein könnten vollständige Aufnahmen, Transkripte und KI-Zusammenfassungen – auch von Menschen, die mit einem Plaud-Gerät aufgenommen wurden."
       ],
       "keyPoints": [
-        "Importverbot für russisches LNG seit 1. Januar.",
-        "Ziel: weniger Abhängigkeit, weniger Einnahmen für Moskau."
+        "Hacker griff auf Plaud-Daten zu.",
+        "Aufnahmen, Transkripte und Zusammenfassungen betroffen.",
+        "Auch Aufgenommene ohne eigenes Gerät betroffen."
       ],
-      "whyItMatters": "Ein wichtiger Schritt in der europäischen Energiepolitik – mit möglichen Folgen für die Gaspreise.",
+      "whyItMatters": "KI-Recorder sammeln besonders sensible Gesprächsdaten – ein Leck trifft auch Unbeteiligte.",
       "image": {
-        "url": "https://images.tagesschau.de/image/ed62d3f2-2ca8-46f9-a021-b609fca5b150/AAABotA3shc/AAABnSSvrFg/16x9-big/fluessiggas-schiff-100.jpg?width=1920",
-        "alt": "Flüssiggas-Tanker",
-        "credit": "tagesschau"
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+        "alt": "Plaud Note Pro",
+        "credit": "The Verge"
       },
       "sources": [
-        { "name": "tagesschau", "title": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas", "url": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html" }
+        {
+          "name": "The Verge",
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        }
       ],
-      "publishedAt": "2027-01-01T08:26:28Z",
+      "publishedAt": "2027-01-01T21:08:31Z",
       "relevance": 64,
       "size": "normal"
     },
     {
-      "id": "physical-ai-2026",
-      "topic": "tech",
-      "kicker": "Robotik",
-      "headline": "Physical AI: Großes Jahr mit Warnsignalen",
-      "teaser": "Ars Technica zieht Bilanz: Roboter und Drohnen verändern Arbeit, Krieg und Lieferketten – doch es gibt Anzeichen einer Abkühlung.",
+      "id": "willison-2026-llms",
+      "topic": "ki",
+      "kicker": "Jahresrückblick",
+      "headline": "2026 in LLMs: Das Jahr der Tools in der Schleife",
+      "teaser": "Simon Willison blickt zurück: Agenten wurden nützlich, Softwareentwicklung hat sich fast bis zur Unkenntlichkeit verändert.",
       "body": [
-        "Für „Physical AI“ – KI in Robotern, Drohnen und anderen physischen Systemen – war 2026 ein großes Jahr, bilanziert Ars Technica. Die Trends verändern Arbeit, Kriegsführung und die Lieferketten der Robotik.",
-        "Zugleich gab es laut dem Bericht Warnsignale, die auf eine mögliche Abkühlung des Booms hindeuten."
+        "2026 war ein außergewöhnliches Jahr für große Sprachmodelle, bilanziert Simon Willison. Die KI-Labore fanden ein Geschäftsmodell, das Anthropic einen Börsengang mit Billionen-Bewertung bescherte; Agenten sind inzwischen eine nützliche Software-Kategorie.",
+        "Die Softwareentwicklung habe sich fast bis zur Unkenntlichkeit verändert: Dass 95 Prozent des eigenen Codes von KI geschrieben werden, überrasche niemanden mehr."
       ],
       "keyPoints": [
-        "Physical AI prägt Arbeit, Krieg und Lieferketten.",
-        "Erste Warnsignale für eine Abkühlung."
+        "Agenten als nützliche Software-Kategorie.",
+        "Anthropic-Börsengang mit Billionen-Bewertung.",
+        "95 Prozent KI-Code keine Überraschung mehr."
       ],
-      "whyItMatters": "Nach den Sprachmodellen gilt Physical AI als nächste große KI-Welle – ein Realitätscheck zum Jahresstart.",
+      "whyItMatters": "Ein lesenswerter Rückblick für alle, die mit Claude Code und Agenten arbeiten.",
       "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon.jpg",
-        "alt": "Lieferdrohnen von Amazon",
-        "credit": "Ars Technica"
+        "url": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+        "alt": "Illustration zum Jahresrückblick",
+        "credit": "Simon Willison"
       },
       "sources": [
-        { "name": "Ars Technica", "title": "Physical AI's big year came with flashing warning signs for robotmaxxing", "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/" }
+        {
+          "name": "Simon Willison",
+          "title": "2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+        }
       ],
-      "publishedAt": "2027-01-01T12:00:59Z",
-      "relevance": 58,
-      "size": "normal"
-    },
-    {
-      "id": "edhrec-cedh-2026",
-      "topic": "mtg",
-      "kicker": "cEDH",
-      "headline": "Die zehn besten cEDH-Decks des Jahres 2026",
-      "teaser": "EDHREC blickt ein letztes Mal auf 2026 zurück – durch die Brille des kompetitiven Commander.",
-      "body": [
-        "Zum Jahreswechsel wirft EDHREC einen letzten Blick auf 2026 – diesmal auf die besten Decks im kompetitiven Commander (cEDH).",
-        "Außerdem analysiert EDHREC, welche Karten für Feather, the Redeemed gerade heiß und kalt sind, und modernisiert das Precon „Stalwart Unity“."
-      ],
-      "keyPoints": [
-        "Top 10 der cEDH-Decks 2026.",
-        "Heiße und kalte Karten für Feather.",
-        "Remaster von „Stalwart Unity“."
-      ],
-      "whyItMatters": "Ein guter Überblick, welche Strategien das kompetitive Commander-Jahr geprägt haben.",
-      "image": {
-        "url": "https://cloudflare.edhrec.com/articles/wp-content/uploads/2026/12/FPRW5afVsAA4xck.jpg",
-        "alt": "Titelbild cEDH-Rückblick",
-        "credit": "EDHREC"
-      },
-      "sources": [
-        { "name": "EDHREC", "title": "The Top 10 cEDH Decks of 2026", "url": "https://edhrec.com/articles/the-top-10-cedh-decks-of-2026/" },
-        { "name": "EDHREC", "title": "Which Cards Are Hot and Cold for Feather, the Redeemed? | Fire and Ice", "url": "https://edhrec.com/articles/which-cards-are-hot-and-cold-for-feather-the-redeemed-fire-and-ice/" }
-      ],
-      "publishedAt": "2027-01-01T11:30:18Z",
-      "relevance": 56,
+      "publishedAt": "2027-01-01T23:58:18Z",
+      "relevance": 62,
       "size": "normal"
     }
   ],
   "quickHits": [
-    { "topic": "welt", "text": "Trotz Waffenruhe meldet Kiew sechs getötete Zivilisten bei russischen Angriffen.", "source": "Handelsblatt", "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-trotz-waffenruhe-kiew-meldet-sechs-getoetete-zivilisten/100281355.html" },
-    { "topic": "welt", "text": "Bei israelischen Angriffen im Gazastreifen sind nach palästinensischen Angaben mindestens 14 Menschen gestorben.", "source": "tagesschau", "url": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html" },
-    { "topic": "welt", "text": "Mehr als 1,5 Millionen Menschen haben den Aufruf „Böllerverbot jetzt!“ unterzeichnet.", "source": "DER SPIEGEL", "url": "https://www.spiegel.de/panorama/boellerverbot-mehr-als-1-5-millionen-menschen-unterzeichnen-aufruf-a-c73c6dec-5527-4f99-a631-d2748fe4b8d0" },
-    { "topic": "welt", "text": "Papst Leo XIV. warnt in seiner Neujahrsansprache vor einem „Kult der Macht“.", "source": "DER SPIEGEL", "url": "https://www.spiegel.de/ausland/papst-leo-xiv-warnt-in-neujahrsansprache-vor-machtstreben-und-ueberheblichkeit-a-8a29915c-c94b-4e51-9d61-c69ad556c1e3" },
-    { "topic": "neues-thema-y5x", "text": "BMW und Mercedes müssen in China rund 770.000 Autos zurückrufen.", "source": "Handelsblatt", "url": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-bmw-und-mercedes-muessen-in-china-rund-770.000-autos-zurueckrufen/100281358.html" },
-    { "topic": "tech", "text": "Das interne Portal der CDU ist offline – die Partei geht von einem Angriff aus.", "source": "ZEIT ONLINE", "url": "https://www.zeit.de/news/2027-01/01/internes-cdu-portal-offline-partei-geht-von-angriff-aus" }
+    {
+      "topic": "welt",
+      "text": "Nach Ablauf der Neujahrs-Waffenruhe gab es in Kiew Raketenalarm – der Krieg kehrt zurück.",
+      "source": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-neujahrs-waffenruhe-in-der-ukraine-beendet/100281355.html"
+    },
+    {
+      "topic": "welt",
+      "text": "Sturm „Eric“ legt in Frankreich die Stromversorgung für mehr als eine halbe Million Haushalte lahm.",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/ausland/wetter-in-europa-sturm-eric-legt-stromversorgung-in-frankreich-lahm-a-fa930df9-8eef-4b20-8d21-0196cea84ae4"
+    },
+    {
+      "topic": "tech",
+      "text": "Griechenland führt als erstes EU-Land ein Mindestalter für soziale Medien ein.",
+      "source": "t3n",
+      "url": "https://t3n.de/news/social-media-verbot-griechenland-fuehrt-als-erstes-land-der-eu-ein-mindestalter-fuer-instagram-und-co-ein-1780319/"
+    },
+    {
+      "topic": "tech",
+      "text": "Solarstrom hat 2026 in Deutschland erstmals die Kohle überholt – im Stromnetz liegt Kohle aber weiter vorn.",
+      "source": "t3n",
+      "url": "https://t3n.de/news/solarstrom-ueberholt-kohle-stromnetz-2026-1780314/"
+    },
+    {
+      "topic": "games",
+      "text": "Das Fanprojekt Skyblivion hat endlich einen Veröffentlichungstermin.",
+      "source": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/"
+    }
   ]
 }

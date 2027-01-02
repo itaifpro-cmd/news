@@ -1,5 +1,12 @@
 [
  {
+  "id": "2027-01-02-morgen",
+  "label": "Morgenausgabe",
+  "generatedAt": "2027-01-02T07:15:00+01:00",
+  "count": 6,
+  "headline": "USA und Israel starten massive Angriffswelle gegen den Iran"
+ },
+ {
   "id": "2027-01-01-abend",
   "label": "Abendausgabe",
   "generatedAt": "2027-01-01T19:10:00+01:00",
