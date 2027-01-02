@@ -122,7 +122,11 @@
     "Schindler als erster Deutscher in den Top 10."
    ],
    "whyItMatters": "Das Duell der beiden Lukes verspricht ein vorgezogenes Finale.",
-   "image": null,
+   "image": {
+    "url": "https://www.dartn.de/wp-content/uploads/2027/01/TL_2027WCQF_Humphries6-scaled.jpg",
+    "alt": "Littler gegen Humphries im Halbfinale – Schindler erstmals in den Top 10",
+    "credit": "dartn.de"
+   },
    "sources": [
     {
      "name": "kicker",
